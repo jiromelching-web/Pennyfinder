@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:59:42.578528+00:00",
+ "generated_at": "2026-11-29T01:30:28.696024+00:00",
  "stores": [
   {
    "id": "663",
@@ -473,19 +473,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "1086",
-   "title": "TrafficMaster - Canyon - Coal - Black Commercial/Residential 18 x 18 in. Peel and Stick Carpet Tile Square (22.5 sq. ft.)",
-   "price": 16.99,
-   "was": 33.98,
-   "pct_off": 50,
-   "qty": 72,
-   "penny": false,
-   "checked_at": "2026-11-28T08:27:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20-%20Canyon%20-%20Coal%20-%20Black%20Commercial/Residential%2018%20x%2018%20in.%20Peel%20an"
   },
   {
    "store_id": "1086",
@@ -14710,7 +14697,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 35
+   "rows": 34
   },
   {
    "name": "Spotted Clovis",
@@ -14748,7 +14735,7 @@
   },
   "1086": {
    "checked_at": "2026-11-28T08:27:00+00:00",
-   "rows": 6
+   "rows": 5
   },
   "664": {
    "checked_at": "2026-11-28T07:42:00+00:00",

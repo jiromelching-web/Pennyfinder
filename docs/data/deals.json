@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T01:40:16.090704+00:00",
+ "generated_at": "2026-11-30T04:36:08.937029+00:00",
  "stores": [
   {
    "id": "663",
@@ -120,7 +120,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:31:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-876f2da3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to"
   },
   {
@@ -146,7 +146,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:31:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
   },
   {
@@ -495,7 +495,7 @@
    "pct_off": 100,
    "qty": 4,
    "penny": true,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/KOHLER%20Ashan%203-Spray%20Wall%20Mount%20Handheld%20Showerhead%201.75%20GPM%20in%20Vibrant%20Brushed%20"
@@ -508,7 +508,7 @@
    "pct_off": 100,
    "qty": 19,
    "penny": true,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/everbilt-6-x-1-14-in-gray-phillips-bugle-head-coarse-thread-drywall-sc-1da0492e",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%236%20x%201-1/4%20in.%20Gray%20Phillips%20Bugle%20Head%20Coarse%20Thread%20Drywall%20Screws%20%282"
@@ -521,7 +521,7 @@
    "pct_off": 99,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
@@ -534,7 +534,7 @@
    "pct_off": 97,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Alaska%20Morbloom%20128%20oz.%20%281%20gal.%29%20Liquid%20Flowering%20Plant%20Food%20Fertilizer%20Concentr"
@@ -547,7 +547,7 @@
    "pct_off": 94,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Method%2010%20oz.%20Sweet%20Water%20Foaming%20Hand%20Wash"
@@ -560,7 +560,7 @@
    "pct_off": 94,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/lysol-multi-surface-cleaner-sanitizing-disinfecting-to-clean-deodorize-a4449c74",
    "hd_search_url": "https://www.homedepot.com/s/Lysol%20Multi-Surface%20Cleaner%2C%20Sanitizing%20%26%20Disinfecting%2C%20to%20Clean%20%26%20Deodorize%2C%20La"
@@ -573,7 +573,7 @@
    "pct_off": 92,
    "qty": 12,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Mrs.%20Meyer%27s%20Clean%20Day%2016%20oz.%20Lavender%20Liquid%20Dish%20Soap"
@@ -586,7 +586,7 @@
    "pct_off": 92,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Avanti%20Pro%2017%20in.%2060-Grit%20Sanding%20Screen"
@@ -599,7 +599,7 @@
    "pct_off": 92,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Clorox%20Plus%20Tilex%20128%20oz.%20Mold%20and%20Mildew%20Remover%20and%20Stain%20Cleaner%20with%20Bleach%20"
@@ -612,7 +612,7 @@
    "pct_off": 91,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Avanti%20Pro%204%20in.%20Crimped%20Wire%20Wheel"
@@ -625,7 +625,7 @@
    "pct_off": 91,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/diablo-4-in-x-24-in-80-grit-sanding-belts-bda505ff",
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%204%20in.%20x%2024%20in.%2080-Grit%20Sanding%20Belts"
@@ -638,7 +638,7 @@
    "pct_off": 91,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Avanti%20Pro%20Removal%20Project%20Set%20%284-Piece%29"
@@ -651,7 +651,7 @@
    "pct_off": 91,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weller%20Plumbing%20Solder%20Wire%203mm/0.118%20in.%20113g/4oz."
@@ -662,11 +662,11 @@
    "price": 0.3,
    "was": 2.97,
    "pct_off": 90,
-   "qty": 12,
+   "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/diablo-7-in-60-grit-edger-disc-12296b99",
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%207%20in.%2060-Grit%20Edger%20Disc"
   },
   {
@@ -677,7 +677,7 @@
    "pct_off": 90,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Mrs.%20Meyer%27s%20Clean%20Day%2012.5%20oz.%20Basil%20Scent%20Liquid%20Hand%20Soap"
@@ -690,7 +690,7 @@
    "pct_off": 90,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Mrs.%20Meyer%27s%20Clean%20Day%2016%20oz.%20Honeysuckle%20Multi-Surface%20Everyday%20Cleaner"
@@ -701,9 +701,9 @@
    "price": 0.62,
    "was": 6.2,
    "pct_off": 90,
-   "qty": 8,
+   "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/HDX%20121%20fl.%20oz.%20Low%20Splash%20Regular%20Liquid%20Bleach%20Cleaner"
@@ -714,9 +714,9 @@
    "price": 0.65,
    "was": 6.48,
    "pct_off": 90,
-   "qty": 9,
+   "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Cloralen%20121%20fl.%20oz.%20No%20Splash%20Bleach"
@@ -729,7 +729,7 @@
    "pct_off": 90,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Method%2070-Count%20All-Purpose%20Cleaner%20Wipes%20Pink%20Grapefruit"
@@ -742,7 +742,7 @@
    "pct_off": 90,
    "qty": 30,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Quickie%20Professional%2010%20in.%20Acid%20Scrub%20Brush"
@@ -755,7 +755,7 @@
    "pct_off": 90,
    "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weiman%2024%20oz.%20Granite%20and%20Stone%20Disinfectant%20Countertop%20Cleaner%20and%20Polish%20Spray"
@@ -768,7 +768,7 @@
    "pct_off": 90,
    "qty": 27,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/diablo-17-in-non-woven-black-buffer-pad-18b89470",
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%2017%20in.%20Non-Woven%20Black%20Buffer%20Pad"
@@ -781,7 +781,7 @@
    "pct_off": 90,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%2012%20in.%20x%2018%20in.%2020-Grit%20Sanding%20Sheet%20with%20Stick%20Fast%20Backing"
@@ -794,7 +794,7 @@
    "pct_off": 90,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%2012%20in.%20x%2018%20in.%20120-Grit%20Sanding%20Sheet%20with%20Stick%20Fast%20Backing"
@@ -807,7 +807,7 @@
    "pct_off": 90,
    "qty": 20,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Granite%20Gold%2024%20oz.%20Daily%20Multi-Surface%20Countertop%20Cleaner%20for%20Granite%2C%20Quartz%2C%20"
@@ -820,7 +820,7 @@
    "pct_off": 90,
    "qty": 23,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Granite%20Gold%2024%20oz.%20Countertop%20Polish%20for%20Granite%2C%20Quartz%2C%20Marble%2C%20and%20more"
@@ -833,7 +833,7 @@
    "pct_off": 90,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Rejuvenate%2024%20oz.%20Cabinet%20and%20Furniture%20Cleaner"
@@ -846,7 +846,7 @@
    "pct_off": 90,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/diablo-8-in-x-19-in-24-grit-sanding-belt-for-ez-8-sanders-a1a1ec36",
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%208%20in.%20x%2019%20in.%2024-Grit%20Sanding%20Belt%20for%20EZ-8%20Sanders"
@@ -857,9 +857,9 @@
    "price": 1.4,
    "was": 14.47,
    "pct_off": 90,
-   "qty": 13,
+   "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/diablo-8-in-x-19-in-60-grit-sanding-belt-for-ez-8-sanders-f71c3085",
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%208%20in.%20x%2019%20in.%2060-Grit%20Sanding%20Belt%20for%20EZ-8%20Sanders"
@@ -870,9 +870,9 @@
    "price": 1.4,
    "was": 14.47,
    "pct_off": 90,
-   "qty": 9,
+   "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%208%20in.%20x%2019%20in.%2080-Grit%20Sanding%20Belt%20for%20EZ-8%20Sanders"
@@ -885,7 +885,7 @@
    "pct_off": 90,
    "qty": 12,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/diablo-8-in-x-19-in-100-grit-sanding-belt-for-ez-8-sanders-c6c43420",
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%208%20in.%20x%2019%20in.%20100-Grit%20Sanding%20Belt%20for%20EZ-8%20Sanders"
@@ -898,7 +898,7 @@
    "pct_off": 90,
    "qty": 12,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%208%20in.%20x%2019%20in.%20120-Grit%20Sanding%20Belt%20for%20EZ-8%20Sanders"
@@ -911,7 +911,7 @@
    "pct_off": 90,
    "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Rejuvenate%2032%20oz.%20Floor%20Refresher"
@@ -924,7 +924,7 @@
    "pct_off": 90,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Granite%20Gold%2024%20oz.%20Multi-Surface%20Countertop%20Sealer%20for%20Granite%2C%20Marble%2C%20Travert"
@@ -937,7 +937,7 @@
    "pct_off": 90,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Resolve%2096%20oz.%20Urine%20Destroyer%20Carpet%20Steam%20Cleaner"
@@ -950,7 +950,7 @@
    "pct_off": 89,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Delta%208-Spray%20Patterns%201.75%20GPM%206%20in.%20Wall%20Mount%20Fixed%20Shower%20Head%20in%20Chrome"
@@ -963,7 +963,7 @@
    "pct_off": 88,
    "qty": 409,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Simpson%20Strong-Tie%20LUS%20Galvanized%20Face-Mount%20Joist%20Hanger%20for%202x6%20Nominal%20Lumber"
@@ -976,7 +976,7 @@
    "pct_off": 88,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Commercial%20Electric%2052%20in.%20Matte%20Black/Wengue%20Indoor%20Reversible%20Replacement%20Fan%20"
@@ -989,7 +989,7 @@
    "pct_off": 86,
    "qty": 44,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Jeffrey%20Court%20Italian%20White%20Carrara%20.75%20in.%20x%2012%20in.%20Honed%20Marble%20Wall%20Pencil%20Ti"
@@ -1002,7 +1002,7 @@
    "pct_off": 86,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Cut%20to%20Size%20White%20Cordless%20Blackout%20Vinyl%20Roller%20Window%20Shade%2037.25%20in.%20W%20x%2072%20i"
@@ -1015,10 +1015,23 @@
    "pct_off": 85,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20Platinum%20Metal%20Pole%20Sockets"
+  },
+  {
+   "store_id": "664",
+   "title": "Vigoro Shelby Small Green Resin UV Resistant Round Planter with Drainage Holes (6 in. L x 6 in. W x 6 in. H)",
+   "price": 0.75,
+   "was": 4.97,
+   "pct_off": 85,
+   "qty": 50,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Shelby%20Small%20Green%20Resin%20UV%20Resistant%20Round%20Planter%20with%20Drainage%20Holes%20%28"
   },
   {
    "store_id": "664",
@@ -1028,7 +1041,7 @@
    "pct_off": 85,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Replacement%20Spark%20Plug%20for%20Honda%20Walk-Behind%20Mowers"
@@ -1041,7 +1054,7 @@
    "pct_off": 85,
    "qty": 98,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Greyed%20Oak%20Wood%2010%20MIL%20x%2012%20ft.%20Wide%20x%20Cut%20to%20Length%20Waterproof%20Vi"
@@ -1054,9 +1067,9 @@
    "pct_off": 85,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-2-12-in-star-drive-trim-head-exterior-wood-screws-1-lb-bo-5ca10222",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%202-1/2%20in.%20Star%20Drive%20Trim%20Head%20Exterior%20Wood%20Screws%201%20lb.-Box%20%28131"
   },
   {
@@ -1067,7 +1080,7 @@
    "pct_off": 85,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-1-spray-patterns-with-18-gpm-45-in-wall-mount-handheld-sho-33882744",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%201-Spray%20Patterns%20with%201.8%20GPM%204.5%20in.%20Wall%20Mount%20Handheld%20Shower%20Hea"
@@ -1080,9 +1093,9 @@
    "pct_off": 85,
    "qty": 12,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/natco-assorted-6-ft-x-8-ft-vinyl-unbound-remnant-5ac5fb2d",
    "hd_search_url": "https://www.homedepot.com/s/Natco%20Assorted%206%20ft.%20x%208%20ft.%20Vinyl%20Unbound%20Remnant"
   },
   {
@@ -1093,7 +1106,7 @@
    "pct_off": 85,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Lincoln%20Electric%20.035%20in.%20Innershield%20NR211-MP%20Flux-Core%20Welding%20Wire%20for%20Mild%20S"
@@ -1106,7 +1119,7 @@
    "pct_off": 85,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%2036%20in.%20Pry%20Bar"
@@ -1119,23 +1132,10 @@
    "pct_off": 85,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/vigoro-giselle-large-cream-plastic-round-planter-with-drainage-plug-18-8c23b773",
    "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Giselle%20Large%20Cream%20Plastic%20Round%20Planter%20with%20Drainage%20Plug%20%2818%20in.%20L%20x%20"
-  },
-  {
-   "store_id": "664",
-   "title": "Makita 3 lbs. 0.080 in. x 1,200 ft. Round Trimmer Line in Green",
-   "price": 6.24,
-   "was": 40.82,
-   "pct_off": 85,
-   "qty": 5,
-   "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/makita-3-lbs-0080-in-x-1200-ft-round-trimmer-line-in-green-53c7b1f3",
-   "hd_search_url": "https://www.homedepot.com/s/Makita%203%20lbs.%200.080%20in.%20x%201%2C200%20ft.%20Round%20Trimmer%20Line%20in%20Green"
   },
   {
    "store_id": "664",
@@ -1145,9 +1145,9 @@
    "pct_off": 85,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-1-in-self-drilling-lath-screw-5-lbs-box-880-piece-30b96cb2",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201%20in.%20Self%20Drilling%20Lath%20Screw%205%20lbs.-Box%20%28880-Piece%29"
   },
   {
@@ -1158,7 +1158,7 @@
    "pct_off": 85,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/KOHLER%20Ashan%203-Spray%20Wall%20Mount%20Handheld%20Showerhead%201.75%20GPM%20in%20Polished%20Chrome"
@@ -1171,7 +1171,7 @@
    "pct_off": 85,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Unique%20Home%20Designs%20Riviera%20Bronze%20Outswing%20Metal%20Hinged%20Screen%20Door"
@@ -1184,23 +1184,23 @@
    "pct_off": 85,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Enbrighten%20Black%20Color-Changing%20Outdoor%20Integrated%20LED%20Landscape%20Path%20Lights%20wit"
   },
   {
    "store_id": "664",
-   "title": "Milwaukee 0.095 in. x 20 ft. Pre-Cut Trimmer Line (5-Pack)",
-   "price": 3.74,
-   "was": 21.97,
+   "title": "Vigoro Lucinda 32 Qt. Blue Indoor Resin Planter with Knockout Drainage Holes Outdoor Safe (16 in. L x 16 in. W x 13 in. H)",
+   "price": 3.37,
+   "was": 19.97,
    "pct_off": 83,
-   "qty": 26,
+   "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/milwaukee-0095-in-x-20-ft-pre-cut-trimmer-line-5-pack-d184815e",
-   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%200.095%20in.%20x%2020%20ft.%20Pre-Cut%20Trimmer%20Line%20%285-Pack%29"
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Lucinda%2032%20Qt.%20Blue%20Indoor%20Resin%20Planter%20with%20Knockout%20Drainage%20Holes%20Out"
   },
   {
    "store_id": "664",
@@ -1210,7 +1210,7 @@
    "pct_off": 83,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Pool%20Time%20MAX%20Blue%2012%20lbs.%203%20in.%20Tablets%20Chlorinating"
@@ -1223,7 +1223,7 @@
    "pct_off": 83,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Ideal%20Pet%20Products%20Thru-the-Wall%207.25%20in.%20x%2013%20in.%20Wall%20Install%20Pet%20Door"
@@ -1236,7 +1236,7 @@
    "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/andersen-36-in-x-80-in-luminaire-black-for-single-entry-door-32-in-36-e2e51a4f",
    "hd_search_url": "https://www.homedepot.com/s/Andersen%2036%20in.%20x%2080%20in.%20LuminAire%20Black%20for%20Single%20Entry%20Door%2032%20in.-36%20in.%20Uni"
@@ -1249,7 +1249,7 @@
    "pct_off": 81,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/rev-a-shelf-chrome-steel-15-in-2-tier-pullout-basket-with-soft-close-ece6e448",
    "hd_search_url": "https://www.homedepot.com/s/Rev-A-Shelf%20Chrome%20Steel%2015%20in.%202-Tier%20Pullout%20Basket%20with%20Soft-Close"
@@ -1262,10 +1262,23 @@
    "pct_off": 81,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/glacier-bay-37-in-w-x-22-in-d-cultured-marble-white-rectangular-single-57594b6a",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2037%20in.%20W%20x%2022%20in.%20D%20Cultured%20Marble%20White%20Rectangular%20Single%20Sink%20Va"
+  },
+  {
+   "store_id": "664",
+   "title": "18 oz. 30W Lawn Mower Oil",
+   "price": 1.5,
+   "was": 7.47,
+   "pct_off": 80,
+   "qty": 126,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/18%20oz.%2030W%20Lawn%20Mower%20Oil"
   },
   {
    "store_id": "664",
@@ -1275,7 +1288,7 @@
    "pct_off": 80,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/glacier-bay-31-in-w-x-22-in-d-cultured-marble-white-rectangular-single-201758ca",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2031%20in.%20W%20x%2022%20in.%20D%20Cultured%20Marble%20White%20Rectangular%20Single%20Sink%20Va"
@@ -1288,7 +1301,7 @@
    "pct_off": 79,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-banbury-18-in-towel-bar-in-matte-black-a1514e8f",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Banbury%2018%20in.%20Towel%20Bar%20in%20Matte%20Black"
@@ -1301,7 +1314,7 @@
    "pct_off": 78,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-285-in-w-x-405-in-h-rectangular-plastic-framed-wall-bathro-f4088a2b",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2028.5%20in.%20W%20x%2040.5%20in.%20H%20Rectangular%20Plastic%20Framed%20Wall%20Bathroom%20Van"
@@ -1314,7 +1327,7 @@
    "pct_off": 77,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-18-in-w-x-68-in-h-frameless-rectangular-beveled-edge-bathr-67165cfd",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2018%20in.%20W%20x%2068%20in.%20H%20Frameless%20Rectangular%20Beveled%20Edge%20Bathroom%20Vani"
@@ -1327,7 +1340,7 @@
    "pct_off": 77,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%20ONE%2B%2018V%20Cordless%206%20Gal.%20Wet%20Dry%20Vacuum%20%28Tool%20Only%29"
@@ -1340,7 +1353,7 @@
    "pct_off": 76,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/lifx-low-voltage-black-rgb-integrated-led-smart-wi-fi-round-landscape-477c12e3",
    "hd_search_url": "https://www.homedepot.com/s/LIFX%20Low%20Voltage%20Black%20RGB%20Integrated%20LED%20Smart%20Wi-Fi%20Round%20Landscape%20Path%20Light"
@@ -1353,7 +1366,7 @@
    "pct_off": 76,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%20ONE%2B%20HP%2018V%20Cordless%20SWIFTClean%20Mid%20Size%20Spot%20and%20Carpet%20Cleaner%20%28Tool%20Onl"
@@ -1366,7 +1379,7 @@
    "pct_off": 76,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-31-in-w-x-22-in-d-solid-surface-white-recta-b38828b6",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2031%20in.%20W%20x%2022%20in.%20D%20Solid%20Surface%20White%20Rectangular%20U"
@@ -1379,7 +1392,7 @@
    "pct_off": 75,
    "qty": 24,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Battery%20Operated%20LED%20RGB%20Puck%20Lights%203-Pack"
@@ -1392,7 +1405,7 @@
    "pct_off": 75,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%2030%20ft.%20x%203%20in.%20Premium%20Heavy-Duty%20Ratchet%20Tie-Down%20Strap%20with%20Flat%20Hook"
@@ -1405,7 +1418,7 @@
    "pct_off": 75,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/unbranded-craft-home-filtered-handheld-shower-w-massage-brush-15-stage-6fad395e",
    "hd_search_url": "https://www.homedepot.com/s/Unbranded%20Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorin"
@@ -1418,7 +1431,7 @@
    "pct_off": 75,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Bel%20Air%20Lighting%205-Light%20Black%20Chandelier%20Light%20Fixture%20with%20Frosted%20Glass%20Shade"
@@ -1431,7 +1444,7 @@
    "pct_off": 75,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/stanley-31-in-h-plastic-folding-sawhorse-2-pack-a5e74352",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%2031%20in.%20H%20Plastic%20Folding%20Sawhorse%20%282%20Pack%29"
@@ -1444,7 +1457,7 @@
    "pct_off": 75,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/lifx-low-voltage-1600-lumens-black-rgb-integrated-led-smart-wi-fi-land-ecc3da9e",
    "hd_search_url": "https://www.homedepot.com/s/LIFX%20Low%20Voltage%201600%20Lumens%20Black%20RGB%20Integrated%20LED%20Smart%20Wi-Fi%20Landscape%20Spot"
@@ -1457,10 +1470,23 @@
    "pct_off": 75,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ryobi-one-18v-cordless-vortex-telescoping-power-scrubber-tool-only-86d74925",
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%20ONE%2B%2018V%20Cordless%20VORTEX%20Telescoping%20Power%20Scrubber%20%28Tool%20Only%29"
+  },
+  {
+   "store_id": "664",
+   "title": "DEWALT 20V MAX 22 in. Cordless Battery Powered Pole Hedge Trimmer (Tool Only)",
+   "price": 44.75,
+   "was": 179.0,
+   "pct_off": 75,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%2022%20in.%20Cordless%20Battery%20Powered%20Pole%20Hedge%20Trimmer%20%28Tool%20Only%29"
   },
   {
    "store_id": "664",
@@ -1470,7 +1496,7 @@
    "pct_off": 75,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/milwaukee-m18-fuel-18v-lithium-ion-brushless-cordless-6-12-in-circular-bc9cddaa",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%20M18%20FUEL%2018V%20Lithium-Ion%20Brushless%20Cordless%206-1/2%20in.%20Circular%20Saw%20%28To"
@@ -1483,7 +1509,7 @@
    "pct_off": 75,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ryobi-40v-hp-brushless-26-in-cordless-battery-hedge-trimmer-with-20-ah-c6c811d3",
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%2040V%20HP%20Brushless%2026%20in.%20Cordless%20Battery%20Hedge%20Trimmer%20with%202.0%20Ah%20Battery"
@@ -1496,7 +1522,7 @@
    "pct_off": 75,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/CASTICO%2048%20in.%20L%20x%2034%20in.%20W%20x%201.125%20in.%20H%20Solid%20Composite%20Stone%20Shower%20Pan%20Base%20"
@@ -1509,7 +1535,7 @@
    "pct_off": 75,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%20M18%2018V%20Lithium-Ion%20PACKOUT%206-Port%20Rapid%20Charger"
@@ -1522,7 +1548,7 @@
    "pct_off": 75,
    "qty": 27,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%20M18%2018-Volt%20Lithium-Ion%20REDLITHIUM%20FORGE%20Starter%20Kit%20with%208.0Ah%20Batter"
@@ -1535,7 +1561,7 @@
    "pct_off": 74,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2037%20in.%20W%20x%2019%20in.%20D%20Cultured%20Marble%20White%20Round%20Single%20Sink%20Vanity%20T"
@@ -1548,23 +1574,10 @@
    "pct_off": 73,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Schlage%20Latitude%20Satin%20Nickel%20Classic%20Keyed%20Entry%20Door%20Handle"
-  },
-  {
-   "store_id": "664",
-   "title": "TrafficMaster - Hillside Hickory Oak 6 MIL x 6 in. x 36 in. Waterproof Click Lock Vinyl Plank Flooring (23.95 sq. ft. /case)",
-   "price": 12.49,
-   "was": 42.87,
-   "pct_off": 71,
-   "qty": 62,
-   "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20-%20Hillside%20Hickory%20Oak%206%20MIL%20x%206%20in.%20x%2036%20in.%20Waterproof%20Click%20Loc"
   },
   {
    "store_id": "664",
@@ -1574,10 +1587,36 @@
    "pct_off": 69,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Bratten%2033%20in.%20Drop-In%20Single%20Bowl%2018%20Gauge%20Stainless%20Steel%20Kitchen%20"
+  },
+  {
+   "store_id": "664",
+   "title": "Vigoro 14 in. Eleanora Cream Plastic Self-Watering Round Outdoor Planter (14 in. L x 14 in. W x 14.5 in. H)",
+   "price": 4.54,
+   "was": 12.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Vigoro%2014%20in.%20Eleanora%20Cream%20Plastic%20Self-Watering%20Round%20Outdoor%20Planter%20%2814%20in."
+  },
+  {
+   "store_id": "664",
+   "title": "Vigoro Eleanora Large Cream Plastic Self-Watering Lightweight Round Planter (16 in. L x 16 in. W x 11.4 in. H)",
+   "price": 5.24,
+   "was": 14.97,
+   "pct_off": 65,
+   "qty": 8,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Eleanora%20Large%20Cream%20Plastic%20Self-Watering%20Lightweight%20Round%20Planter%20%2816%20"
   },
   {
    "store_id": "664",
@@ -1587,9 +1626,9 @@
    "pct_off": 65,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-ripstop-hi-dexterity-performance-work-glove-with-touchsc-d8fd56a3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capab"
   },
   {
@@ -1600,10 +1639,49 @@
    "pct_off": 65,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Wal-Board%20Tools%204%20in.%20Wal-Pro%20Stainless%20Steel%20Joint%20Knife"
+  },
+  {
+   "store_id": "664",
+   "title": "Master Flow 10 in. x 6 in. to 6 in. Universal Register Box with Flange",
+   "price": 6.99,
+   "was": 19.98,
+   "pct_off": 65,
+   "qty": 15,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Master%20Flow%2010%20in.%20x%206%20in.%20to%206%20in.%20Universal%20Register%20Box%20with%20Flange"
+  },
+  {
+   "store_id": "664",
+   "title": "Vigoro 12 in. Aurelia Blue Patina High-Density Resin Round Planter (12 in. L x 12 in. W x 10.4 in. H)",
+   "price": 6.99,
+   "was": 19.97,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Vigoro%2012%20in.%20Aurelia%20Blue%20Patina%20High-Density%20Resin%20Round%20Planter%20%2812%20in.%20L%20x%201"
+  },
+  {
+   "store_id": "664",
+   "title": "Vigoro 15 in. Aurelia Large Blue Patina Resin Indoor Outdoor Planter (15 in. L x 15 in. W x 14.2 in. H)",
+   "price": 8.74,
+   "was": 24.97,
+   "pct_off": 65,
+   "qty": 10,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Vigoro%2015%20in.%20Aurelia%20Large%20Blue%20Patina%20Resin%20Indoor%20Outdoor%20Planter%20%2815%20in.%20L%20x"
   },
   {
    "store_id": "664",
@@ -1613,9 +1691,9 @@
    "pct_off": 65,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-1-12-in-black-6-lobe-drive-exterior-flat-head-multi-mater-bbc3ae2d",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-1/2%20in.%20Black%206-Lobe%20Drive%20Exterior%20Flat%20Head%20Multi-Material%20Scr"
   },
   {
@@ -1626,7 +1704,7 @@
    "pct_off": 65,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Natural%20Wood%20Parquet%203%20MIL%20x%2012%20in.%20W%20x%2012%20in.%20L%20Peel%20and%20Stick%20Wa"
@@ -1639,7 +1717,7 @@
    "pct_off": 65,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/trafficmaster-golden-travertine-3-mil-x-24-in-w-x-12-inl-peel-and-stic-8e9198b3",
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Golden%20Travertine%203%20mil%20x%2024%20in.%20W%20x%2012%20in.L%20Peel%20and%20Stick%20Water%20"
@@ -1652,7 +1730,7 @@
    "pct_off": 65,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/trafficmaster-grey-marble-3-mil-x-24-in-w-x-12-in-l-peel-and-stick-wat-6200b9d8",
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20-%20Grey%20Marble%203%20MIL%20x%2024%20in.%20W%20x%2012%20in.%20L%20Peel%20and%20Stick%20Water%20Res"
@@ -1665,7 +1743,7 @@
    "pct_off": 65,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20-%20Greige%20Petrified%20Wood%203%20mil%20x%2024%20in.%20W%20x%2012%20in.%20L%20Peel%20and%20Stick"
@@ -1678,7 +1756,7 @@
    "pct_off": 65,
    "qty": 48,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Lifeproof%20Inverness%20Travertine%2022%20MIL%20x%2011.9%20in.%20W%20x%2023.8%20in.%20L%20Click%20Lock%20Water"
@@ -1691,7 +1769,7 @@
    "pct_off": 65,
    "qty": 59,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20-%20Cherry%204%20MIL%20x%206%20in.%20W%20x%2036%20in.%20L%20Grip%20Strip%20Water%20Resistant%20Lux"
@@ -1704,7 +1782,7 @@
    "pct_off": 65,
    "qty": 42,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Khaki%20Oak%204%20MIL%20x%206%20in.%20W%20x%2036%20in.%20L%20Grip%20Strip%20Water%20Resistant%20Lu"
@@ -1717,7 +1795,7 @@
    "pct_off": 65,
    "qty": 40,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Alberta%20Spruce%204%20MIL%20x%206%20in.%20W%20x%2036%20in.%20L%20Grip%20Strip%20Water%20Resista"
@@ -1730,10 +1808,127 @@
    "pct_off": 65,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/trafficmaster-beige-oak-3-mil-x-6-in-w-x-36-in-l-peel-and-stick-water-67724dc4",
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Beige%20Oak%203%20MIL%20x%206%20in%20W%20x%2036%20in%20L%20Peel%20and%20Stick%20Water%20Resistant%20"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay 33 in. Drop-In 50/50 Double Bowl 22 Gauge Stainless Steel Kitchen Sink",
+   "price": 27.65,
+   "was": 79.0,
+   "pct_off": 65,
+   "qty": 8,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2033%20in.%20Drop-In%2050/50%20Double%20Bowl%2022%20Gauge%20Stainless%20Steel%20Kitchen%20Si"
+  },
+  {
+   "store_id": "664",
+   "title": "Home Decorators Collection Cut-to-Size Off White Cordless Light Filtering Fabric Roller Window Shade 73.25 in. W x 72 in. L",
+   "price": 41.65,
+   "was": 119.0,
+   "pct_off": 65,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Cut-to-Size%20Off%20White%20Cordless%20Light%20Filtering%20Fabric"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay 33 in. Drop-In Single Bowl 20 Gauge Stainless Steel Kitchen Sink",
+   "price": 45.15,
+   "was": 129.0,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2033%20in.%20Drop-In%20Single%20Bowl%2020%20Gauge%20Stainless%20Steel%20Kitchen%20Sink"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay 25 in. Drop-In Single Bowl 20 Gauge Stainless Steel Kitchen Sink with Faucet and Sprayer",
+   "price": 48.65,
+   "was": 139.0,
+   "pct_off": 65,
+   "qty": 1,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2025%20in.%20Drop-In%20Single%20Bowl%2020%20Gauge%20Stainless%20Steel%20Kitchen%20Sink%20wit"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay 33 in. Drop-In 50/50 Double Bowl 20 Gauge Stainless Steel Kitchen Sink with Faucet and Sprayer",
+   "price": 52.15,
+   "was": 149.0,
+   "pct_off": 65,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2033%20in.%20Drop-In%2050/50%20Double%20Bowl%2020%20Gauge%20Stainless%20Steel%20Kitchen%20Si"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay Tight Radius 31 in. Undermount Single Bowl 18 Gauge Stainless Steel Kitchen Sink with Accessories",
+   "price": 87.15,
+   "was": 249.0,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Tight%20Radius%2031%20in.%20Undermount%20Single%20Bowl%2018%20Gauge%20Stainless%20Steel%20"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay Bratten 33 in. Drop-In 60/40 Double Bowl 18 Gauge Stainless Steel Kitchen Sink with Pull-Down Faucet",
+   "price": 122.15,
+   "was": 349.0,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Bratten%2033%20in.%20Drop-In%2060/40%20Double%20Bowl%2018%20Gauge%20Stainless%20Steel%20Ki"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay Dolancourt Tight Radius 33 in. Drop-In Single Bowl 18G Stainless Steel Workstation Kitchen Sink with Spring Neck Faucet",
+   "price": 139.65,
+   "was": 399.0,
+   "pct_off": 65,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Dolancourt%20Tight%20Radius%2033%20in.%20Drop-In%20Single%20Bowl%2018G%20Stainless%20Ste"
+  },
+  {
+   "store_id": "664",
+   "title": "SINKOLOGY Bradstreet II 33 in. Farmhouse/Apron-Front Undermount Single Bowl Crisp White Fireclay Workstation Kitchen Sink",
+   "price": 192.15,
+   "was": 549.0,
+   "pct_off": 65,
+   "qty": 1,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/SINKOLOGY%20Bradstreet%20II%2033%20in.%20Farmhouse/Apron-Front%20Undermount%20Single%20Bowl%20Cris"
   },
   {
    "store_id": "664",
@@ -1743,7 +1938,7 @@
    "pct_off": 65,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%20M18%20FUEL%2010%20in.%2018V%20Lithium-Ion%20Brushless%20Electric%20Cordless%20Telescopin"
@@ -1756,7 +1951,7 @@
    "pct_off": 62,
    "qty": 51,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -1769,7 +1964,7 @@
    "pct_off": 60,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/1538-in-3-light-white-flush-mount-ceiling-light-fixture-with-frosted-s-e9a211fc",
    "hd_search_url": "https://www.homedepot.com/s/15.38%20in.%203-Light%20White%20Flush%20Mount%20Ceiling%20Light%20Fixture%20with%20Frosted%20Swirl%20Gla"
@@ -1782,10 +1977,23 @@
    "pct_off": 60,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/glacier-bay-49-in-w-x-22-in-d-cultured-marble-white-round-single-sink-d3c6bb4e",
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2049%20in.%20W%20x%2022%20in.%20D%20Cultured%20Marble%20White%20Round%20Single%20Sink%20Vanity%20T"
+  },
+  {
+   "store_id": "664",
+   "title": "Vissani 30 in. 18.7 cu. ft. Bottom Freezer Refrigerator in Fingerprint Resistant Stainless Steel, Garage Ready",
+   "price": 200.0,
+   "was": 499.0,
+   "pct_off": 60,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2049%20in.%20W%20x%2022%20in.%20D%20Cultured%20Marble%20White%20Round%20Single%20Sink%20Vanity%20T"
+   "hd_search_url": "https://www.homedepot.com/s/Vissani%2030%20in.%2018.7%20cu.%20ft.%20Bottom%20Freezer%20Refrigerator%20in%20Fingerprint%20Resistant"
   },
   {
    "store_id": "664",
@@ -1795,7 +2003,7 @@
    "pct_off": 57,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hampton-bay-low-voltage-20-watt-bi-pin-black-outdoor-landscape-flood-l-aba8aa7b",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20Low%20Voltage%2020-Watt%20%28Bi-Pin%29%20Black%20Outdoor%20Landscape%20Flood%20Light"
@@ -1808,9 +2016,9 @@
    "pct_off": 56,
    "qty": 206,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-876f2da3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to"
   },
   {
@@ -1821,7 +2029,7 @@
    "pct_off": 55,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/smart%20tiles%20Crescendo%20Agati%20Gray%209.73%20in.%20x%209.36%20in.%20Vinyl%20Peel%20and%20Stick%20Tile%20%28"
@@ -1834,7 +2042,7 @@
    "pct_off": 54,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Pond%20Skins%207%20ft.%20x%2010%20ft.%20HDPE%20Liner"
@@ -1847,7 +2055,7 @@
    "pct_off": 54,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Pond%20Skins%2010%20ft.%20x%2013%20ft.%20HDPE%20Liner"
@@ -1860,7 +2068,7 @@
    "pct_off": 51,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Zenith%2016.1%20in.%20W.%20x%2020.1%20in.%20H%20Rectangular%20Plastic%20Medicine%20Cabinet%20with%20Stainl"
@@ -1873,7 +2081,7 @@
    "pct_off": 51,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ryobi-one-8-in-18v-cordless-cultivator-tool-only-5d44902d",
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%20ONE%2B%208%20in.%2018V%20Cordless%20Cultivator%20%28Tool-Only%29"
@@ -1884,11 +2092,11 @@
    "price": 7.99,
    "was": 15.98,
    "pct_off": 50,
-   "qty": 3,
+   "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/moen-adler-toilet-paper-holder-in-chrome-a77858b6",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Adler%20Toilet%20Paper%20Holder%20in%20Chrome"
   },
   {
@@ -1899,7 +2107,7 @@
    "pct_off": 50,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Parsons%2018in%20Towel%20Bar%20in%20Brushed%20Gold"
@@ -1912,7 +2120,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Parsons%2024%20in.%20Towel%20Bar%20Brushed%20Gold"
@@ -1925,9 +2133,9 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/delta-greenwich-24-in-wall-mounted-towel-bar-in-spotshield-brushed-nic-acca8e14",
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Greenwich%2024%20in.%20Wall%20Mounted%20Towel%20Bar%20in%20SpotShield%20Brushed%20Nickel"
   },
   {
@@ -1938,9 +2146,9 @@
    "pct_off": 50,
    "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/everbilt-oversized-folding-bag-chair-ea95be23",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20OVERSIZED%20FOLDING%20BAG%20CHAIR"
   },
   {
@@ -1951,9 +2159,9 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/delta-everly-24-in-wall-mount-double-towel-bar-bath-hardware-accessory-3ced6198",
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Everly%2024%20in.%20Wall%20Mount%20Double%20Towel%20Bar%20Bath%20Hardware%20Accessory%20in%20Brush"
   },
   {
@@ -1964,7 +2172,7 @@
    "pct_off": 50,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%2013%20in.%20Cordless%20Battery%20Powered%20String%20Trimmer%20%28Tool%20Only%29"
@@ -1977,7 +2185,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/dewalt-20v-max-14-in-brushless-cordless-battery-powered-foldable-strin-137eb463",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%2014%20in.%20Brushless%20Cordless%20Battery%20Powered%20Foldable%20String%20Trimmer"
@@ -1990,7 +2198,7 @@
    "pct_off": 50,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Makita%20116%20MPH%20459%20CFM%2018V%20LXT%20Lithium-Ion%20Brushless%20Cordless%20Leaf%20Blower%20%28Tool-"
@@ -2003,7 +2211,7 @@
    "pct_off": 50,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
@@ -2016,9 +2224,9 @@
    "pct_off": 45,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -2029,7 +2237,7 @@
    "pct_off": 39,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hampton-bay-240-lumen-low-voltage-millennium-black-adjustable-light-co-03b229ee",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20240%20Lumen%20Low%20Voltage%20Millennium%20Black%20Adjustable%20Light%20Color%20Integr"
@@ -2042,7 +2250,7 @@
    "pct_off": 35,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/pennington-30-lbs-smart-patch-sun-and-shade-west-grass-seed-with-mulch-c5c34b10",
    "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
@@ -2055,7 +2263,7 @@
    "pct_off": 32,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/off-active-insect-repellent-i-sweat-resistant-mosquito-spray-with-deet-ca182b9e",
    "hd_search_url": "https://www.homedepot.com/s/OFF%21%20Active%20Insect%20Repellent%20I%2C%20Sweat%20Resistant%20Mosquito%20Spray%20with%20DEET%2C%206%20oz."
@@ -2068,9 +2276,9 @@
    "pct_off": 29,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -2081,7 +2289,7 @@
    "pct_off": 25,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/everbilt-14-x-1-in-self-drilling-screw-with-neoprene-washer-1-lb-box-6-2445d5bc",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2314%20x%201%20in.%20Self-Drilling%20Screw%20with%20Neoprene%20Washer%201%20lb.-Box%20%2862-Piec"
@@ -2094,7 +2302,7 @@
    "pct_off": 25,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hampton-bay-solar-50-lumens-black-outdoor-integrated-led-adjustable-be-11367bf8",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20Solar%2050%20Lumens%20Black%20Outdoor%20Integrated%20LED%20Adjustable%20Beam%20Spotlig"
@@ -2107,7 +2315,7 @@
    "pct_off": 20,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/husky-8-in-1-precision-torx-screwdriver-set-c88c06e7",
    "hd_search_url": "https://www.homedepot.com/s/Husky%208-in-1%20Precision%20Torx%20Screwdriver%20Set"
@@ -2120,7 +2328,7 @@
    "pct_off": 20,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/everbilt-8-32-x-916-in-phillips-drive-truss-head-lath-sharp-point-scre-6abfb687",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238-32%20x%209/16%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb."
@@ -2133,7 +2341,7 @@
    "pct_off": 20,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/everbilt-12-1-in-external-hex-flange-hex-head-self-drilling-screw-1-lb-e2fd3002",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%201%20in.%20External%20Hex%20Flange%20Hex-Head%20Self-Drilling%20Screw%201%20lb.-Box%20%281"
@@ -2144,9 +2352,9 @@
    "price": 10.96,
    "was": 13.7,
    "pct_off": 20,
-   "qty": 3,
+   "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-1-in-phillips-drive-truss-head-lath-sharp-point-screw-1-l-8d33522f",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box%20%28"
@@ -2159,7 +2367,7 @@
    "pct_off": 20,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-1-58-in-phillips-drive-truss-head-lath-sharp-point-screw-f23ab5d9",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-5/8%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-B"
@@ -2172,7 +2380,7 @@
    "pct_off": 20,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/husky-torx-screwdriver-set-5-piece-58a3499b",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Torx%20Screwdriver%20Set%20%285-Piece%29"
@@ -2185,7 +2393,7 @@
    "pct_off": 20,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/everbilt-12-x-1-12-in-flange-hex-head-hex-drive-self-drilling-screw-wi-32c399a2",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201-1/2%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neop"
@@ -2198,7 +2406,7 @@
    "pct_off": 13,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Interchangeable%20Blade%20Screwdriver%20Set%20%2810-Piece%29"
@@ -2211,7 +2419,7 @@
    "pct_off": 10,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-5-spray-43-in-pet-shower-single-handheld-wall-mount-handhe-bbe9cd1a",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%205-Spray%204.3%20in.%20Pet%20Shower%20Single%20Handheld%20Wall%20Mount%20Handheld%20Showe"
@@ -2224,7 +2432,7 @@
    "pct_off": 6,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/22oz%20Milled%20Face%20Framing%20Hammer%20and%2015%22%20Pry%20Bar"
@@ -2237,9 +2445,9 @@
    "pct_off": null,
    "qty": 17,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/daltile-restore-bright-white-6-in-x-6-in-ceramic-wall-tile-025-sq-ft-e-15a50961",
    "hd_search_url": "https://www.homedepot.com/s/Daltile%20Restore%20Bright%20White%206%20in.%20x%206%20in.%20Ceramic%20Wall%20Tile%20%280.25%20sq.%20ft./%20Each"
   },
   {
@@ -2250,7 +2458,7 @@
    "pct_off": null,
    "qty": 648,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/FINISHED%20ELEGANCE%20205%201%20in.%20x%201%20in.%20Finished%20MDF%20Outside%20Corner%20Moulding%20%28Sold%20b"
@@ -2263,7 +2471,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Prime-Line%20Drawer%20Track%20Guide%20Kit%2C%201-1/8%20in.%2C%20Plastic%2C%20Green%20%282-pack%29"
@@ -2276,7 +2484,7 @@
    "pct_off": null,
    "qty": 36,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%206%20in.%2014/18%20TPI%20Bi-Metal%20Reciprocating%20Saw%20Blade%20for%20Medium%20Metal"
@@ -2287,9 +2495,9 @@
    "price": 3.97,
    "was": null,
    "pct_off": null,
-   "qty": 19,
+   "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DIABLO%206%20in.%208/14%20TPI%20Bi-Metal%20Reciprocating%20Saw%20Blade%20for%20General%20Purpose%20Cuts"
@@ -2302,7 +2510,7 @@
    "pct_off": null,
    "qty": 688,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/earthgro-earthgro-15-cu-ft-brown-wood-shredded-bagged-mulch-56a74019",
    "hd_search_url": "https://www.homedepot.com/s/Earthgro%20Earthgro%201.5%20cu.%20ft.%20Brown%20Wood%20Shredded%20Bagged%20Mulch"
@@ -2315,7 +2523,7 @@
    "pct_off": null,
    "qty": 17,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/elkay-1-12-in-stainless-steel-kitchen-sink-faucet-hole-cover-add2181b",
    "hd_search_url": "https://www.homedepot.com/s/Elkay%201-1/2%20in.%20Stainless%20Steel%20Kitchen%20Sink%20Faucet%20Hole%20Cover"
@@ -2328,7 +2536,7 @@
    "pct_off": null,
    "qty": 60,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/HDX%2020%20in.%20x%2025%20in.%20x%201%20in.%20Standard%20Pleated%20Air%20Filter%20FPR%205%2C%20MERV%208"
@@ -2341,7 +2549,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Prime-Line%20Bi-Fold%20Door%20Top%20Pivot%20and%20Guide%20Wheel%20%282-pack%29"
@@ -2354,7 +2562,7 @@
    "pct_off": null,
    "qty": 15,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Old%20English%208%20oz.%20Scratch%20Cover%20for%20Light%20Woods"
@@ -2367,7 +2575,7 @@
    "pct_off": null,
    "qty": 12,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Liberty%2024%20in.%20Wall%20Mounted%20Replacement%20Towel%20Bar%20Rod%20in%20Clear"
@@ -2380,7 +2588,7 @@
    "pct_off": null,
    "qty": 19,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Old%20English%208%20oz.%20Scratch%20Cover%20for%20Dark%20Woods"
@@ -2393,9 +2601,9 @@
    "pct_off": null,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/prime-line-34-in-back-offset-1-in-nylon-roller-closet-door-roller-cox-0abe12bf",
    "hd_search_url": "https://www.homedepot.com/s/Prime-Line%203/4%20in.%20Back%20Offset%2C%201%20in.%20Nylon%20Roller%20Closet%20Door%20Roller%2C%20Cox"
   },
   {
@@ -2406,7 +2614,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Woolite%20Carpet%20and%20Upholstery%20Foam%20Cleaner%2012%20oz."
@@ -2419,7 +2627,7 @@
    "pct_off": null,
    "qty": 79,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/msi-amalfi-cafe-interlocking-12-in-x-12-in-x-024-in-glassporcelain-mes-7586de0a",
    "hd_search_url": "https://www.homedepot.com/s/MSI%20Amalfi%20Cafe%20Interlocking%2012%20in.%20x%2012%20in.%20x%200.24%20in.%20Glass/Porcelain%20Mesh-Mou"
@@ -2432,7 +2640,7 @@
    "pct_off": null,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-4-piece-industrial-quick-connect-kit-098e1e3e",
    "hd_search_url": "https://www.homedepot.com/s/Husky%204-Piece%20Industrial%20Quick%20Connect%20Kit"
@@ -2445,7 +2653,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/defiant-satin-nickel-t-strike-558ded46",
    "hd_search_url": "https://www.homedepot.com/s/Defiant%20Satin%20Nickel%20T-Strike"
@@ -2458,7 +2666,7 @@
    "pct_off": null,
    "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%209%20in.%203%20TPI%20Pruning%20Carbide%20Teeth%20Wood%20Cutting%20SAWZALL%20Reciprocating%20S"
@@ -2471,7 +2679,7 @@
    "pct_off": null,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/commercial-electric-6-ft-vga-cable-black-e0a87a99",
    "hd_search_url": "https://www.homedepot.com/s/Commercial%20Electric%206%20ft.%20VGA%20Cable-Black"
@@ -2482,9 +2690,9 @@
    "price": 9.98,
    "was": null,
    "pct_off": null,
-   "qty": 14,
+   "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%206%20x%201%20in.%20Black%206-Lobe%20Torx%20Drive%20Exterior%20Flat%20Head%20Multi-Material%20Scr"
@@ -2497,7 +2705,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Pledge%2014.2%20oz.%20Fresh%20Citrus%20Antibacterial%20All-Purpose%20Cleaner%20Spray"
@@ -2510,7 +2718,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/GE%20Universal%20Whole%20House%20Replacement%20Water%20Filter%20Cartridge%20%282-Pack%29"
@@ -2523,7 +2731,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Wal-Board%20Tools%20Drywall%20Rasp%20No%20Rails%2C%20with%20Soft%20Grip%20Handle"
@@ -2536,23 +2744,10 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Pecan%20Wood%20Chunks"
-  },
-  {
-   "store_id": "664",
-   "title": "Prime-Line Steel, Mirrored Wardrobe Door Roller Assembly, Cox",
-   "price": 12.47,
-   "was": null,
-   "pct_off": null,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Prime-Line%20Steel%2C%20Mirrored%20Wardrobe%20Door%20Roller%20Assembly%2C%20Cox"
   },
   {
    "store_id": "664",
@@ -2562,7 +2757,7 @@
    "pct_off": null,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/SPAX%20%2310%20x%202-1/2%20in.%20Interior%20Wafer%20Head%20Wood%20Screws%20Cabinet%20Torx%20T-Star%20Plus%20%287"
@@ -2575,7 +2770,7 @@
    "pct_off": null,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/everbilt-10-in-x-6-in-3-way-steel-fixed-curved-blade-wallceiling-regis-f04e2ecc",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%2010%20in.%20x%206%20in.%203-Way%20Steel%20Fixed%20Curved%20Blade%20Wall/Ceiling%20Register%20in%20"
@@ -2588,7 +2783,7 @@
    "pct_off": null,
    "qty": 46,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Round%20Enameled%20Wood%20Toilet%20Seat%20in%20White"
@@ -2601,7 +2796,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Legrand%20Wiremold%20Non-Metallic%20PVC%20Raceway%202%20Gang%20Outlet%20Box%2C%20White"
@@ -2614,7 +2809,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20Lithium%20Phosphate%20400mAh%20Solar%20Rechargeable%2014430%20Batteries%20%282-Pack%29"
@@ -2627,7 +2822,7 @@
    "pct_off": null,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/spax-8-x-1-14-in-exterior-flat-head-deck-wood-screws-construction-torx-e2fdd3a4",
    "hd_search_url": "https://www.homedepot.com/s/SPAX%20%238%20x%201-1/4%20in.%20Exterior%20Flat%20Head%20Deck%20Wood%20Screws%20Construction%20Torx%20T-Star"
@@ -2640,7 +2835,7 @@
    "pct_off": null,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Avanti%20Pro%20Bi-Metal%20Reciprocating%20Saw%20Blade%20Set%20%289-Piece%29"
@@ -2653,7 +2848,7 @@
    "pct_off": null,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Reedley%2016%20in.%20Dia.%20x%2011.5%20in.%20H%20Medium%20Kentucky%20Walnut%20Brown%20Round%20Light"
@@ -2666,7 +2861,7 @@
    "pct_off": null,
    "qty": 15,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/betterbeam-raya-11-in-gold-finish-modern-rechargeable-integrated-led-t-e3214dea",
    "hd_search_url": "https://www.homedepot.com/s/BETTERBEAM%20Raya%2011%20in.%20Gold%20Finish%20Modern%20Rechargeable%20Integrated%20LED%20Table%20Lamp"
@@ -2679,7 +2874,7 @@
    "pct_off": null,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Tapcon%201/4%20in.%20x%202-1/8%20in.%20Steel%20Hex-Washer-Head%20Stucco%20Anchors%20with%20Drill%20Bit%20%28"
@@ -2692,9 +2887,9 @@
    "pct_off": null,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/delta-greenwich-double-towel-hook-in-chrome-c0dbf138",
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Greenwich%20Double%20Towel%20Hook%20in%20Chrome"
   },
   {
@@ -2705,7 +2900,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%201/4%20in.%20x%2025%20ft.%20Polyurethane%20Recoil%20Hose"
@@ -2718,7 +2913,7 @@
    "pct_off": null,
    "qty": 12,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Eden%20Medium%20White%20Resin%20Lightweight%20Self-Watering%20Square%20Planter%20%2814.1%20in"
@@ -2731,7 +2926,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Tzumi%206%20ft.%20Ultra%20Tough%20Lightning%20Cable"
@@ -2744,7 +2939,7 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Prime-Line%20Satin%20Nickel%2C%20Pocket%20Door%20Pull"
@@ -2757,7 +2952,7 @@
    "pct_off": null,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/EnduroShield%20Glass%20Treatment%20Kit%20with%202%20oz.%20Coating%20and%204.2%20oz.%20Cleaner%20for%20Glas"
@@ -2770,9 +2965,9 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/delta-greenwich-toilet-paper-holder-in-chrome-99f0c34c",
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Greenwich%20Toilet%20Paper%20Holder%20in%20Chrome"
   },
   {
@@ -2783,7 +2978,7 @@
    "pct_off": null,
    "qty": 53,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Tri-PLY%20Underlayment%20%28Common%3A%205.0%20mm%20x%204%20ft.%20x%204%20ft.%3B%20Actual%3A%200.196%20in.%20x%2047.75%20"
@@ -2796,9 +2991,9 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/ridgid-5-in-diamond-multi-cutting-blade-5b71196f",
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%205%20in.%20Diamond%20Multi-Cutting%20Blade"
   },
   {
@@ -2809,7 +3004,7 @@
    "pct_off": null,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/18%20in.%20Black%20Snap%20Install%20Hook%20Rack%20with%204%20Satin%20Nickel%20Pill%20Top%20Hooks"
@@ -2822,7 +3017,7 @@
    "pct_off": null,
    "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/BEMIS%20Richfield%20Elongated%20Enameled%20Wood%20Toilet%20Seat%20in%20White%20Never%20Loosens%20and%20R"
@@ -2835,7 +3030,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Franklin%20Brass%20%282-Pack%29%20Futura%2018%20in.%20Wall%20Mount%20Towel%20Bar%20Bath%20Hardware%20Accesso"
@@ -2848,7 +3043,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Prime-Line%203%20in.%20-%2015/16%20in.%20Gray%20Diecast%20Sliding%20Patio%20Door%20Handle%20with%20Wood%20Ha"
@@ -2861,7 +3056,7 @@
    "pct_off": null,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/MSI%20Alexandra%20White%2012%20in.%20x%2024%20in.%20Matte%20Porcelain%20Marble%20Look%20Floor%20and%20Wall%20T"
@@ -2874,7 +3069,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/delta-greenwich-18-in-wall-mounted-towel-bar-in-chrome-3700ef77",
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Greenwich%2018%20in.%20Wall%20Mounted%20Towel%20Bar%20in%20Chrome"
@@ -2887,7 +3082,7 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/pfister-wall-mounted-ladera-towel-ring-in-spot-defense-brushed-nickel-5cb84395",
    "hd_search_url": "https://www.homedepot.com/s/Pfister%20Wall%20Mounted%20Ladera%20Towel%20Ring%20in%20Spot%20Defense%20Brushed%20Nickel"
@@ -2900,7 +3095,7 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Vigoro%2015%20in.%20Large%20Sage%20Green%20Resin%20Round%20Indoor%20Outdoor%20Planter%20with%20Drain%20Plu"
@@ -2911,9 +3106,9 @@
    "price": 29.98,
    "was": null,
    "pct_off": null,
-   "qty": 15,
+   "qty": 14,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/BEMIS%20Jamestown%20Round%20Soft%20Close%20with%20Adjustability%20Never%20Loosens%20Enameled%20Wood%20"
@@ -2924,9 +3119,9 @@
    "price": 29.98,
    "was": null,
    "pct_off": null,
-   "qty": 406,
+   "qty": 403,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Tzumi%20Super%20Bass%20Jobsite%20Speaker"
@@ -2939,7 +3134,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/fire-tv-stick-4k-plus-newest-model-cb25ae4e",
    "hd_search_url": "https://www.homedepot.com/s/Fire%20TV%20Stick%204K%20Plus%20%28Newest%20Model%29"
@@ -2950,9 +3145,9 @@
    "price": 34.98,
    "was": null,
    "pct_off": null,
-   "qty": 4,
+   "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/KOHLER%20Stonewood%20Elongated%20Toilet%20Seat%20in%20White"
@@ -2965,7 +3160,7 @@
    "pct_off": null,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Powercare%20Deck%20Belt%20for%2046%20in.%20cut%20Craftsman%2C%20Husqvarna%2C%20Poulan%20mowers%2C%20Replaces"
@@ -2978,7 +3173,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Leviton%2015%20Amp%20125-Volt%20Combo%20Self-Test%20Tamper-Resistant%20GFCI%20Outlet%20and%20Switch%2C"
@@ -2991,7 +3186,7 @@
    "pct_off": null,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%20ONE%2B%2018V%20Cordless%20High%20Volume%20Inflator%20%28Tool%20Only%29"
@@ -3002,9 +3197,9 @@
    "price": 39.98,
    "was": null,
    "pct_off": null,
-   "qty": 12,
+   "qty": 10,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/KOHLER%20Cachet%20Elongated%20Antimicrobial%2C%20Soft%20Close%20Toilet%20Seat%20in%20White"
@@ -3017,23 +3212,10 @@
    "pct_off": null,
    "qty": 30,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/3.5%20in.%20Light%20Filtering%20Vertical%20Blind"
-  },
-  {
-   "store_id": "664",
-   "title": "Lasko Cyclone 18 in. 3 Speed Oscillating Pedestal Fan for Home in Black with Adjustable Height, Tilt Back Head, Easy Assembly",
-   "price": 43.98,
-   "was": null,
-   "pct_off": null,
-   "qty": 75,
-   "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Lasko%20Cyclone%2018%20in.%203%20Speed%20Oscillating%20Pedestal%20Fan%20for%20Home%20in%20Black%20with%20Adj"
   },
   {
    "store_id": "664",
@@ -3043,7 +3225,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2024%20in.%20W%20x%2030%20in.%20H%20Rectangular%20Classic%20Frameless%20Wall%20Bathroom%20Vani"
@@ -3056,7 +3238,7 @@
    "pct_off": null,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Suncast%20125%20ft.%20Side%20Tracker%20Wall%20Mount%20Hose%20Reel"
@@ -3069,9 +3251,9 @@
    "pct_off": null,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/hampton-bay-100-lumen-low-voltage-black-plug-in-integrated-led-landsca-ac42602d",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20100%20Lumen%20Low%20Voltage%20Black%20Plug-in%20Integrated%20LED%20Landscape%20Path%20Li"
   },
   {
@@ -3082,9 +3264,9 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/trafficmaster-diamond-soft-foot-black-4-ft-x-6-ft-indoor-outdoor-comme-5a625bd2",
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20Diamond%20Soft%20Foot%20Black%204%20ft.%20x%206%20ft.%20Indoor%20Outdoor%20Commercial%20Do"
   },
   {
@@ -3095,7 +3277,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/schlage-b62-series-aged-bronze-double-cylinder-deadbolt-certified-high-2b682e55",
    "hd_search_url": "https://www.homedepot.com/s/Schlage%20B62%20Series%20Aged%20Bronze%20Double%20Cylinder%20Deadbolt%20Certified%20Highest%20for%20Se"
@@ -3108,7 +3290,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Prime-Line%20Diecast%2C%20White%2C%20Patio%20Door%20Handle"
@@ -3121,7 +3303,7 @@
    "pct_off": null,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-24-in-w-x-36-in-h-rectangular-classic-frameless-wall-bathr-cf2afdc9",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2024%20in.%20W%20x%2036%20in.%20H%20Rectangular%20Classic%20Frameless%20Wall%20Bathroom%20Vani"
@@ -3134,7 +3316,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ryobi-04-amp-corded-2-78-in-detail-sander-3c0be355",
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%200.4%20Amp%20Corded%202-7/8%20in.%20Detail%20Sander"
@@ -3147,7 +3329,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-36-in-w-x-42-in-h-frameless-rectangular-polished-edge-bath-d37ffabc",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2036%20in.%20W%20x%2042%20in.%20H%20Frameless%20Rectangular%20Polished%20Edge%20Bathroom%20Van"
@@ -3160,7 +3342,7 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/vector-800-amp-jump-starter-with-usb-power-26d56e1e",
    "hd_search_url": "https://www.homedepot.com/s/VECTOR%20800%20Amp%20Jump%20Starter%20with%20USB%20Power"
@@ -3173,7 +3355,7 @@
    "pct_off": null,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%2018V%20Cordless%20Portable%20Inflator%20%28Tool%20Only%29"
@@ -3186,7 +3368,7 @@
    "pct_off": null,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/traeger-full-length-grill-cover-for-pro-575-and-pro-22-pellet-grills-d439b058",
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20Full%20Length%20Grill%20Cover%20for%20Pro%20575%20and%20Pro%2022%20Pellet%20Grills"
@@ -3199,7 +3381,7 @@
    "pct_off": null,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ideal-pet-products-ruff-weather-725-in-x-13-in-door-install-pet-door-1580bc2e",
    "hd_search_url": "https://www.homedepot.com/s/Ideal%20Pet%20Products%20Ruff%20Weather%207.25%20in.%20x%2013%20in.%20Door%20Install%20Pet%20Door"
@@ -3212,7 +3394,7 @@
    "pct_off": null,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hampton-bay-boswell-quarter-12-in-2-light-brushed-nickel-with-weathere-9bf79d4e",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20Boswell%20Quarter%2012%20in.%202-Light%20Brushed%20Nickel%20with%20Weathered%20Wood%20Ac"
@@ -3225,7 +3407,7 @@
    "pct_off": null,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%2030-Ton%20Bottle%20Car%20Jack"
@@ -3238,7 +3420,7 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Outdoor%204-Core-Wireless%20Battery%20Operated%20Smart%20Security%20Camera%20System%20w/%202-Camer"
@@ -3251,9 +3433,9 @@
    "pct_off": null,
    "qty": 13,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/wayne-16-hp-waterbug-submersible-utility-pump-with-multi-flo-technolog-3ecdae0c",
    "hd_search_url": "https://www.homedepot.com/s/Wayne%201/6%20HP%20WaterBUG%20Submersible%20Utility%20Pump%20with%20Multi-Flo%20Technology"
   },
   {
@@ -3264,9 +3446,9 @@
    "pct_off": null,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/coolaroo-chocolate-cordless-95-uv-block-fade-resistant-fabric-with-hea-eaeb6cd9",
    "hd_search_url": "https://www.homedepot.com/s/Coolaroo%20Chocolate%20Cordless%2095%25%20UV%20Block%20Fade%20Resistant%20Fabric%20with%20HeatShield%20E"
   },
   {
@@ -3277,7 +3459,7 @@
    "pct_off": null,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/dewalt-20v-max-cordless-compact-jobsite-blower-135-mph-100-cfm-tool-on-358d0306",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20Cordless%20Compact%20Jobsite%20Blower%20135%20MPH%20100%20CFM%20%28Tool%20Only%29"
@@ -3290,7 +3472,7 @@
    "pct_off": null,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Makita%2018V%20LXT%20Lithium-Ion%20Brushless%20Cordless%20Drywall%20Screwdriver%20with%20Push%20Driv"
@@ -3303,7 +3485,7 @@
    "pct_off": 0,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/1.6%20cu.%20ft.%20Over-the-Range%20Microwave%20in%20Stainless%20Steel"
@@ -3316,7 +3498,7 @@
    "pct_off": null,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-bratten-33-in-drop-in-single-bowl-18-gauge-stainless-steel-43619d56",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Bratten%2033%20in.%20Drop-In%20Single%20Bowl%2018%20Gauge%20Stainless%20Steel%20Kitchen%20"
@@ -3329,7 +3511,7 @@
    "pct_off": null,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/24%20in.%20Built-In%20Tall%20Tub%20Top%20Control%20Stainless%20Steel%20Dishwasher%20w/Sanitize%2C%20Dry%20"
@@ -3342,7 +3524,7 @@
    "pct_off": null,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%20160%20MPH%20760%20CFM%20Brushless%20Cordless%20Battery%20Powered%20Blowe"
@@ -3355,7 +3537,7 @@
    "pct_off": null,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-11-29T21:56:00+00:00",
+   "checked_at": "2026-11-30T03:40:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Callidora%2056%20to%2060%20in.%20W%20x%2076%20in.%20H%20Soft-Close%20Frameless%20Sliding%20Shower%20Do"
@@ -3461,7 +3643,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:31:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-ripstop-hi-dexterity-performance-work-glove-with-touchsc-d8fd56a3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capab"
   },
   {
@@ -3474,7 +3656,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:31:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-grain-cowhide-water-resistant-leather-performance-work-g-445146b8",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20"
   },
   {
@@ -3487,7 +3669,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:31:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-large-grain-cowhide-water-resistant-leather-performance-work-glo-4ea178c3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20Sp"
   },
   {
@@ -3630,7 +3812,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:43:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-876f2da3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to"
   },
   {
@@ -3643,7 +3825,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:43:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/home-decorators-collection-charlotte-20-lumen-black-led-weather-resist-4147678a",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
   },
   {
@@ -3656,7 +3838,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:43:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-ripstop-hi-dexterity-performance-work-glove-with-touchsc-d8fd56a3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capab"
   },
   {
@@ -3682,7 +3864,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:43:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-grain-cowhide-water-resistant-leather-performance-work-g-445146b8",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20"
   },
   {
@@ -3695,7 +3877,7 @@
    "penny": false,
    "checked_at": "2026-11-29T22:43:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-large-grain-cowhide-water-resistant-leather-performance-work-glo-4ea178c3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20Sp"
   },
   {
@@ -15403,7 +15585,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 221
+   "rows": 235
   },
   {
    "name": "Spotted Madera",
@@ -15438,8 +15620,8 @@
    "rows": 5
   },
   "664": {
-   "checked_at": "2026-11-29T21:56:00+00:00",
-   "rows": 221
+   "checked_at": "2026-11-30T03:40:00+00:00",
+   "rows": 235
   },
   "1088": {
    "checked_at": "2026-11-29T22:31:00+00:00",

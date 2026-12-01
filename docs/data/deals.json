@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T22:19:47.514652+00:00",
+ "generated_at": "2026-12-01T02:10:34.594379+00:00",
  "stores": [
   {
    "id": "663",
@@ -55,7 +55,7 @@
    "penny": false,
    "checked_at": "2026-11-30T21:17:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/performance-accessories-lighthouse-031-in-t-x-2-in-w-x-787-in-l-vinyl-9616ba38",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/PERFORMANCE%20ACCESSORIES%20Lighthouse%200.31%20in.%20T%20x%202%20in.%20W%20x%2078.7%20in.%20L%20Vinyl%204-in-"
   },
   {
@@ -341,7 +341,7 @@
    "penny": false,
    "checked_at": "2026-11-30T21:23:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
   },
   {
@@ -486,19 +486,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/MOTHERS%2015%20oz.%20Speed%20Tire%20Shine%20Aerosol%20Spray"
-  },
-  {
-   "store_id": "664",
-   "title": "Avanti Pro Removal Project Set (4-Piece)",
-   "price": 1.7,
-   "was": 18.97,
-   "pct_off": 91,
-   "qty": 5,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Avanti%20Pro%20Removal%20Project%20Set%20%284-Piece%29"
   },
   {
    "store_id": "664",
@@ -720,19 +707,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Snuggle%20Blue%20Sparkle%20Fabric%20Conditioning%20Dryer%20Sheets%20%28120-Count%29"
-  },
-  {
-   "store_id": "664",
-   "title": "Replacement Spark Plug for Honda Walk-Behind Mowers",
-   "price": 1.65,
-   "was": 10.97,
-   "pct_off": 85,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Replacement%20Spark%20Plug%20for%20Honda%20Walk-Behind%20Mowers"
   },
   {
    "store_id": "664",
@@ -1108,7 +1082,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-ripstop-hi-dexterity-performance-work-glove-with-touchsc-d8fd56a3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capab"
   },
   {
@@ -1175,19 +1149,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/TrafficMaster%20-%20Greige%20Petrified%20Wood%203%20mil%20x%2024%20in.%20W%20x%2012%20in.%20L%20Peel%20and%20Stick"
-  },
-  {
-   "store_id": "664",
-   "title": "Lifeproof Inverness Travertine 22 MIL x 11.9 in. W x 23.8 in. L Click Lock Waterproof Vinyl Tile Flooring (17.7 sqft/case)",
-   "price": 20.35,
-   "was": 58.13,
-   "pct_off": 65,
-   "qty": 48,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Lifeproof%20Inverness%20Travertine%2022%20MIL%20x%2011.9%20in.%20W%20x%2023.8%20in.%20L%20Click%20Lock%20Water"
   },
   {
    "store_id": "664",
@@ -1264,12 +1225,12 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/1538-in-3-light-white-flush-mount-ceiling-light-fixture-with-frosted-s-e9a211fc",
+   "source_url": "https://www.spottedflips.com/flips/1538-in-3-light-white-flush-mount-ceiling-light-fixture-with-frosted-s-e9a211fc",
    "hd_search_url": "https://www.homedepot.com/s/15.38%20in.%203-Light%20White%20Flush%20Mount%20Ceiling%20Light%20Fixture%20with%20Frosted%20Swirl%20Gla"
   },
   {
    "store_id": "664",
-   "title": "Unbranded Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration",
+   "title": "Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration, 3-Spray Settings, 60 in. Hose Silver",
    "price": 16.49,
    "was": 40.13,
    "pct_off": 59,
@@ -1277,8 +1238,8 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/unbranded-craft-home-filtered-handheld-shower-w-massage-brush-15-stage-6fad395e",
-   "hd_search_url": "https://www.homedepot.com/s/Unbranded%20Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorin"
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorine%20Filtrati"
   },
   {
    "store_id": "664",
@@ -1321,32 +1282,6 @@
   },
   {
    "store_id": "664",
-   "title": "Glacier Bay Parsons 18in Towel Bar in Brushed Gold",
-   "price": 13.99,
-   "was": 27.98,
-   "pct_off": 50,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Parsons%2018in%20Towel%20Bar%20in%20Brushed%20Gold"
-  },
-  {
-   "store_id": "664",
-   "title": "Glacier Bay Parsons 24 in. Towel Bar Brushed Gold",
-   "price": 14.49,
-   "was": 28.98,
-   "pct_off": 50,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Parsons%2024%20in.%20Towel%20Bar%20Brushed%20Gold"
-  },
-  {
-   "store_id": "664",
    "title": "RYOBI 40V HP Brushless 26 in. Cordless Battery Hedge Trimmer with 2.0 Ah Battery and Charger",
    "price": 129.5,
    "was": 259.0,
@@ -1381,7 +1316,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -1446,7 +1381,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -1568,19 +1503,6 @@
   },
   {
    "store_id": "664",
-   "title": "Everbilt #12 x 1-1/2 in. Flange Hex Head Hex Drive Self-Drilling Screw with Neoprene Washer 1 lb.-Box (70-Piece)",
-   "price": 14.06,
-   "was": 17.57,
-   "pct_off": 20,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-12-x-1-12-in-flange-hex-head-hex-drive-self-drilling-screw-wi-32c399a2",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201-1/2%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neop"
-  },
-  {
-   "store_id": "664",
    "title": "RYOBI ONE+ 18V Cordless VORTEX Telescoping Power Scrubber (Tool Only)",
    "price": 79.0,
    "was": 99.0,
@@ -1615,21 +1537,8 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-1-12-in-black-6-lobe-drive-exterior-flat-head-multi-mater-bbc3ae2d",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-1/2%20in.%20Black%206-Lobe%20Drive%20Exterior%20Flat%20Head%20Multi-Material%20Scr"
-  },
-  {
-   "store_id": "664",
-   "title": "Glacier Bay 5-Spray 4.3 in. Pet Shower Single Handheld Wall Mount Handheld Shower Head 1.8 GPM in Black",
-   "price": 31.48,
-   "was": 34.98,
-   "pct_off": 10,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/glacier-bay-5-spray-43-in-pet-shower-single-handheld-wall-mount-handhe-bbe9cd1a",
-   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%205-Spray%204.3%20in.%20Pet%20Shower%20Single%20Handheld%20Wall%20Mount%20Handheld%20Showe"
   },
   {
    "store_id": "664",
@@ -1680,7 +1589,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/daltile-restore-bright-white-6-in-x-6-in-ceramic-wall-tile-025-sq-ft-e-15a50961",
    "hd_search_url": "https://www.homedepot.com/s/Daltile%20Restore%20Bright%20White%206%20in.%20x%206%20in.%20Ceramic%20Wall%20Tile%20%280.25%20sq.%20ft./%20Each"
   },
   {
@@ -1693,7 +1602,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/simpson-strong-tie-lus-galvanized-face-mount-joist-hanger-for-2x6-nomi-9994b5b2",
    "hd_search_url": "https://www.homedepot.com/s/Simpson%20Strong-Tie%20LUS%20Galvanized%20Face-Mount%20Joist%20Hanger%20for%202x6%20Nominal%20Lumber"
   },
   {
@@ -2057,7 +1966,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-4-piece-industrial-quick-connect-kit-098e1e3e",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%204-Piece%20Industrial%20Quick%20Connect%20Kit"
   },
   {
@@ -2070,7 +1979,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/defiant-satin-nickel-t-strike-558ded46",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Defiant%20Satin%20Nickel%20T-Strike"
   },
   {
@@ -2111,19 +2020,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Jeffrey%20Court%20Italian%20White%20Carrara%20.75%20in.%20x%2012%20in.%20Honed%20Marble%20Wall%20Pencil%20Ti"
-  },
-  {
-   "store_id": "664",
-   "title": "Commercial Electric 6 ft. VGA Cable-Black",
-   "price": 9.98,
-   "was": null,
-   "pct_off": null,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/commercial-electric-6-ft-vga-cable-black-e0a87a99",
-   "hd_search_url": "https://www.homedepot.com/s/Commercial%20Electric%206%20ft.%20VGA%20Cable-Black"
   },
   {
    "store_id": "664",
@@ -2304,7 +2200,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-10-in-x-6-in-3-way-steel-fixed-curved-blade-wallceiling-regis-f04e2ecc",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%2010%20in.%20x%206%20in.%203-Way%20Steel%20Fixed%20Curved%20Blade%20Wall/Ceiling%20Register%20in%20"
   },
   {
@@ -2551,7 +2447,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/betterbeam-raya-11-in-gold-finish-modern-rechargeable-integrated-led-t-e3214dea",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/BETTERBEAM%20Raya%2011%20in.%20Gold%20Finish%20Modern%20Rechargeable%20Integrated%20LED%20Table%20Lamp"
   },
   {
@@ -2699,19 +2595,6 @@
   },
   {
    "store_id": "664",
-   "title": "EnduroShield Glass Treatment Kit with 2 oz. Coating and 4.2 oz. Cleaner for Glass Showers",
-   "price": 20.97,
-   "was": null,
-   "pct_off": null,
-   "qty": 18,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/EnduroShield%20Glass%20Treatment%20Kit%20with%202%20oz.%20Coating%20and%204.2%20oz.%20Cleaner%20for%20Glas"
-  },
-  {
-   "store_id": "664",
    "title": "Delta Greenwich Toilet Paper Holder in Chrome",
    "price": 20.98,
    "was": null,
@@ -2720,7 +2603,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/delta-greenwich-toilet-paper-holder-in-chrome-99f0c34c",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Delta%20Greenwich%20Toilet%20Paper%20Holder%20in%20Chrome"
   },
   {
@@ -2785,7 +2668,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/ridgid-5-in-diamond-multi-cutting-blade-5b71196f",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%205%20in.%20Diamond%20Multi-Cutting%20Blade"
   },
   {
@@ -2907,19 +2790,6 @@
   },
   {
    "store_id": "664",
-   "title": "Delta Greenwich 18 in. Wall Mounted Towel Bar in Chrome",
-   "price": 26.98,
-   "was": null,
-   "pct_off": null,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/delta-greenwich-18-in-wall-mounted-towel-bar-in-chrome-3700ef77",
-   "hd_search_url": "https://www.homedepot.com/s/Delta%20Greenwich%2018%20in.%20Wall%20Mounted%20Towel%20Bar%20in%20Chrome"
-  },
-  {
-   "store_id": "664",
    "title": "PowerCone 360 Metal Polishing Attachment for Cordless Drills",
    "price": 26.98,
    "was": null,
@@ -2928,7 +2798,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/powercone-360-metal-polishing-attachment-for-cordless-drills-e1d9c43f",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/PowerCone%20360%20Metal%20Polishing%20Attachment%20for%20Cordless%20Drills"
   },
   {
@@ -3058,7 +2928,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/smart-tiles-crescendo-agati-gray-973-in-x-936-in-vinyl-peel-and-stick-ab3fba77",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/smart%20tiles%20Crescendo%20Agati%20Gray%209.73%20in.%20x%209.36%20in.%20Vinyl%20Peel%20and%20Stick%20Tile%20%28"
   },
   {
@@ -3305,7 +3175,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/bel-air-lighting-5-light-black-chandelier-light-fixture-with-frosted-g-bc2f069d",
+   "source_url": "https://www.spottedflips.com/flips/bel-air-lighting-5-light-black-chandelier-light-fixture-with-frosted-g-bc2f069d",
    "hd_search_url": "https://www.homedepot.com/s/Bel%20Air%20Lighting%205-Light%20Black%20Chandelier%20Light%20Fixture%20with%20Frosted%20Glass%20Shade"
   },
   {
@@ -3333,19 +3203,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Schlage%20B62%20Series%20Satin%20Nickel%20Double%20Cylinder%20Deadbolt%20Certified%20Highest%20for%20S"
-  },
-  {
-   "store_id": "664",
-   "title": "Schlage B62 Series Aged Bronze Double Cylinder Deadbolt Certified Highest for Security and Durability",
-   "price": 50.97,
-   "was": null,
-   "pct_off": null,
-   "qty": 11,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/schlage-b62-series-aged-bronze-double-cylinder-deadbolt-certified-high-2b682e55",
-   "hd_search_url": "https://www.homedepot.com/s/Schlage%20B62%20Series%20Aged%20Bronze%20Double%20Cylinder%20Deadbolt%20Certified%20Highest%20for%20Se"
   },
   {
    "store_id": "664",
@@ -3609,19 +3466,6 @@
   },
   {
    "store_id": "664",
-   "title": "Husky 30-Ton Bottle Car Jack",
-   "price": 99.98,
-   "was": null,
-   "pct_off": null,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Husky%2030-Ton%20Bottle%20Car%20Jack"
-  },
-  {
-   "store_id": "664",
    "title": "Pond Skins 10 ft. x 13 ft. HDPE Liner",
    "price": 108.0,
    "was": null,
@@ -3773,7 +3617,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/coolaroo-chocolate-cordless-95-uv-block-fade-resistant-fabric-with-hea-eaeb6cd9",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Coolaroo%20Chocolate%20Cordless%2095%25%20UV%20Block%20Fade%20Resistant%20Fabric%20with%20HeatShield%20E"
   },
   {
@@ -3929,7 +3773,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/unique-home-designs-riviera-bronze-outswing-metal-hinged-screen-door-ad3b05fa",
    "hd_search_url": "https://www.homedepot.com/s/Unique%20Home%20Designs%20Riviera%20Bronze%20Outswing%20Metal%20Hinged%20Screen%20Door"
   },
   {
@@ -4059,7 +3903,7 @@
    "penny": false,
    "checked_at": "2026-11-30T20:35:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/glacier-bay-bratten-33-in-drop-in-single-bowl-18-gauge-stainless-steel-43619d56",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Bratten%2033%20in.%20Drop-In%20Single%20Bowl%2018%20Gauge%20Stainless%20Steel%20Kitchen%20"
   },
   {
@@ -4074,19 +3918,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Bratten%2033%20in.%20Drop-In%2060/40%20Double%20Bowl%2018%20Gauge%20Stainless%20Steel%20Ki"
-  },
-  {
-   "store_id": "664",
-   "title": "24 in. Built-In Tall Tub Top Control Stainless Steel Dishwasher w/Sanitize, Dry Boost, 52 dBA",
-   "price": 389.0,
-   "was": null,
-   "pct_off": null,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/24%20in.%20Built-In%20Tall%20Tub%20Top%20Control%20Stainless%20Steel%20Dishwasher%20w/Sanitize%2C%20Dry%20"
   },
   {
    "store_id": "664",
@@ -4152,19 +3983,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%20M18%20FUEL%2010%20in.%2018V%20Lithium-Ion%20Brushless%20Electric%20Cordless%20Telescopin"
-  },
-  {
-   "store_id": "664",
-   "title": "Delta Callidora 56 to 60 in. W x 76 in. H Soft-Close Frameless Sliding Shower Door in Nickel with 5/16 in. Clear Glass",
-   "price": 849.0,
-   "was": null,
-   "pct_off": null,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-11-30T20:35:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Delta%20Callidora%2056%20to%2060%20in.%20W%20x%2076%20in.%20H%20Soft-Close%20Frameless%20Sliding%20Shower%20Do"
   },
   {
    "store_id": "664",
@@ -4423,7 +4241,7 @@
    "penny": false,
    "checked_at": "2026-11-30T09:56:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-ripstop-hi-dexterity-performance-work-glove-with-touchsc-d8fd56a3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capab"
   },
   {
@@ -4449,7 +4267,7 @@
    "penny": false,
    "checked_at": "2026-11-30T09:56:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-x-large-grain-cowhide-water-resistant-leather-performance-work-g-445146b8",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20"
   },
   {
@@ -4462,7 +4280,7 @@
    "penny": false,
    "checked_at": "2026-11-30T09:56:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-large-grain-cowhide-water-resistant-leather-performance-work-glo-4ea178c3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20Sp"
   },
   {
@@ -16178,7 +15996,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 290
+   "rows": 276
   },
   {
    "name": "Spotted Madera",
@@ -16214,7 +16032,7 @@
   },
   "664": {
    "checked_at": "2026-11-30T20:35:00+00:00",
-   "rows": 290
+   "rows": 276
   },
   "1088": {
    "checked_at": "2026-11-30T21:26:00+00:00",

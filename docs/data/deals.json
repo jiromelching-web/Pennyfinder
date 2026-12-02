@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T22:55:54.546685+00:00",
+ "generated_at": "2026-12-02T02:32:52.914563+00:00",
  "stores": [
   {
    "id": "663",
@@ -133,7 +133,7 @@
    "penny": false,
    "checked_at": "2026-12-01T02:51:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
   },
   {
@@ -1997,19 +1997,6 @@
   },
   {
    "store_id": "664",
-   "title": "Fire TV Stick 4K Plus (Newest Model)",
-   "price": 29.99,
-   "was": 69.99,
-   "pct_off": 57,
-   "qty": 11,
-   "penny": false,
-   "checked_at": "2026-12-01T18:22:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/fire-tv-stick-4k-plus-newest-model-cb25ae4e",
-   "hd_search_url": "https://www.homedepot.com/s/Fire%20TV%20Stick%204K%20Plus%20%28Newest%20Model%29"
-  },
-  {
-   "store_id": "664",
    "title": "DEWALT 60V Lithium-Ion 12 in. Cordless Sliding Miter Saw (Tool Only)",
    "price": 299.5,
    "was": 699.0,
@@ -2304,7 +2291,7 @@
    "penny": false,
    "checked_at": "2026-12-01T18:22:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/ryobi-40v-hp-brushless-26-in-cordless-battery-hedge-trimmer-with-20-ah-c6c811d3",
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%2040V%20HP%20Brushless%2026%20in.%20Cordless%20Battery%20Hedge%20Trimmer%20with%202.0%20Ah%20Battery"
   },
   {
@@ -2358,32 +2345,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
-  },
-  {
-   "store_id": "664",
-   "title": "Hampton Bay 240 Lumen Low Voltage Millennium Black Adjustable Light Color Integrated LED Outdoor Landscape Spot Light",
-   "price": 18.32,
-   "was": 29.97,
-   "pct_off": 39,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-01T18:22:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/hampton-bay-240-lumen-low-voltage-millennium-black-adjustable-light-co-03b229ee",
-   "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%20240%20Lumen%20Low%20Voltage%20Millennium%20Black%20Adjustable%20Light%20Color%20Integr"
-  },
-  {
-   "store_id": "664",
-   "title": "OFF! Active Insect Repellent I, Sweat Resistant Mosquito Spray with DEET, 6 oz.",
-   "price": 5.5,
-   "was": 8.88,
-   "pct_off": 38,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-01T18:22:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/off-active-insect-repellent-i-sweat-resistant-mosquito-spray-with-deet-ca182b9e",
-   "hd_search_url": "https://www.homedepot.com/s/OFF%21%20Active%20Insect%20Repellent%20I%2C%20Sweat%20Resistant%20Mosquito%20Spray%20with%20DEET%2C%206%20oz."
   },
   {
    "store_id": "664",
@@ -14527,7 +14488,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 173
+   "rows": 170
   },
   {
    "name": "Spotted Madera",
@@ -14563,7 +14524,7 @@
   },
   "664": {
    "checked_at": "2026-12-01T18:22:00+00:00",
-   "rows": 173
+   "rows": 170
   },
   "1088": {
    "checked_at": "2026-12-01T02:55:00+00:00",

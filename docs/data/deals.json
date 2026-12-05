@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T22:07:13.285358+00:00",
+ "generated_at": "2026-12-05T01:45:22.180790+00:00",
  "stores": [
   {
    "id": "663",
@@ -341,7 +341,7 @@
    "penny": false,
    "checked_at": "2026-12-03T04:10:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/halo-quicklink-low-voltage-6-in-selectable-cct-2700-5000k-600-lumens-r-e0164516",
    "hd_search_url": "https://www.homedepot.com/s/HALO%20QuickLink%20Low%20Voltage%2C%206%20in.%20Selectable%20CCT%202700-5000K%2C%20600%20Lumens%2C%20Recesse"
   },
   {
@@ -744,7 +744,7 @@
    "penny": false,
    "checked_at": "2026-12-03T04:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
@@ -861,7 +861,7 @@
    "penny": false,
    "checked_at": "2026-12-03T04:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-34-in-phillips-drive-truss-head-lath-sharp-point-screw-1-5d486b8f",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%203/4%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box"
   },
   {
@@ -952,7 +952,7 @@
    "penny": false,
    "checked_at": "2026-12-03T04:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/hampton-bay-50-lumen-black-led-metal-weather-resistant-outdoor-solar-s-79c755d0",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%2050%20Lumen%20Black%20LED%20Metal%20Weather%20Resistant%20Outdoor%20Solar%20Spot%20Light"
   },
   {
@@ -1266,58 +1266,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
-  },
-  {
-   "store_id": "8529",
-   "title": "Husky X-Large Ripstop Hi-Dexterity Performance Work Glove with Touchscreen Capability",
-   "price": 6.46,
-   "was": 18.47,
-   "pct_off": 65,
-   "qty": 5,
-   "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capab"
-  },
-  {
-   "store_id": "8529",
-   "title": "Husky Large Ripstop Hi-Dexterity Performance Work Glove with Touchscreen Capability",
-   "price": 6.46,
-   "was": 18.47,
-   "pct_off": 65,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capabil"
-  },
-  {
-   "store_id": "8529",
-   "title": "Husky X-Large Grain Cowhide Water Resistant Leather Performance Work Glove with Spandex Back",
-   "price": 7.69,
-   "was": 21.97,
-   "pct_off": 65,
-   "qty": 12,
-   "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20X-Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20"
-  },
-  {
-   "store_id": "8529",
-   "title": "Husky Large Grain Cowhide Water Resistant Leather Performance Work Glove with Spandex Back",
-   "price": 7.69,
-   "was": 21.97,
-   "pct_off": 65,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20Large%20Grain%20Cowhide%20Water%20Resistant%20Leather%20Performance%20Work%20Glove%20with%20Sp"
   },
   {
    "store_id": "8529",
@@ -13472,7 +13420,7 @@
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
    "ok": true,
-   "rows": 10
+   "rows": 6
   },
   {
    "name": "Penny Recon",
@@ -13504,7 +13452,7 @@
   },
   "8529": {
    "checked_at": "2026-12-03T04:41:00+00:00",
-   "rows": 10
+   "rows": 6
   }
  }
 }

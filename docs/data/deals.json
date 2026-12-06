@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T01:31:06.907237+00:00",
+ "generated_at": "2026-12-06T04:15:39.902275+00:00",
  "stores": [
   {
    "id": "663",
@@ -120,7 +120,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:07:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
   },
   {
@@ -172,7 +172,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/performance-accessories-lighthouse-031-in-t-x-2-in-w-x-787-in-l-vinyl-9616ba38",
    "hd_search_url": "https://www.homedepot.com/s/PERFORMANCE%20ACCESSORIES%20Lighthouse%200.31%20in.%20T%20x%202%20in.%20W%20x%2078.7%20in.%20L%20Vinyl%204-in-"
   },
   {
@@ -224,7 +224,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -250,7 +250,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
   },
   {
@@ -302,7 +302,7 @@
    "penny": false,
    "checked_at": "2026-12-05T18:34:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/halo-quicklink-low-voltage-6-in-selectable-cct-2700-5000k-600-lumens-r-e0164516",
    "hd_search_url": "https://www.homedepot.com/s/HALO%20QuickLink%20Low%20Voltage%2C%206%20in.%20Selectable%20CCT%202700-5000K%2C%20600%20Lumens%2C%20Recesse"
   },
   {
@@ -445,7 +445,7 @@
    "penny": false,
    "checked_at": "2026-12-05T18:34:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -510,7 +510,7 @@
    "penny": false,
    "checked_at": "2026-12-05T18:34:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -575,21 +575,8 @@
    "penny": false,
    "checked_at": "2026-12-05T18:34:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
-  },
-  {
-   "store_id": "664",
-   "title": "Hotpoint 4.0 cu.ft. Top Load Washer in White with Cold Plus and Water Level Control",
-   "price": 449.0,
-   "was": 629.0,
-   "pct_off": 29,
-   "qty": 7,
-   "penny": false,
-   "checked_at": "2026-12-05T18:34:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Hotpoint%204.0%20cu.ft.%20Top%20Load%20Washer%20in%20White%20with%20Cold%20Plus%20and%20Water%20Level%20Cont"
   },
   {
    "store_id": "664",
@@ -736,6 +723,19 @@
   },
   {
    "store_id": "664",
+   "title": "Hotpoint 4.0 cu.ft. Top Load Washer in White with Cold Plus and Water Level Control",
+   "price": 499.0,
+   "was": 629.0,
+   "pct_off": 21,
+   "qty": 7,
+   "penny": false,
+   "checked_at": "2026-12-05T18:34:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Hotpoint%204.0%20cu.ft.%20Top%20Load%20Washer%20in%20White%20with%20Cold%20Plus%20and%20Water%20Level%20Cont"
+  },
+  {
+   "store_id": "664",
    "title": "Everbilt #8 x 1 in. Phillips Drive Truss Head Lath Sharp Point Screw 1 lb.-Box (180-Piece)",
    "price": 10.96,
    "was": 13.7,
@@ -783,7 +783,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:07:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/moen-banbury-wall-mounted-towel-ring-in-spot-resist-brushed-nickel-e7eef181",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Banbury%20Wall%20Mounted%20Towel%20Ring%20in%20Spot%20Resist%20Brushed%20Nickel"
   },
   {
@@ -861,7 +861,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:07:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
   },
   {
@@ -874,7 +874,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -887,7 +887,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/home-decorators-collection-charlotte-20-lumen-black-led-weather-resist-4147678a",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
   },
   {
@@ -926,7 +926,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
   },
   {

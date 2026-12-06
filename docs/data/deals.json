@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T22:00:25.438498+00:00",
+ "generated_at": "2026-12-06T01:31:06.907237+00:00",
  "stores": [
   {
    "id": "663",
@@ -152,9 +152,9 @@
   {
    "store_id": "663",
    "title": "Husky 33-Compartment Adjustable Double Sided Tool Storage Organizer",
-   "price": 19.98,
-   "was": 26.98,
-   "pct_off": 26,
+   "price": 15.98,
+   "was": 19.98,
+   "pct_off": 20,
    "qty": 4,
    "penny": false,
    "checked_at": "2026-12-05T19:07:00+00:00",
@@ -170,9 +170,9 @@
    "pct_off": 78,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/performance-accessories-lighthouse-031-in-t-x-2-in-w-x-787-in-l-vinyl-9616ba38",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/PERFORMANCE%20ACCESSORIES%20Lighthouse%200.31%20in.%20T%20x%202%20in.%20W%20x%2078.7%20in.%20L%20Vinyl%204-in-"
   },
   {
@@ -183,7 +183,7 @@
    "pct_off": 74,
    "qty": 62,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -191,12 +191,12 @@
   {
    "store_id": "1014",
    "title": "Philips 75-Watt Equivalent PAR30S Smart Wi-Fi LED Color Changing Light Bulb Powered by WiZ with Bluetooth (1-Pack)",
-   "price": 11.98,
+   "price": 8.98,
    "was": 30.97,
-   "pct_off": 61,
+   "pct_off": 71,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-b9a00927",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
@@ -209,7 +209,7 @@
    "pct_off": 61,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-banbury-3-piece-bath-hardware-set-with-24-in-towel-bar-toilet-pap-57f76de1",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Banbury%203-Piece%20Bath%20Hardware%20Set%20with%2024%20in.%20Towel%20Bar%2C%20Toilet%20Paper%20Holde"
@@ -222,7 +222,7 @@
    "pct_off": 55,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
@@ -235,7 +235,7 @@
    "pct_off": 50,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ridgid-14-in-all-cut-segmented-rim-diamond-saw-blade-472f3fef",
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%20-%2014%20in.%20All-Cut%20Segmented%20Rim%20Diamond%20Saw%20Blade"
@@ -248,7 +248,7 @@
    "pct_off": 43,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
@@ -261,7 +261,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Versatile%20-%20Assorted%20-%20Multi-Colored%20Commercial/Residential%2024%20x%2024%20in.%20Peel%20and"
@@ -809,7 +809,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:07:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -870,9 +870,9 @@
    "price": 3.32,
    "was": 9.97,
    "pct_off": 67,
-   "qty": 84,
+   "qty": 78,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
@@ -883,11 +883,11 @@
    "price": 19.9,
    "was": 58.97,
    "pct_off": 66,
-   "qty": 3,
+   "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/home-decorators-collection-charlotte-20-lumen-black-led-weather-resist-4147678a",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
   },
   {
@@ -898,7 +898,7 @@
    "pct_off": 55,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -911,7 +911,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/milwaukee-m12-12-volt-lithium-ion-cordless-packout-flood-light-wusb-ch-8a23f0df",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%20M12%2012-Volt%20Lithium-Ion%20Cordless%20PACKOUT%20Flood%20Light%20w/USB%20Charging"
@@ -924,7 +924,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -937,7 +937,7 @@
    "pct_off": 50,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
@@ -13079,11 +13079,11 @@
    "rows": 9
   },
   "1014": {
-   "checked_at": "2026-12-03T04:31:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "rows": 7
   },
   "1086": {
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "rows": 1
   },
   "664": {
@@ -13095,7 +13095,7 @@
    "rows": 7
   },
   "8529": {
-   "checked_at": "2026-12-03T04:41:00+00:00",
+   "checked_at": "2026-12-05T19:14:00+00:00",
    "rows": 6
   }
  }

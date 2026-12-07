@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T16:25:34.975718+00:00",
+ "generated_at": "2026-12-07T19:42:59.307839+00:00",
  "stores": [
   {
    "id": "663",
@@ -302,7 +302,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/halo-quicklink-low-voltage-6-in-selectable-cct-2700-5000k-600-lumens-r-e0164516",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/HALO%20QuickLink%20Low%20Voltage%2C%206%20in.%20Selectable%20CCT%202700-5000K%2C%20600%20Lumens%2C%20Recesse"
   },
   {
@@ -445,7 +445,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
@@ -471,21 +471,8 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
-  },
-  {
-   "store_id": "664",
-   "title": "Everbilt #8 x 3/4 in. Phillips Drive Truss Head Lath Sharp Point Screw 1 lb.-Box (215-Piece)",
-   "price": 10.27,
-   "was": 13.7,
-   "pct_off": 25,
-   "qty": 5,
-   "penny": false,
-   "checked_at": "2026-12-06T09:25:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-8-x-34-in-phillips-drive-truss-head-lath-sharp-point-screw-1-5d486b8f",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%203/4%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box"
   },
   {
    "store_id": "664",
@@ -718,7 +705,7 @@
    "penny": false,
    "checked_at": "2026-12-05T19:14:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
   },
   {
@@ -12928,7 +12915,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 27
+   "rows": 26
   },
   {
    "name": "Spotted Madera",
@@ -12964,7 +12951,7 @@
   },
   "664": {
    "checked_at": "2026-12-06T09:25:00+00:00",
-   "rows": 27
+   "rows": 26
   },
   "1088": {
    "checked_at": "2026-12-06T09:53:00+00:00",

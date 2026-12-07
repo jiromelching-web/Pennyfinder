@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T22:02:15.926000+00:00",
+ "generated_at": "2026-12-07T01:37:15.191105+00:00",
  "stores": [
   {
    "id": "663",
@@ -255,6 +255,19 @@
   },
   {
    "store_id": "664",
+   "title": "Unbranded Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration",
+   "price": 7.5,
+   "was": 40.13,
+   "pct_off": 81,
+   "qty": 1,
+   "penny": false,
+   "checked_at": "2026-12-06T09:25:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/unbranded-craft-home-filtered-handheld-shower-w-massage-brush-15-stage-6fad395e",
+   "hd_search_url": "https://www.homedepot.com/s/Unbranded%20Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorin"
+  },
+  {
+   "store_id": "664",
    "title": "MOEN Banbury 18 in. Towel Bar in Matte Black",
    "price": 6.74,
    "was": 31.99,
@@ -289,7 +302,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/halo-quicklink-low-voltage-6-in-selectable-cct-2700-5000k-600-lumens-r-e0164516",
    "hd_search_url": "https://www.homedepot.com/s/HALO%20QuickLink%20Low%20Voltage%2C%206%20in.%20Selectable%20CCT%202700-5000K%2C%20600%20Lumens%2C%20Recesse"
   },
   {
@@ -343,19 +356,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "664",
-   "title": "Unbranded Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration",
-   "price": 16.49,
-   "was": 40.13,
-   "pct_off": 59,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-06T09:25:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/unbranded-craft-home-filtered-handheld-shower-w-massage-brush-15-stage-6fad395e",
-   "hd_search_url": "https://www.homedepot.com/s/Unbranded%20Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorin"
   },
   {
    "store_id": "664",
@@ -437,19 +437,6 @@
   },
   {
    "store_id": "664",
-   "title": "DEWALT 20V MAX 14 in. Brushless Cordless Battery Powered Foldable String Trimmer (Tool Only)",
-   "price": 109.89,
-   "was": 169.0,
-   "pct_off": 35,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-06T09:25:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/dewalt-20v-max-14-in-brushless-cordless-battery-powered-foldable-strin-137eb463",
-   "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%2014%20in.%20Brushless%20Cordless%20Battery%20Powered%20Foldable%20String%20Trimmer"
-  },
-  {
-   "store_id": "664",
    "title": "DEWALT 20V MAX XR Lithium-Ion 4.0 Ah Battery Packs (2-Pack)",
    "price": 116.35,
    "was": 179.0,
@@ -458,7 +445,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
@@ -486,19 +473,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
-  },
-  {
-   "store_id": "664",
-   "title": "Husky 8-in-1 Precision Torx Screwdriver Set",
-   "price": 8.23,
-   "was": 10.97,
-   "pct_off": 25,
-   "qty": 9,
-   "penny": false,
-   "checked_at": "2026-12-06T09:25:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/husky-8-in-1-precision-torx-screwdriver-set-c88c06e7",
-   "hd_search_url": "https://www.homedepot.com/s/Husky%208-in-1%20Precision%20Torx%20Screwdriver%20Set"
   },
   {
    "store_id": "664",
@@ -705,7 +679,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:53:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
   },
   {
@@ -12959,7 +12933,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 31
+   "rows": 29
   },
   {
    "name": "Spotted Madera",
@@ -12995,7 +12969,7 @@
   },
   "664": {
    "checked_at": "2026-12-06T09:25:00+00:00",
-   "rows": 31
+   "rows": 29
   },
   "1088": {
    "checked_at": "2026-12-06T09:53:00+00:00",

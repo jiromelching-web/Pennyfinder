@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T04:34:39.228338+00:00",
+ "generated_at": "2026-12-07T07:54:50.459144+00:00",
  "stores": [
   {
    "id": "663",
@@ -302,7 +302,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/halo-quicklink-low-voltage-6-in-selectable-cct-2700-5000k-600-lumens-r-e0164516",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/HALO%20QuickLink%20Low%20Voltage%2C%206%20in.%20Selectable%20CCT%202700-5000K%2C%20600%20Lumens%2C%20Recesse"
   },
   {
@@ -445,7 +445,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
@@ -471,7 +471,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -562,7 +562,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/hampton-bay-50-lumen-black-led-metal-weather-resistant-outdoor-solar-s-79c755d0",
+   "source_url": "https://www.spottedflips.com/flips/hampton-bay-50-lumen-black-led-metal-weather-resistant-outdoor-solar-s-79c755d0",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%2050%20Lumen%20Black%20LED%20Metal%20Weather%20Resistant%20Outdoor%20Solar%20Spot%20Light"
   },
   {

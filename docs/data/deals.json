@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T19:20:50.975782+00:00",
+ "generated_at": "2026-12-08T22:12:09.097527+00:00",
  "stores": [
   {
    "id": "663",
@@ -60,19 +60,6 @@
   },
   {
    "store_id": "663",
-   "title": "Home Decorators Collection Grey Rug Pad 5 ft. 4 in. x 8 ft. 4 in. Rectangle Interior Dual Surface .22 in. Thickness Rug Pad",
-   "price": 21.93,
-   "was": 64.98,
-   "pct_off": 66,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-08T14:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-grey-rug-pad-5-ft-4-in-x-8-ft-4-in-rectangl-9025717f",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Grey%20Rug%20Pad%205%20ft.%204%20in.%20x%208%20ft.%204%20in.%20Rectangle%20Inte"
-  },
-  {
-   "store_id": "663",
    "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
    "price": 9.1,
    "was": 24.47,
@@ -94,21 +81,8 @@
    "penny": false,
    "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
-  },
-  {
-   "store_id": "663",
-   "title": "Home Decorators Collection 6 ft. x 9 ft. Beige/Brown Blocton Area Rug",
-   "price": 89.5,
-   "was": 179.0,
-   "pct_off": 50,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-08T14:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-6-ft-x-9-ft-beigebrown-blocton-area-rug-8fe2eebf",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%206%20ft.%20x%209%20ft.%20Beige/Brown%20Blocton%20Area%20Rug"
   },
   {
    "store_id": "663",
@@ -126,9 +100,9 @@
   {
    "store_id": "663",
    "title": "Husky 33-Compartment Adjustable Double Sided Tool Storage Organizer",
-   "price": 15.98,
+   "price": 10.99,
    "was": 19.98,
-   "pct_off": 20,
+   "pct_off": 45,
    "qty": 3,
    "penny": false,
    "checked_at": "2026-12-08T14:36:00+00:00",
@@ -161,19 +135,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-b9a00927",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
-  },
-  {
-   "store_id": "1014",
-   "title": "MOEN Banbury 3-Piece Bath Hardware Set with 24 in. Towel Bar, Toilet Paper Holder, and Towel Rin",
-   "price": 18.95,
-   "was": 48.19,
-   "pct_off": 61,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-08T14:45:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/moen-banbury-3-piece-bath-hardware-set-with-24-in-towel-bar-toilet-pap-57f76de1",
-   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Banbury%203-Piece%20Bath%20Hardware%20Set%20with%2024%20in.%20Towel%20Bar%2C%20Toilet%20Paper%20Holde"
   },
   {
    "store_id": "1014",
@@ -536,7 +497,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:41:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -562,7 +523,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:41:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
   },
   {
@@ -13057,7 +13018,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 13
+   "rows": 10
   },
   {
    "name": "Spotted Clovis",
@@ -13087,11 +13048,11 @@
  "store_checks": {
   "663": {
    "checked_at": "2026-12-08T14:36:00+00:00",
-   "rows": 7
+   "rows": 5
   },
   "1014": {
    "checked_at": "2026-12-08T14:45:00+00:00",
-   "rows": 5
+   "rows": 4
   },
   "1086": {
    "checked_at": "2026-12-08T14:25:00+00:00",

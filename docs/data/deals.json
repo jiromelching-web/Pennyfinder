@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T13:36:53.566106+00:00",
+ "generated_at": "2026-12-08T16:24:15.501379+00:00",
  "stores": [
   {
    "id": "663",
@@ -53,23 +53,10 @@
    "pct_off": 85,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/makita-3-lbs-0080-in-x-1200-ft-round-trimmer-line-in-green-53c7b1f3",
    "hd_search_url": "https://www.homedepot.com/s/Makita%203%20lbs.%200.080%20in.%20x%201%2C200%20ft.%20Round%20Trimmer%20Line%20in%20Green"
-  },
-  {
-   "store_id": "663",
-   "title": "MOEN Banbury 24 in. Towel Bar in Spot Resist Brushed Nickel",
-   "price": 7.19,
-   "was": 29.99,
-   "pct_off": 76,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/moen-banbury-24-in-towel-bar-in-spot-resist-brushed-nickel-f30b628f",
-   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Banbury%2024%20in.%20Towel%20Bar%20in%20Spot%20Resist%20Brushed%20Nickel"
   },
   {
    "store_id": "663",
@@ -77,9 +64,9 @@
    "price": 21.93,
    "was": 64.98,
    "pct_off": 66,
-   "qty": 3,
+   "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-grey-rug-pad-5-ft-4-in-x-8-ft-4-in-rectangl-9025717f",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Grey%20Rug%20Pad%205%20ft.%204%20in.%20x%208%20ft.%204%20in.%20Rectangle%20Inte"
@@ -92,7 +79,7 @@
    "pct_off": 63,
    "qty": 14,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -105,9 +92,9 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
   },
   {
@@ -118,7 +105,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-6-ft-x-9-ft-beigebrown-blocton-area-rug-8fe2eebf",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%206%20ft.%20x%209%20ft.%20Beige/Brown%20Blocton%20Area%20Rug"
@@ -131,7 +118,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
@@ -142,25 +129,12 @@
    "price": 15.98,
    "was": 19.98,
    "pct_off": 20,
-   "qty": 4,
+   "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-06T09:53:00+00:00",
+   "checked_at": "2026-12-08T14:36:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/husky-33-compartment-adjustable-double-sided-tool-storage-organizer-14f08c8a",
    "hd_search_url": "https://www.homedepot.com/s/Husky%2033-Compartment%20Adjustable%20Double%20Sided%20Tool%20Storage%20Organizer"
-  },
-  {
-   "store_id": "1014",
-   "title": "PERFORMANCE ACCESSORIES Lighthouse 0.31 in. T x 2 in. W x 78.7 in. L Vinyl 4-in-1 Molding",
-   "price": 8.99,
-   "was": 39.98,
-   "pct_off": 78,
-   "qty": 8,
-   "penny": false,
-   "checked_at": "2026-12-05T19:14:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/PERFORMANCE%20ACCESSORIES%20Lighthouse%200.31%20in.%20T%20x%202%20in.%20W%20x%2078.7%20in.%20L%20Vinyl%204-in-"
   },
   {
    "store_id": "1014",
@@ -170,7 +144,7 @@
    "pct_off": 74,
    "qty": 62,
    "penny": false,
-   "checked_at": "2026-12-05T19:14:00+00:00",
+   "checked_at": "2026-12-08T14:45:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -183,7 +157,7 @@
    "pct_off": 71,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-05T19:14:00+00:00",
+   "checked_at": "2026-12-08T14:45:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-b9a00927",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
@@ -196,7 +170,7 @@
    "pct_off": 61,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-05T19:14:00+00:00",
+   "checked_at": "2026-12-08T14:45:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-banbury-3-piece-bath-hardware-set-with-24-in-towel-bar-toilet-pap-57f76de1",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Banbury%203-Piece%20Bath%20Hardware%20Set%20with%2024%20in.%20Towel%20Bar%2C%20Toilet%20Paper%20Holde"
@@ -209,7 +183,7 @@
    "pct_off": 50,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-12-05T19:14:00+00:00",
+   "checked_at": "2026-12-08T14:45:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ridgid-14-in-all-cut-segmented-rim-diamond-saw-blade-472f3fef",
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%20-%2014%20in.%20All-Cut%20Segmented%20Rim%20Diamond%20Saw%20Blade"
@@ -222,23 +196,10 @@
    "pct_off": 43,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-05T19:14:00+00:00",
+   "checked_at": "2026-12-08T14:45:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
-  },
-  {
-   "store_id": "1086",
-   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
-   "price": 11.23,
-   "was": 29.98,
-   "pct_off": 63,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-06T09:55:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
    "store_id": "1086",
@@ -248,7 +209,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-06T09:55:00+00:00",
+   "checked_at": "2026-12-08T14:25:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Versatile%20-%20Assorted%20-%20Multi-Colored%20Commercial/Residential%2024%20x%2024%20in.%20Peel%20and"
@@ -265,19 +226,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/unbranded-craft-home-filtered-handheld-shower-w-massage-brush-15-stage-6fad395e",
    "hd_search_url": "https://www.homedepot.com/s/Unbranded%20Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorin"
-  },
-  {
-   "store_id": "664",
-   "title": "HALO QuickLink Low Voltage, 6 in. Selectable CCT 2700-5000K, 600 Lumens, Recessed Canless LED Accessory Downlight, Dimmable",
-   "price": 6.14,
-   "was": 21.19,
-   "pct_off": 71,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-12-08T07:19:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/HALO%20QuickLink%20Low%20Voltage%2C%206%20in.%20Selectable%20CCT%202700-5000K%2C%20600%20Lumens%2C%20Recesse"
   },
   {
    "store_id": "664",
@@ -330,19 +278,6 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
-  },
-  {
-   "store_id": "664",
-   "title": "Nexgrill Daytona Smash Burger Kit",
-   "price": 15.62,
-   "was": 34.99,
-   "pct_off": 55,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-08T07:19:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-smash-burger-kit-bada5101",
-   "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%20Smash%20Burger%20Kit"
   },
   {
    "store_id": "664",
@@ -445,7 +380,7 @@
    "penny": false,
    "checked_at": "2026-12-08T07:19:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -13135,13 +13070,13 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 16
+   "rows": 13
   },
   {
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 24
+   "rows": 22
   },
   {
    "name": "Spotted Madera",
@@ -13164,20 +13099,20 @@
  ],
  "store_checks": {
   "663": {
-   "checked_at": "2026-12-06T09:53:00+00:00",
-   "rows": 8
+   "checked_at": "2026-12-08T14:36:00+00:00",
+   "rows": 7
   },
   "1014": {
-   "checked_at": "2026-12-05T19:14:00+00:00",
-   "rows": 6
+   "checked_at": "2026-12-08T14:45:00+00:00",
+   "rows": 5
   },
   "1086": {
-   "checked_at": "2026-12-06T09:55:00+00:00",
-   "rows": 2
+   "checked_at": "2026-12-08T14:25:00+00:00",
+   "rows": 1
   },
   "664": {
    "checked_at": "2026-12-08T07:19:00+00:00",
-   "rows": 24
+   "rows": 22
   },
   "1088": {
    "checked_at": "2026-12-06T09:53:00+00:00",

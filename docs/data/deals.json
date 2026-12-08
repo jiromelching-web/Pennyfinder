@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:25:26.007223+00:00",
+ "generated_at": "2026-12-08T07:39:54.856028+00:00",
  "stores": [
   {
    "id": "663",
@@ -333,19 +333,6 @@
   },
   {
    "store_id": "664",
-   "title": "Philips Hue 6.6 ft. LED Smart Gradient Color Changing Strip Light Base Kit with Bluetooth (1-Pack)",
-   "price": 68.21,
-   "was": 189.99,
-   "pct_off": 64,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-12-06T09:25:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/philips-hue-66-ft-led-smart-gradient-color-changing-strip-light-base-k-69edc8b2",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%20Hue%206.6%20ft.%20LED%20Smart%20Gradient%20Color%20Changing%20Strip%20Light%20Base%20Kit%20with%20"
-  },
-  {
-   "store_id": "664",
    "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
    "price": 9.37,
    "was": 24.47,
@@ -471,7 +458,7 @@
    "penny": false,
    "checked_at": "2026-12-06T09:25:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -12915,7 +12902,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 26
+   "rows": 25
   },
   {
    "name": "Spotted Madera",
@@ -12951,7 +12938,7 @@
   },
   "664": {
    "checked_at": "2026-12-06T09:25:00+00:00",
-   "rows": 26
+   "rows": 25
   },
   "1088": {
    "checked_at": "2026-12-06T09:53:00+00:00",

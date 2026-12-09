@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:49:54.926704+00:00",
+ "generated_at": "2026-12-09T08:09:09.291808+00:00",
  "stores": [
   {
    "id": "663",
@@ -159,7 +159,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:45:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
   },
   {
@@ -200,19 +200,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/stanley-6-in-1-multi-bit-screwdriver-e46e9ba0",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%206-in-1%20Multi-Bit%20Screwdriver"
-  },
-  {
-   "store_id": "664",
-   "title": "Husky Large Ripstop Hi-Dexterity Performance Work Glove with Touchscreen Capability",
-   "price": 6.46,
-   "was": 18.47,
-   "pct_off": 65,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20Large%20Ripstop%20Hi-Dexterity%20Performance%20Work%20Glove%20with%20Touchscreen%20Capabil"
   },
   {
    "store_id": "664",
@@ -315,7 +302,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
@@ -341,7 +328,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -398,7 +385,7 @@
   },
   {
    "store_id": "664",
-   "title": "Hampton Bay 50 Lumen Black LED Metal Weather Resistant Outdoor Solar Spot Light",
+   "title": "Hampton Bay 50 Lumen Black LED Outdoor Solar Metal Spotlight",
    "price": 18.73,
    "was": 24.97,
    "pct_off": 25,
@@ -406,8 +393,8 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/hampton-bay-50-lumen-black-led-metal-weather-resistant-outdoor-solar-s-79c755d0",
-   "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%2050%20Lumen%20Black%20LED%20Metal%20Weather%20Resistant%20Outdoor%20Solar%20Spot%20Light"
+   "source_url": "https://www.spottedflips.com/flips/hampton-bay-50-lumen-black-led-outdoor-solar-metal-spotlight-79c755d0",
+   "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%2050%20Lumen%20Black%20LED%20Outdoor%20Solar%20Metal%20Spotlight"
   },
   {
    "store_id": "664",
@@ -13024,7 +13011,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 22
+   "rows": 21
   },
   {
    "name": "Spotted Madera",
@@ -13060,7 +13047,7 @@
   },
   "664": {
    "checked_at": "2026-12-08T14:10:00+00:00",
-   "rows": 22
+   "rows": 21
   },
   "1088": {
    "checked_at": "2026-12-08T14:41:00+00:00",

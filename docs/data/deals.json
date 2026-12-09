@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:37:55.627403+00:00",
+ "generated_at": "2026-12-09T04:49:54.926704+00:00",
  "stores": [
   {
    "id": "663",
@@ -289,7 +289,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -341,7 +341,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -445,7 +445,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-plastic-20-compartment-pro-small-parts-organizer-753e2af7",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20Plastic%2020-Compartment%20Pro%20Small%20Parts%20Organizer"
   },
   {

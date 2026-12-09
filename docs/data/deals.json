@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T16:56:52.440295+00:00",
+ "generated_at": "2026-12-09T19:24:53.851048+00:00",
  "stores": [
   {
    "id": "663",
@@ -203,6 +203,19 @@
   },
   {
    "store_id": "664",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 11.23,
+   "was": 29.98,
+   "pct_off": 63,
+   "qty": 8,
+   "penny": false,
+   "checked_at": "2026-12-08T14:10:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
+  },
+  {
+   "store_id": "664",
    "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
    "price": 9.37,
    "was": 24.47,
@@ -302,7 +315,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
@@ -328,7 +341,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -13116,7 +13129,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 21
+   "rows": 22
   },
   {
    "name": "Spotted Madera",
@@ -13152,7 +13165,7 @@
   },
   "664": {
    "checked_at": "2026-12-08T14:10:00+00:00",
-   "rows": 21
+   "rows": 22
   },
   "1088": {
    "checked_at": "2026-12-08T14:41:00+00:00",

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T19:24:53.851048+00:00",
+ "generated_at": "2026-12-09T22:28:08.730869+00:00",
  "stores": [
   {
    "id": "663",
@@ -70,6 +70,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
+  },
+  {
+   "store_id": "663",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 11.23,
+   "was": 29.98,
+   "pct_off": 63,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-08T14:36:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
    "store_id": "663",
@@ -164,6 +177,19 @@
   },
   {
    "store_id": "1086",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 11.23,
+   "was": 29.98,
+   "pct_off": 63,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-08T14:25:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
+  },
+  {
+   "store_id": "1086",
    "title": "Versatile - Assorted - Multi-Colored Commercial/Residential 24 x 24 in. Peel and Stick Carpet Tile Square (40 sq. ft.)",
    "price": 21.99,
    "was": 43.98,
@@ -211,7 +237,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
    "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
@@ -473,6 +499,19 @@
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
+  },
+  {
+   "store_id": "1088",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 11.23,
+   "was": 29.98,
+   "pct_off": 63,
+   "qty": 7,
+   "penny": false,
+   "checked_at": "2026-12-08T14:41:00+00:00",
+   "source": "Spotted",
+   "source_url": null,
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
    "store_id": "1088",
@@ -13123,7 +13162,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 10
+   "rows": 12
   },
   {
    "name": "Spotted Clovis",
@@ -13135,7 +13174,7 @@
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 5
+   "rows": 6
   },
   {
    "name": "Spotted Selma",
@@ -13153,7 +13192,7 @@
  "store_checks": {
   "663": {
    "checked_at": "2026-12-08T14:36:00+00:00",
-   "rows": 5
+   "rows": 6
   },
   "1014": {
    "checked_at": "2026-12-08T14:45:00+00:00",
@@ -13161,7 +13200,7 @@
   },
   "1086": {
    "checked_at": "2026-12-08T14:25:00+00:00",
-   "rows": 1
+   "rows": 2
   },
   "664": {
    "checked_at": "2026-12-08T14:10:00+00:00",
@@ -13169,7 +13208,7 @@
   },
   "1088": {
    "checked_at": "2026-12-08T14:41:00+00:00",
-   "rows": 5
+   "rows": 6
   },
   "8529": {
    "checked_at": "2026-12-08T14:41:00+00:00",

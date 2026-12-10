@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T22:28:08.730869+00:00",
+ "generated_at": "2026-12-10T02:00:28.467498+00:00",
  "stores": [
   {
    "id": "663",
@@ -328,7 +328,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/pennington-30-lbs-smart-patch-sun-and-shade-west-grass-seed-with-mulch-c5c34b10",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
   },
   {
@@ -367,7 +367,7 @@
    "penny": false,
    "checked_at": "2026-12-08T14:10:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T05:02:42.490082+00:00",
+ "generated_at": "2026-12-10T08:21:21.535780+00:00",
  "stores": [
   {
    "id": "663",
@@ -60,6 +60,19 @@
   },
   {
    "store_id": "663",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 8.42,
+   "was": 29.98,
+   "pct_off": 72,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-10T02:43:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
+  },
+  {
+   "store_id": "663",
    "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
    "price": 9.1,
    "was": 24.47,
@@ -70,19 +83,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "663",
-   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
-   "price": 11.23,
-   "was": 29.98,
-   "pct_off": 63,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-12-10T02:43:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
    "store_id": "663",
@@ -165,9 +165,9 @@
   {
    "store_id": "1086",
    "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
-   "price": 11.23,
+   "price": 8.42,
    "was": 29.98,
-   "pct_off": 63,
+   "pct_off": 72,
    "qty": 2,
    "penny": false,
    "checked_at": "2026-12-10T02:33:00+00:00",
@@ -190,16 +190,68 @@
   },
   {
    "store_id": "664",
-   "title": "Unbranded Craft Home Filtered Handheld Shower w/ Massage Brush, 15-Stage Chlorine Filtration",
-   "price": 7.5,
-   "was": 40.13,
-   "pct_off": 81,
-   "qty": 1,
+   "title": "Turf Builder Lawn Soil 1.5 cu. ft. For Lawn Repair or Overseeding, Use to Plant New Grass or Top Dress Soil",
+   "price": 2.2,
+   "was": 9.97,
+   "pct_off": 78,
+   "qty": 165,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/unbranded-craft-home-filtered-handheld-shower-w-massage-brush-15-stage-6fad395e",
-   "hd_search_url": "https://www.homedepot.com/s/Unbranded%20Craft%20Home%20Filtered%20Handheld%20Shower%20w/%20Massage%20Brush%2C%2015-Stage%20Chlorin"
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
+  },
+  {
+   "store_id": "664",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 8.42,
+   "was": 29.98,
+   "pct_off": 72,
+   "qty": 8,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
+  },
+  {
+   "store_id": "664",
+   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
+   "price": 7.03,
+   "was": 24.47,
+   "pct_off": 71,
+   "qty": 50,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
+   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
+  },
+  {
+   "store_id": "664",
+   "title": "Glacier Bay Paige Semi Professional Single Handle Pull-Down Kitchen Faucet with Rotatable Spray Head in Stainless Steel",
+   "price": 49.5,
+   "was": 165.0,
+   "pct_off": 70,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/glacier-bay-paige-semi-professional-single-handle-pull-down-kitchen-fa-efdc9080",
+   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Paige%20Semi%20Professional%20Single%20Handle%20Pull-Down%20Kitchen%20Faucet%20with%20"
+  },
+  {
+   "store_id": "664",
+   "title": "PRIVATE BRAND UNBRANDED 18 in. Kamado Style Charcoal Grill Cover",
+   "price": 15.16,
+   "was": 44.93,
+   "pct_off": 66,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/private-brand-unbranded-18-in-kamado-style-charcoal-grill-cover-e55af6d5",
+   "hd_search_url": "https://www.homedepot.com/s/PRIVATE%20BRAND%20UNBRANDED%2018%20in.%20Kamado%20Style%20Charcoal%20Grill%20Cover"
   },
   {
    "store_id": "664",
@@ -209,62 +261,62 @@
    "pct_off": 65,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/stanley-6-in-1-multi-bit-screwdriver-e46e9ba0",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%206-in-1%20Multi-Bit%20Screwdriver"
   },
   {
    "store_id": "664",
-   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
-   "price": 11.23,
-   "was": 29.98,
-   "pct_off": 63,
+   "title": "Pennington 30 lbs. Smart Patch Sun and Shade West Grass Seed with Mulch, Fertilizer",
+   "price": 36.18,
+   "was": 73.97,
+   "pct_off": 51,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/pennington-30-lbs-smart-patch-sun-and-shade-west-grass-seed-with-mulch-c5c34b10",
+   "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
+  },
+  {
+   "store_id": "664",
+   "title": "Everbilt #14 x 1 in. Self-Drilling Screw with Neoprene Washer 1 lb.-Box (62-Piece)",
+   "price": 8.79,
+   "was": 17.57,
+   "pct_off": 50,
+   "qty": 16,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/everbilt-14-x-1-in-self-drilling-screw-with-neoprene-washer-1-lb-box-6-2445d5bc",
+   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2314%20x%201%20in.%20Self-Drilling%20Screw%20with%20Neoprene%20Washer%201%20lb.-Box%20%2862-Piec"
+  },
+  {
+   "store_id": "664",
+   "title": "Everbilt #12 x 1 in. Flange Hex Head Hex Drive Self-Drilling Screw with Neoprene Washer 1 lb.-Box (80-Piece)",
+   "price": 8.79,
+   "was": 17.57,
+   "pct_off": 50,
+   "qty": 7,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-65d9514e",
+   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
+  },
+  {
+   "store_id": "664",
+   "title": "Husky - 8-Pack 0.6 QT Storage Bins",
+   "price": 10.99,
+   "was": 21.98,
+   "pct_off": 50,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
-  },
-  {
-   "store_id": "664",
-   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
-   "price": 9.37,
-   "was": 24.47,
-   "pct_off": 62,
-   "qty": 50,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
-   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "664",
-   "title": "Turf Builder Lawn Soil 1.5 cu. ft. For Lawn Repair or Overseeding, Use to Plant New Grass or Top Dress Soil",
-   "price": 4.4,
-   "was": 9.97,
-   "pct_off": 56,
-   "qty": 166,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
-  },
-  {
-   "store_id": "664",
-   "title": "PRIVATE BRAND UNBRANDED 18 in. Kamado Style Charcoal Grill Cover",
-   "price": 20.21,
-   "was": 44.93,
-   "pct_off": 55,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/private-brand-unbranded-18-in-kamado-style-charcoal-grill-cover-e55af6d5",
-   "hd_search_url": "https://www.homedepot.com/s/PRIVATE%20BRAND%20UNBRANDED%2018%20in.%20Kamado%20Style%20Charcoal%20Grill%20Cover"
+   "source_url": "https://www.spottedflips.com/clearance/husky-8-pack-06-qt-storage-bins-e21be117",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20-%208-Pack%200.6%20QT%20Storage%20Bins"
   },
   {
    "store_id": "664",
@@ -274,23 +326,36 @@
    "pct_off": 50,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
    "store_id": "664",
-   "title": "Glacier Bay Paige Semi Professional Single Handle Pull-Down Kitchen Faucet with Rotatable Spray Head in Stainless Steel",
-   "price": 83.0,
-   "was": 165.0,
+   "title": "DEWALT Plastic 20-Compartment Pro Small Parts Organizer",
+   "price": 12.49,
+   "was": 24.98,
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/glacier-bay-paige-semi-professional-single-handle-pull-down-kitchen-fa-efdc9080",
-   "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Paige%20Semi%20Professional%20Single%20Handle%20Pull-Down%20Kitchen%20Faucet%20with%20"
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-plastic-20-compartment-pro-small-parts-organizer-753e2af7",
+   "hd_search_url": "https://www.homedepot.com/s/DEWALT%20Plastic%2020-Compartment%20Pro%20Small%20Parts%20Organizer"
+  },
+  {
+   "store_id": "664",
+   "title": "DEWALT 20V MAX XR Lithium-Ion 4.0 Ah Battery Packs (2-Pack)",
+   "price": 89.5,
+   "was": 179.0,
+   "pct_off": 50,
+   "qty": 1,
+   "penny": false,
+   "checked_at": "2026-12-10T02:02:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-20v-max-xr-lithium-ion-40-ah-battery-packs-2-pack-fd30bde5",
+   "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
    "store_id": "664",
@@ -300,36 +365,10 @@
    "pct_off": 45,
    "qty": 17,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
-  },
-  {
-   "store_id": "664",
-   "title": "Pennington 30 lbs. Smart Patch Sun and Shade West Grass Seed with Mulch, Fertilizer",
-   "price": 48.24,
-   "was": 73.97,
-   "pct_off": 35,
-   "qty": 5,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
-  },
-  {
-   "store_id": "664",
-   "title": "DEWALT 20V MAX XR Lithium-Ion 4.0 Ah Battery Packs (2-Pack)",
-   "price": 116.35,
-   "was": 179.0,
-   "pct_off": 35,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/DEWALT%2020V%20MAX%20XR%20Lithium-Ion%204.0%20Ah%20Battery%20Packs%20%282-Pack%29"
   },
   {
    "store_id": "664",
@@ -339,7 +378,7 @@
    "pct_off": 31,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Interchangeable%20Blade%20Screwdriver%20Set%20%2810-Piece%29"
@@ -352,9 +391,9 @@
    "pct_off": 29,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -365,7 +404,7 @@
    "pct_off": 25,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-5/8%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-B"
@@ -378,36 +417,10 @@
    "pct_off": 25,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Torx%20Screwdriver%20Set%20%285-Piece%29"
-  },
-  {
-   "store_id": "664",
-   "title": "Everbilt #14 x 1 in. Self-Drilling Screw with Neoprene Washer 1 lb.-Box (62-Piece)",
-   "price": 13.18,
-   "was": 17.57,
-   "pct_off": 25,
-   "qty": 16,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/everbilt-14-x-1-in-self-drilling-screw-with-neoprene-washer-1-lb-box-6-2445d5bc",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2314%20x%201%20in.%20Self-Drilling%20Screw%20with%20Neoprene%20Washer%201%20lb.-Box%20%2862-Piec"
-  },
-  {
-   "store_id": "664",
-   "title": "Everbilt #12 x 1 in. Flange Hex Head Hex Drive Self-Drilling Screw with Neoprene Washer 1 lb.-Box (80-Piece)",
-   "price": 13.18,
-   "was": 17.57,
-   "pct_off": 25,
-   "qty": 7,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-65d9514e",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
   },
   {
    "store_id": "664",
@@ -417,7 +430,7 @@
    "pct_off": 25,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hampton-bay-50-lumen-black-led-outdoor-solar-metal-spotlight-79c755d0",
    "hd_search_url": "https://www.homedepot.com/s/Hampton%20Bay%2050%20Lumen%20Black%20LED%20Outdoor%20Solar%20Metal%20Spotlight"
@@ -430,7 +443,7 @@
    "pct_off": 21,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Hotpoint%204.0%20cu.ft.%20Top%20Load%20Washer%20in%20White%20with%20Cold%20Plus%20and%20Water%20Level%20Cont"
@@ -443,23 +456,10 @@
    "pct_off": 20,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box%20%28"
-  },
-  {
-   "store_id": "664",
-   "title": "DEWALT Plastic 20-Compartment Pro Small Parts Organizer",
-   "price": 19.98,
-   "was": 24.98,
-   "pct_off": 20,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-plastic-20-compartment-pro-small-parts-organizer-753e2af7",
-   "hd_search_url": "https://www.homedepot.com/s/DEWALT%20Plastic%2020-Compartment%20Pro%20Small%20Parts%20Organizer"
   },
   {
    "store_id": "664",
@@ -467,9 +467,9 @@
    "price": 79.0,
    "was": 99.0,
    "pct_off": 20,
-   "qty": 2,
+   "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ryobi-one-18v-cordless-vortex-telescoping-power-scrubber-tool-only-86d74925",
    "hd_search_url": "https://www.homedepot.com/s/RYOBI%20ONE%2B%2018V%20Cordless%20VORTEX%20Telescoping%20Power%20Scrubber%20%28Tool%20Only%29"
@@ -482,7 +482,7 @@
    "pct_off": 66,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:43:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
@@ -495,23 +495,10 @@
    "pct_off": 63,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:43:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
    "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
-  },
-  {
-   "store_id": "1088",
-   "title": "DEWALT 15 Amp Corded 12 in. Double Bevel Sliding Compound Miter Saw",
-   "price": 259.35,
-   "was": 629.0,
-   "pct_off": 59,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/dewalt-15-amp-corded-12-in-double-bevel-sliding-compound-miter-saw-2f89ba66",
-   "hd_search_url": "https://www.homedepot.com/s/DEWALT%2015%20Amp%20Corded%2012%20in.%20Double%20Bevel%20Sliding%20Compound%20Miter%20Saw"
   },
   {
    "store_id": "1088",
@@ -521,7 +508,7 @@
    "pct_off": 50,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:43:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
@@ -534,7 +521,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:43:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/dewalt-flexvolt-60v-max-16in-brushless-cordless-battery-powered-chains-e3a10dad",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%2016in.%20Brushless%20Cordless%20Battery%20Powered%20Chainsaw%20%28Tool%20"
@@ -547,10 +534,23 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:43:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
+  },
+  {
+   "store_id": "8529",
+   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
+   "price": 8.42,
+   "was": 29.98,
+   "pct_off": 72,
+   "qty": 10,
+   "penny": false,
+   "checked_at": "2026-12-10T02:49:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
+   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
    "store_id": "8529",
@@ -558,25 +558,12 @@
    "price": 3.32,
    "was": 9.97,
    "pct_off": 67,
-   "qty": 74,
+   "qty": 73,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:49:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
-  },
-  {
-   "store_id": "8529",
-   "title": "Home Decorators Collection Charlotte 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
-   "price": 19.9,
-   "was": 58.97,
-   "pct_off": 66,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
-   "source": "Spotted",
-   "source_url": null,
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
   },
   {
    "store_id": "8529",
@@ -586,7 +573,7 @@
    "pct_off": 55,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:49:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -599,7 +586,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:49:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -13161,7 +13148,7 @@
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 6
+   "rows": 5
   },
   {
    "name": "Spotted Selma",
@@ -13190,15 +13177,15 @@
    "rows": 2
   },
   "664": {
-   "checked_at": "2026-12-08T14:10:00+00:00",
+   "checked_at": "2026-12-10T02:02:00+00:00",
    "rows": 22
   },
   "1088": {
-   "checked_at": "2026-12-08T14:41:00+00:00",
-   "rows": 6
+   "checked_at": "2026-12-10T02:43:00+00:00",
+   "rows": 5
   },
   "8529": {
-   "checked_at": "2026-12-08T14:41:00+00:00",
+   "checked_at": "2026-12-10T02:49:00+00:00",
    "rows": 4
   }
  }

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T01:59:19.984344+00:00",
+ "generated_at": "2026-12-11T04:55:18.008522+00:00",
  "stores": [
   {
    "id": "663",
@@ -443,7 +443,7 @@
    "pct_off": 72,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-10T02:49:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
    "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
@@ -456,9 +456,9 @@
    "pct_off": 67,
    "qty": 73,
    "penny": false,
-   "checked_at": "2026-12-10T02:49:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -469,7 +469,7 @@
    "pct_off": 55,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-12-10T02:49:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -482,7 +482,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T02:49:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -13228,7 +13228,7 @@
    "rows": 5
   },
   "8529": {
-   "checked_at": "2026-12-10T02:49:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "rows": 4
   }
  }

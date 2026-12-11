@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T19:44:09.055615+00:00",
+ "generated_at": "2026-12-11T22:23:49.889081+00:00",
  "stores": [
   {
    "id": "663",
@@ -53,7 +53,7 @@
    "pct_off": 85,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-11T12:03:00+00:00",
+   "checked_at": "2026-12-11T18:53:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/makita-3-lbs-0080-in-x-1200-ft-round-trimmer-line-in-green-53c7b1f3",
    "hd_search_url": "https://www.homedepot.com/s/Makita%203%20lbs.%200.080%20in.%20x%201%2C200%20ft.%20Round%20Trimmer%20Line%20in%20Green"
@@ -66,7 +66,7 @@
    "pct_off": 63,
    "qty": 14,
    "penny": false,
-   "checked_at": "2026-12-11T12:03:00+00:00",
+   "checked_at": "2026-12-11T18:53:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -79,7 +79,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-11T12:03:00+00:00",
+   "checked_at": "2026-12-11T18:53:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
@@ -92,7 +92,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-11T12:03:00+00:00",
+   "checked_at": "2026-12-11T18:53:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
@@ -105,7 +105,7 @@
    "pct_off": 74,
    "qty": 62,
    "penny": false,
-   "checked_at": "2026-12-11T11:53:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -118,7 +118,7 @@
    "pct_off": 72,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-11T11:53:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-e1b2168d",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb"
@@ -131,23 +131,10 @@
    "pct_off": 71,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-11T11:53:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-b9a00927",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
-  },
-  {
-   "store_id": "1014",
-   "title": "Traeger flatrock griddle $399 at Home Depot YMMV",
-   "price": 399.5,
-   "was": 799.99,
-   "pct_off": 50,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-11T11:53:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
-   "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
   },
   {
    "store_id": "1086",
@@ -157,7 +144,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-11T11:36:00+00:00",
+   "checked_at": "2026-12-11T18:35:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Versatile%20-%20Assorted%20-%20Multi-Colored%20Commercial/Residential%2024%20x%2024%20in.%20Peel%20and"
@@ -289,7 +276,7 @@
    "penny": false,
    "checked_at": "2026-12-11T18:13:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -328,7 +315,7 @@
    "penny": false,
    "checked_at": "2026-12-11T18:13:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -354,7 +341,7 @@
    "penny": false,
    "checked_at": "2026-12-11T18:13:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -469,9 +456,9 @@
    "pct_off": 72,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-11T11:50:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
    "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
@@ -482,9 +469,9 @@
    "pct_off": 67,
    "qty": 73,
    "penny": false,
-   "checked_at": "2026-12-11T11:50:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -495,7 +482,7 @@
    "pct_off": 55,
    "qty": 11,
    "penny": false,
-   "checked_at": "2026-12-11T11:50:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -508,7 +495,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-11T11:50:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -13289,7 +13276,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 9
+   "rows": 8
   },
   {
    "name": "Spotted Clovis",
@@ -13318,15 +13305,15 @@
  ],
  "store_checks": {
   "663": {
-   "checked_at": "2026-12-11T12:03:00+00:00",
+   "checked_at": "2026-12-11T18:53:00+00:00",
    "rows": 4
   },
   "1014": {
-   "checked_at": "2026-12-11T11:53:00+00:00",
-   "rows": 4
+   "checked_at": "2026-12-11T18:50:00+00:00",
+   "rows": 3
   },
   "1086": {
-   "checked_at": "2026-12-11T11:36:00+00:00",
+   "checked_at": "2026-12-11T18:35:00+00:00",
    "rows": 1
   },
   "664": {
@@ -13338,7 +13325,7 @@
    "rows": 4
   },
   "8529": {
-   "checked_at": "2026-12-11T11:50:00+00:00",
+   "checked_at": "2026-12-11T18:50:00+00:00",
    "rows": 4
   }
  }

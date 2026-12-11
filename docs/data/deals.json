@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T22:32:19.581442+00:00",
+ "generated_at": "2026-12-11T01:59:19.984344+00:00",
  "stores": [
   {
    "id": "663",
@@ -53,7 +53,7 @@
    "pct_off": 85,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/makita-3-lbs-0080-in-x-1200-ft-round-trimmer-line-in-green-53c7b1f3",
    "hd_search_url": "https://www.homedepot.com/s/Makita%203%20lbs.%200.080%20in.%20x%201%2C200%20ft.%20Round%20Trimmer%20Line%20in%20Green"
@@ -66,7 +66,7 @@
    "pct_off": 72,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
    "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
@@ -79,7 +79,7 @@
    "pct_off": 63,
    "qty": 14,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -92,9 +92,9 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:58:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
   },
   {
@@ -105,7 +105,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
@@ -118,7 +118,7 @@
    "pct_off": 74,
    "qty": 62,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:45:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -131,23 +131,10 @@
    "pct_off": 71,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:45:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-b9a00927",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
-  },
-  {
-   "store_id": "1014",
-   "title": "RIDGID - 14 in. All-Cut Segmented Rim Diamond Saw Blade",
-   "price": 79.5,
-   "was": 159.0,
-   "pct_off": 50,
-   "qty": 6,
-   "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/ridgid-14-in-all-cut-segmented-rim-diamond-saw-blade-472f3fef",
-   "hd_search_url": "https://www.homedepot.com/s/RIDGID%20-%2014%20in.%20All-Cut%20Segmented%20Rim%20Diamond%20Saw%20Blade"
   },
   {
    "store_id": "1014",
@@ -157,23 +144,10 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:45:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/traeger-flatrock-griddle-399-at-home-depot-ymmv-19cff3ef",
    "hd_search_url": "https://www.homedepot.com/s/Traeger%20flatrock%20griddle%20%24399%20at%20Home%20Depot%20YMMV"
-  },
-  {
-   "store_id": "1086",
-   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
-   "price": 8.42,
-   "was": 29.98,
-   "pct_off": 72,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-10T09:49:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
   },
   {
    "store_id": "1086",
@@ -183,7 +157,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-10T09:49:00+00:00",
+   "checked_at": "2026-12-10T22:37:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Versatile%20-%20Assorted%20-%20Multi-Colored%20Commercial/Residential%2024%20x%2024%20in.%20Peel%20and"
@@ -194,11 +168,11 @@
    "price": 2.2,
    "was": 9.97,
    "pct_off": 78,
-   "qty": 165,
+   "qty": 163,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -209,7 +183,7 @@
    "pct_off": 71,
    "qty": 50,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -220,9 +194,9 @@
    "price": 49.5,
    "was": 165.0,
    "pct_off": 70,
-   "qty": 3,
+   "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/glacier-bay-paige-semi-professional-single-handle-pull-down-kitchen-fa-efdc9080",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%20Paige%20Semi%20Professional%20Single%20Handle%20Pull-Down%20Kitchen%20Faucet%20with%20"
@@ -233,9 +207,9 @@
    "price": 2.09,
    "was": 5.97,
    "pct_off": 65,
-   "qty": 3,
+   "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/stanley-6-in-1-multi-bit-screwdriver-e46e9ba0",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%206-in-1%20Multi-Bit%20Screwdriver"
@@ -248,7 +222,7 @@
    "pct_off": 51,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/pennington-30-lbs-smart-patch-sun-and-shade-west-grass-seed-with-mulch-c5c34b10",
    "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
@@ -261,7 +235,7 @@
    "pct_off": 50,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/everbilt-14-x-1-in-self-drilling-screw-with-neoprene-washer-1-lb-box-6-2445d5bc",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2314%20x%201%20in.%20Self-Drilling%20Screw%20with%20Neoprene%20Washer%201%20lb.-Box%20%2862-Piec"
@@ -272,9 +246,9 @@
    "price": 8.79,
    "was": 17.57,
    "pct_off": 50,
-   "qty": 7,
+   "qty": 6,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-65d9514e",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
@@ -287,9 +261,9 @@
    "pct_off": 50,
    "qty": 8,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-8-pack-06-qt-storage-bins-e21be117",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20-%208-Pack%200.6%20QT%20Storage%20Bins"
   },
   {
@@ -298,25 +272,12 @@
    "price": 11.98,
    "was": 23.97,
    "pct_off": 50,
-   "qty": 10,
+   "qty": 9,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
-  },
-  {
-   "store_id": "664",
-   "title": "DEWALT Plastic 20-Compartment Pro Small Parts Organizer",
-   "price": 12.49,
-   "was": 24.98,
-   "pct_off": 50,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dewalt-plastic-20-compartment-pro-small-parts-organizer-753e2af7",
-   "hd_search_url": "https://www.homedepot.com/s/DEWALT%20Plastic%2020-Compartment%20Pro%20Small%20Parts%20Organizer"
   },
   {
    "store_id": "664",
@@ -326,9 +287,9 @@
    "pct_off": 45,
    "qty": 17,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -339,7 +300,7 @@
    "pct_off": 31,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Interchangeable%20Blade%20Screwdriver%20Set%20%2810-Piece%29"
@@ -352,9 +313,9 @@
    "pct_off": 29,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -365,7 +326,7 @@
    "pct_off": 25,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-5/8%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-B"
@@ -378,7 +339,7 @@
    "pct_off": 25,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Torx%20Screwdriver%20Set%20%285-Piece%29"
@@ -391,7 +352,7 @@
    "pct_off": 21,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Hotpoint%204.0%20cu.ft.%20Top%20Load%20Washer%20in%20White%20with%20Cold%20Plus%20and%20Water%20Level%20Cont"
@@ -404,7 +365,7 @@
    "pct_off": 20,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-10T16:16:00+00:00",
+   "checked_at": "2026-12-10T22:13:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box%20%28"
@@ -417,7 +378,7 @@
    "pct_off": 66,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-10T10:07:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
    "source_url": null,
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
@@ -430,7 +391,7 @@
    "pct_off": 63,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-10T10:07:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w-46823f31",
    "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
@@ -443,9 +404,9 @@
    "pct_off": 50,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-10T10:07:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -456,7 +417,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-10T10:07:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/dewalt-flexvolt-60v-max-16in-brushless-cordless-battery-powered-chains-e3a10dad",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%2016in.%20Brushless%20Cordless%20Battery%20Powered%20Chainsaw%20%28Tool%20"
@@ -469,9 +430,9 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-10T10:07:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "source": "Spotted",
-   "source_url": null,
+   "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
   },
   {
@@ -13218,13 +13179,13 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 11
+   "rows": 9
   },
   {
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 17
+   "rows": 16
   },
   {
    "name": "Spotted Madera",
@@ -13247,23 +13208,23 @@
  ],
  "store_checks": {
   "663": {
-   "checked_at": "2026-12-10T10:05:00+00:00",
+   "checked_at": "2026-12-10T22:58:00+00:00",
    "rows": 5
   },
   "1014": {
-   "checked_at": "2026-12-10T10:05:00+00:00",
-   "rows": 4
+   "checked_at": "2026-12-10T22:45:00+00:00",
+   "rows": 3
   },
   "1086": {
-   "checked_at": "2026-12-10T09:49:00+00:00",
-   "rows": 2
+   "checked_at": "2026-12-10T22:37:00+00:00",
+   "rows": 1
   },
   "664": {
-   "checked_at": "2026-12-10T16:16:00+00:00",
-   "rows": 17
+   "checked_at": "2026-12-10T22:13:00+00:00",
+   "rows": 16
   },
   "1088": {
-   "checked_at": "2026-12-10T10:07:00+00:00",
+   "checked_at": "2026-12-10T22:54:00+00:00",
    "rows": 5
   },
   "8529": {

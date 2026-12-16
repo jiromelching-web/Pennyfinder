@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T13:14:20.187890+00:00",
+ "generated_at": "2026-12-16T15:54:12.301618+00:00",
  "stores": [
   {
    "id": "663",
@@ -404,7 +404,7 @@
    "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-16T07:48:00+00:00",
+   "checked_at": "2026-12-16T13:59:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
@@ -417,7 +417,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-16T07:48:00+00:00",
+   "checked_at": "2026-12-16T13:59:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/dewalt-flexvolt-60v-max-16in-brushless-cordless-battery-powered-chains-e3a10dad",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%2016in.%20Brushless%20Cordless%20Battery%20Powered%20Chainsaw%20%28Tool%20"
@@ -430,7 +430,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-16T07:48:00+00:00",
+   "checked_at": "2026-12-16T13:59:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
@@ -445,7 +445,7 @@
    "penny": false,
    "checked_at": "2026-12-16T07:38:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -13820,7 +13820,7 @@
    "rows": 17
   },
   "1088": {
-   "checked_at": "2026-12-16T07:48:00+00:00",
+   "checked_at": "2026-12-16T13:59:00+00:00",
    "rows": 3
   },
   "8529": {

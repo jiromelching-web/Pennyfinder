@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T15:53:30.040885+00:00",
+ "generated_at": "2026-12-17T18:59:35.190703+00:00",
  "stores": [
   {
    "id": "663",
@@ -367,7 +367,7 @@
    "penny": false,
    "checked_at": "2026-12-17T13:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-38in-high-performance-air-regulator&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-38in-high-performance-air-regulator-88b597bc",
    "hd_search_url": "https://www.homedepot.com/s/Husky%2038IN%20HIGH%20PERFORMANCE%20AIR%20REGULATOR"
   },
   {
@@ -380,7 +380,7 @@
    "penny": false,
    "checked_at": "2026-12-17T13:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -393,7 +393,7 @@
    "penny": false,
    "checked_at": "2026-12-17T13:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-10-piece&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -430,10 +430,23 @@
    "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-17T08:10:00+00:00",
+   "checked_at": "2026-12-17T14:25:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
+  },
+  {
+   "store_id": "1088",
+   "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
+   "price": 44.75,
+   "was": 135.38,
+   "pct_off": 67,
+   "qty": 7,
+   "penny": false,
+   "checked_at": "2026-12-17T14:25:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
+   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
   },
   {
    "store_id": "1088",
@@ -443,7 +456,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-17T08:10:00+00:00",
+   "checked_at": "2026-12-17T14:25:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
@@ -456,10 +469,36 @@
    "pct_off": 67,
    "qty": 36,
    "penny": false,
-   "checked_at": "2026-12-17T07:59:00+00:00",
+   "checked_at": "2026-12-17T14:12:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
+  },
+  {
+   "store_id": "8529",
+   "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
+   "price": 44.75,
+   "was": 135.38,
+   "pct_off": 67,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-12-17T14:12:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
+   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "8529",
+   "title": "Husky - 54 in. Long Wood Handle 19-Tine Adjustable Thatch Rake",
+   "price": 20.99,
+   "was": 59.98,
+   "pct_off": 65,
+   "qty": 18,
+   "penny": false,
+   "checked_at": "2026-12-17T14:12:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
   },
   {
    "store_id": "8529",
@@ -469,7 +508,7 @@
    "pct_off": 55,
    "qty": 15,
    "penny": false,
-   "checked_at": "2026-12-17T07:59:00+00:00",
+   "checked_at": "2026-12-17T14:12:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -482,7 +521,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-17T07:59:00+00:00",
+   "checked_at": "2026-12-17T14:12:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -13800,13 +13839,13 @@
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 2
+   "rows": 3
   },
   {
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
    "ok": true,
-   "rows": 3
+   "rows": 5
   },
   {
    "name": "Penny Recon",
@@ -13833,12 +13872,12 @@
    "rows": 17
   },
   "1088": {
-   "checked_at": "2026-12-17T08:10:00+00:00",
-   "rows": 2
+   "checked_at": "2026-12-17T14:25:00+00:00",
+   "rows": 3
   },
   "8529": {
-   "checked_at": "2026-12-17T07:59:00+00:00",
-   "rows": 3
+   "checked_at": "2026-12-17T14:12:00+00:00",
+   "rows": 5
   }
  }
 }

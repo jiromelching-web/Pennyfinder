@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T01:16:50.345026+00:00",
+ "generated_at": "2026-12-18T03:59:26.394931+00:00",
  "stores": [
   {
    "id": "663",
@@ -94,7 +94,7 @@
    "penny": false,
    "checked_at": "2026-12-17T20:49:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/stanley-14-in-x-4-in-slotted-screwdriver-57494a9d",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=stanley-14-in-x-4-in-slotted-screwdriver&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%201/4%20in.%20x%204%20in.%20Slotted%20Screwdriver"
   },
   {
@@ -107,7 +107,7 @@
    "penny": false,
    "checked_at": "2026-12-17T20:49:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
   },
   {
@@ -430,7 +430,7 @@
    "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-17T21:03:00+00:00",
+   "checked_at": "2026-12-18T03:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
@@ -443,7 +443,7 @@
    "pct_off": 67,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-17T21:03:00+00:00",
+   "checked_at": "2026-12-18T03:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
@@ -456,7 +456,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-17T21:03:00+00:00",
+   "checked_at": "2026-12-18T03:14:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
@@ -13872,7 +13872,7 @@
    "rows": 17
   },
   "1088": {
-   "checked_at": "2026-12-17T21:03:00+00:00",
+   "checked_at": "2026-12-18T03:14:00+00:00",
    "rows": 3
   },
   "8529": {

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T15:46:21.294994+00:00",
+ "generated_at": "2026-12-19T18:54:37.158687+00:00",
  "stores": [
   {
    "id": "663",
@@ -53,7 +53,7 @@
    "pct_off": 72,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-e1b2168d",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb"
@@ -66,7 +66,7 @@
    "pct_off": 71,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-60-lumen-low-voltage-brass-integrated-led-2-ca05cd0c",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2060%20Lumen%20Low%20Voltage%20Brass%20Integrated%20LED%202700K%20Warm%20"
@@ -79,7 +79,7 @@
    "pct_off": 69,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-250-lumen-low-voltage-brass-hardwired-integ-9a48dc8f",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20250%20Lumen%20Low%20Voltage%20Brass%20Hardwired%20Integrated%20LED%20"
@@ -92,10 +92,75 @@
    "pct_off": 67,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "663",
+   "title": "BrassCraft - 1/2 in. FIP x 1/2 in. FIP x 30 in. Braided Polymer Faucet Supply Line",
+   "price": 3.6,
+   "was": 10.28,
+   "pct_off": 65,
+   "qty": 26,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/brasscraft-12-in-fip-x-12-in-fip-x-30-in-braided-polymer-faucet-supply-7701b924",
+   "hd_search_url": "https://www.homedepot.com/s/BrassCraft%20-%201/2%20in.%20FIP%20x%201/2%20in.%20FIP%20x%2030%20in.%20Braided%20Polymer%20Faucet%20Supply%20Li"
+  },
+  {
+   "store_id": "663",
+   "title": "Feit Electric 9-Watt E26 A19 Medium Base Non-Dim Indoor and Greenhouse Full Spectrum Plant Grow LED Light Bulb (1-Pack)",
+   "price": 3.84,
+   "was": 10.98,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-e26-a19-medium-base-non-dim-indoor-and-greenhouse-f4fbd7f5",
+   "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20E26%20A19%20Medium%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spec"
+  },
+  {
+   "store_id": "663",
+   "title": "BrassCraft 1/2 in. FIP Inlet x 1/2 in. Compression Outlet Multi-Turn Straight Valve",
+   "price": 4.19,
+   "was": 11.98,
+   "pct_off": 65,
+   "qty": 16,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai-2af75c63",
+   "hd_search_url": "https://www.homedepot.com/s/BrassCraft%201/2%20in.%20FIP%20Inlet%20x%201/2%20in.%20Compression%20Outlet%20Multi-Turn%20Straight%20Va"
+  },
+  {
+   "store_id": "663",
+   "title": "Globe Electric - 6.6 in. Rechargeable Chick Multi-Color Changing Integrated LED Silicone Touch Activated Night Light Lamp, White",
+   "price": 5.24,
+   "was": 14.98,
+   "pct_off": 65,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/globe-electric-66-in-rechargeable-chick-multi-color-changing-integrate-76971d93",
+   "hd_search_url": "https://www.homedepot.com/s/Globe%20Electric%20-%206.6%20in.%20Rechargeable%20Chick%20Multi-Color%20Changing%20Integrated%20LED%20"
+  },
+  {
+   "store_id": "663",
+   "title": "Feit Electric 9-Watt BR30 Medium E26 Base Non-Dim Indoor and Greenhouse Full Spectrum Plant LED Grow Light Bulb (1-Pack)",
+   "price": 5.94,
+   "was": 16.98,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-br30-medium-e26-base-non-dim-indoor-and-greenhous-857d8ebc",
+   "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20BR30%20Medium%20E26%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spe"
   },
   {
    "store_id": "663",
@@ -105,7 +170,7 @@
    "pct_off": 65,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
@@ -118,7 +183,7 @@
    "pct_off": 65,
    "qty": 6,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/milwaukee-34-in-cut-capacity-high-carbon-steel-blade-bypass-hand-prune-362cfcd0",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%203/4%20in.%20Cut%20Capacity%20High%20Carbon%20Steel%20Blade%20Bypass%20Hand%20Pruner"
@@ -131,7 +196,7 @@
    "pct_off": 65,
    "qty": 14,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake-59854ed7",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
@@ -144,7 +209,7 @@
    "pct_off": 65,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-9-cu-ft-garden-yard-cart-with-17-in-wheels-heaping-capacity-1075-975d0eea",
    "hd_search_url": "https://www.homedepot.com/s/Husky%209%20cu.%20ft.%20Garden%20Yard%20Cart%20with%2017%20in.%20Wheels%2C%20Heaping%20Capacity%2010.75%20cu.%20"
@@ -157,7 +222,7 @@
    "pct_off": 63,
    "qty": 14,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -170,10 +235,36 @@
    "pct_off": 50,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/stanley-14-in-x-4-in-slotted-screwdriver-57494a9d",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%201/4%20in.%20x%204%20in.%20Slotted%20Screwdriver"
+  },
+  {
+   "store_id": "663",
+   "title": "Everbilt #12 x 2 in. Phillips Flat-Head Self-Drilling Screw 1 lb.-Box (57-Piece)",
+   "price": 6.85,
+   "was": 13.7,
+   "pct_off": 50,
+   "qty": 8,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/everbilt-12-x-2-in-phillips-flat-head-self-drilling-screw-1-lb-box-57-f7226bda",
+   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%202%20in.%20Phillips%20Flat-Head%20Self-Drilling%20Screw%201%20lb.-Box%20%2857-Piece%29"
+  },
+  {
+   "store_id": "663",
+   "title": "Everbilt #12 x 1 in. Flange Hex Head Hex Drive Self-Drilling Screw with Neoprene Washer 1 lb.-Box (80-Piece)",
+   "price": 8.79,
+   "was": 17.57,
+   "pct_off": 50,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-65d9514e",
+   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
   },
   {
    "store_id": "663",
@@ -183,7 +274,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
@@ -196,7 +287,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
@@ -209,10 +300,23 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-19T11:03:00+00:00",
+   "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
+  },
+  {
+   "store_id": "663",
+   "title": "Masterbuilt - Gravity Series 800 Digital WiFi Charcoal Grill, Griddle and Smoker in Black",
+   "price": 449.5,
+   "was": 899.0,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=masterbuilt-gravity-series-800-digital-wifi-charcoal-grill-griddle-and&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Masterbuilt%20-%20Gravity%20Series%20800%20Digital%20WiFi%20Charcoal%20Grill%2C%20Griddle%20and%20Smoker"
   },
   {
    "store_id": "1014",
@@ -677,7 +781,7 @@
    "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
@@ -688,12 +792,51 @@
    "price": 44.75,
    "was": 135.38,
    "pct_off": 67,
-   "qty": 6,
+   "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "1088",
+   "title": "Feit Electric 9-Watt E26 A19 Medium Base Non-Dim Indoor and Greenhouse Full Spectrum Plant Grow LED Light Bulb (1-Pack)",
+   "price": 3.84,
+   "was": 10.98,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-e26-a19-medium-base-non-dim-indoor-and-greenhouse-f4fbd7f5",
+   "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20E26%20A19%20Medium%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spec"
+  },
+  {
+   "store_id": "1088",
+   "title": "Feit Electric 9-Watt BR30 Medium E26 Base Non-Dim Indoor and Greenhouse Full Spectrum Plant LED Grow Light Bulb (1-Pack)",
+   "price": 5.94,
+   "was": 16.98,
+   "pct_off": 65,
+   "qty": 7,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-br30-medium-e26-base-non-dim-indoor-and-greenhous-857d8ebc",
+   "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20BR30%20Medium%20E26%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spe"
+  },
+  {
+   "store_id": "1088",
+   "title": "Powercare - Deck Belt for 42 in. cut Craftsman, Husqvarna, Poulan mowers, Replaces OEM Numbers 429636, 532429636",
+   "price": 12.69,
+   "was": 36.27,
+   "pct_off": 65,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/powercare-deck-belt-for-42-in-cut-craftsman-husqvarna-poulan-mowers-re-138c098e",
+   "hd_search_url": "https://www.homedepot.com/s/Powercare%20-%20Deck%20Belt%20for%2042%20in.%20cut%20Craftsman%2C%20Husqvarna%2C%20Poulan%20mowers%2C%20Replac"
   },
   {
    "store_id": "1088",
@@ -703,10 +846,49 @@
    "pct_off": 65,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
+  },
+  {
+   "store_id": "1088",
+   "title": "Powercare Deck Belt for 50 in. Cut Toro Timecutter and Exmark Mowers , Replaces OEM Number 119-8820",
+   "price": 14.23,
+   "was": 40.67,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/powercare-deck-belt-for-50-in-cut-toro-timecutter-and-exmark-mowers-re-8b7ce5ea",
+   "hd_search_url": "https://www.homedepot.com/s/Powercare%20Deck%20Belt%20for%2050%20in.%20Cut%20Toro%20Timecutter%20and%20Exmark%20Mowers%20%2C%20Replaces%20"
+  },
+  {
+   "store_id": "1088",
+   "title": "Powercare 2 Blade Set for 46 in. cut Craftsman, Husqvarna, Poulan Mowers, Replaces OEM Numbers 532405380, 594892801",
+   "price": 14.81,
+   "was": 42.32,
+   "pct_off": 65,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=powercare-2-blade-set-for-46-in-cut-craftsman-husqvarna-poulan-mowers&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Powercare%202%20Blade%20Set%20for%2046%20in.%20cut%20Craftsman%2C%20Husqvarna%2C%20Poulan%20Mowers%2C%20Replac"
+  },
+  {
+   "store_id": "1088",
+   "title": "Powercare 2 Blade Set for 42 in. Cut Toro Timecutter Z Mowers, Replaces OEM #'s 106-2247-03,110-1857-03 and 110-6568-03",
+   "price": 16.09,
+   "was": 45.98,
+   "pct_off": 65,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/powercare-2-blade-set-for-42-in-cut-toro-timecutter-z-mowers-replaces-e0c16f36",
+   "hd_search_url": "https://www.homedepot.com/s/Powercare%202%20Blade%20Set%20for%2042%20in.%20Cut%20Toro%20Timecutter%20Z%20Mowers%2C%20Replaces%20OEM%20%23%27s%20"
   },
   {
    "store_id": "1088",
@@ -716,10 +898,23 @@
    "pct_off": 65,
    "qty": 26,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake-59854ed7",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
+  },
+  {
+   "store_id": "1088",
+   "title": "Powercare - Universal 15 in. x 6 in. Front Wheel Assembly for Lawn Tractors and Zero Turn Mowers",
+   "price": 29.74,
+   "was": 84.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/powercare-universal-15-in-x-6-in-front-wheel-assembly-for-lawn-tractor-876ceda1",
+   "hd_search_url": "https://www.homedepot.com/s/Powercare%20-%20Universal%2015%20in.%20x%206%20in.%20Front%20Wheel%20Assembly%20for%20Lawn%20Tractors%20and%20"
   },
   {
    "store_id": "1088",
@@ -729,7 +924,7 @@
    "pct_off": 64,
    "qty": 30,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-turf-builder-grass-seed-3-lbs-quick-fix-mix-fast-growing-turf-f-955ba437",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20-%20Turf%20Builder%20Grass%20Seed%203%20lbs.%20Quick%20Fix%20Mix%2C%20Fast%20Growing%20Turf%20for%20a%20T"
@@ -742,7 +937,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-3-in-round-shaft-standard-scratch-awl-screwdriver-12225d75",
    "hd_search_url": "https://www.homedepot.com/s/Husky%203%20in.%20Round%20Shaft%20Standard%20Scratch%20Awl%20Screwdriver"
@@ -755,7 +950,7 @@
    "pct_off": 50,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-4-in-round-shaft-standard-tack-puller-screwdriver-70a05b6f",
    "hd_search_url": "https://www.homedepot.com/s/Husky%204%20in.%20Round%20Shaft%20Standard%20Tack%20Puller%20Screwdriver"
@@ -768,7 +963,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-19-in-1-multi-bit-screwdriver-c714b6f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
@@ -781,7 +976,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-19T10:58:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
@@ -980,19 +1175,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-screwdriver-set-22-piece-fe073075",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Screwdriver%20Set%20%2822-Piece%29"
-  },
-  {
-   "store_id": "8529",
-   "title": "Nexgrill Daytona 2-Burner Propane Gas Grill 21 in. Flat Top Griddle with Foldable Cart in Black",
-   "price": 124.5,
-   "was": 249.0,
-   "pct_off": 50,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-19T10:49:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
-   "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
   }
  ],
  "penny_candidates": [
@@ -14295,7 +14477,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 33
+   "rows": 41
   },
   {
    "name": "Spotted Clovis",
@@ -14307,13 +14489,13 @@
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 9
+   "rows": 16
   },
   {
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
    "ok": true,
-   "rows": 16
+   "rows": 15
   },
   {
    "name": "Penny Recon",
@@ -14324,8 +14506,8 @@
  ],
  "store_checks": {
   "663": {
-   "checked_at": "2026-12-19T11:03:00+00:00",
-   "rows": 13
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "rows": 21
   },
   "1014": {
    "checked_at": "2026-12-19T11:03:00+00:00",
@@ -14340,12 +14522,12 @@
    "rows": 15
   },
   "1088": {
-   "checked_at": "2026-12-19T10:58:00+00:00",
-   "rows": 9
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "rows": 16
   },
   "8529": {
    "checked_at": "2026-12-19T10:49:00+00:00",
-   "rows": 16
+   "rows": 15
   }
  }
 }

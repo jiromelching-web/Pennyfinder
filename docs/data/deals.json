@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T21:49:28.207809+00:00",
+ "generated_at": "2026-12-19T01:16:01.430632+00:00",
  "stores": [
   {
    "id": "663",
@@ -495,9 +495,9 @@
    "pct_off": 83,
    "qty": 36,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -508,7 +508,7 @@
    "pct_off": 78,
    "qty": 15,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -521,7 +521,7 @@
    "pct_off": 75,
    "qty": 19,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ridgid-14-in-all-cut-segmented-rim-diamond-saw-blade-472f3fef",
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%20-%2014%20in.%20All-Cut%20Segmented%20Rim%20Diamond%20Saw%20Blade"
@@ -532,9 +532,9 @@
    "price": 44.75,
    "was": 135.38,
    "pct_off": 67,
-   "qty": 5,
+   "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
@@ -547,7 +547,7 @@
    "pct_off": 65,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
@@ -560,7 +560,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
@@ -573,7 +573,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -13928,7 +13928,7 @@
    "rows": 4
   },
   "8529": {
-   "checked_at": "2026-12-18T15:38:00+00:00",
+   "checked_at": "2026-12-18T22:08:00+00:00",
    "rows": 7
   }
  }

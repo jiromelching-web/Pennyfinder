@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T03:54:54.329474+00:00",
+ "generated_at": "2026-12-19T07:05:47.799797+00:00",
  "stores": [
   {
    "id": "663",
@@ -53,10 +53,36 @@
    "pct_off": 72,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-e1b2168d",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb"
+  },
+  {
+   "store_id": "663",
+   "title": "Home Decorators Collection 60 Lumen Low Voltage Brass Integrated LED 2700K Warm White Waterproof Outdoor Landscape Path Light",
+   "price": 20.24,
+   "was": 69.97,
+   "pct_off": 71,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-60-lumen-low-voltage-brass-integrated-led-2-ca05cd0c",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2060%20Lumen%20Low%20Voltage%20Brass%20Integrated%20LED%202700K%20Warm%20"
+  },
+  {
+   "store_id": "663",
+   "title": "Home Decorators Collection 250 Lumen Low Voltage Brass Hardwired Integrated LED 2700K Warm White Outdoor Landscape Flood Light",
+   "price": 18.74,
+   "was": 59.97,
+   "pct_off": 69,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-250-lumen-low-voltage-brass-hardwired-integ-9a48dc8f",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20250%20Lumen%20Low%20Voltage%20Brass%20Hardwired%20Integrated%20LED%20"
   },
   {
    "store_id": "663",
@@ -66,10 +92,62 @@
    "pct_off": 67,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "663",
+   "title": "Milwaukee 20 in. .325 in. Pitch, .050 in. Gauge Saw Chain (1 Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
+  },
+  {
+   "store_id": "663",
+   "title": "Milwaukee 3/4 in. Cut Capacity High Carbon Steel Blade Bypass Hand Pruner",
+   "price": 15.74,
+   "was": 44.98,
+   "pct_off": 65,
+   "qty": 6,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-34-in-cut-capacity-high-carbon-steel-blade-bypass-hand-prune-362cfcd0",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%203/4%20in.%20Cut%20Capacity%20High%20Carbon%20Steel%20Blade%20Bypass%20Hand%20Pruner"
+  },
+  {
+   "store_id": "663",
+   "title": "Husky - 54 in. Long Wood Handle 19-Tine Adjustable Thatch Rake",
+   "price": 20.99,
+   "was": 59.98,
+   "pct_off": 65,
+   "qty": 14,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake-59854ed7",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
+  },
+  {
+   "store_id": "663",
+   "title": "Husky 9 cu. ft. Garden Yard Cart with 17 in. Wheels, Heaping Capacity 10.75 cu. ft.",
+   "price": 69.65,
+   "was": 199.0,
+   "pct_off": 65,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-9-cu-ft-garden-yard-cart-with-17-in-wheels-heaping-capacity-1075-975d0eea",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%209%20cu.%20ft.%20Garden%20Yard%20Cart%20with%2017%20in.%20Wheels%2C%20Heaping%20Capacity%2010.75%20cu.%20"
   },
   {
    "store_id": "663",
@@ -79,7 +157,7 @@
    "pct_off": 63,
    "qty": 14,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -92,7 +170,7 @@
    "pct_off": 50,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/stanley-14-in-x-4-in-slotted-screwdriver-57494a9d",
    "hd_search_url": "https://www.homedepot.com/s/Stanley%201/4%20in.%20x%204%20in.%20Slotted%20Screwdriver"
@@ -105,7 +183,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
@@ -118,7 +196,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-d4181b48",
    "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven"
@@ -131,75 +209,10 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/echo-56v-brushless-cordless-battery-attachment-capable-16-in-string-tr-ec7ddcf4",
    "hd_search_url": "https://www.homedepot.com/s/ECHO%2056V%20Brushless%20Cordless%20Battery%20Attachment%20Capable%2016%20in.%20String%20Trimmer%20w/%20"
-  },
-  {
-   "store_id": "1086",
-   "title": "Home Decorators Collection Greycliff 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
-   "price": 9.95,
-   "was": 58.97,
-   "pct_off": 83,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
-  },
-  {
-   "store_id": "1086",
-   "title": "HOOVER 128oz. Pet Carpet Cleaner Solution for Carpet,Upholstery and Car Interior,Eliminate Pet Stains and Odors,Scented Formula",
-   "price": 8.0,
-   "was": 31.98,
-   "pct_off": 75,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/hoover-128oz-pet-carpet-cleaner-solution-for-carpetupholstery-and-car-ceebb299",
-   "hd_search_url": "https://www.homedepot.com/s/HOOVER%20128oz.%20Pet%20Carpet%20Cleaner%20Solution%20for%20Carpet%2CUpholstery%20and%20Car%20Interior"
-  },
-  {
-   "store_id": "1086",
-   "title": "Home Decorators Collection Charlotte 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
-   "price": 14.93,
-   "was": 58.97,
-   "pct_off": 75,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-charlotte-20-lumen-black-led-weather-resist&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
-  },
-  {
-   "store_id": "1086",
-   "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
-   "price": 44.75,
-   "was": 135.38,
-   "pct_off": 67,
-   "qty": 9,
-   "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
-   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
-  },
-  {
-   "store_id": "1086",
-   "title": "Husky Ratcheting Screwdriver Set (30-Piece)",
-   "price": 11.98,
-   "was": 23.97,
-   "pct_off": 50,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
    "store_id": "1014",
@@ -209,10 +222,23 @@
    "pct_off": 86,
    "qty": 62,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
+  },
+  {
+   "store_id": "1014",
+   "title": "Home Decorators Collection 20-Watt Equivalent Low Voltage Brass Integrated LED Outdoor Landscape",
+   "price": 15.18,
+   "was": 59.97,
+   "pct_off": 75,
+   "qty": 7,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/home-decorators-collection-20-watt-equivalent-low-voltage-brass-integr-fba9a0f9",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2020-Watt%20Equivalent%20Low%20Voltage%20Brass%20Integrated%20LED%20O"
   },
   {
    "store_id": "1014",
@@ -222,7 +248,7 @@
    "pct_off": 72,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-e1b2168d",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb"
@@ -235,10 +261,36 @@
    "pct_off": 71,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-b9a00927",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
+  },
+  {
+   "store_id": "1014",
+   "title": "Milwaukee 20 in. .325 in. Pitch, .050 in. Gauge Saw Chain (1 Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
+  },
+  {
+   "store_id": "1014",
+   "title": "Milwaukee 3/4 in. Cut Capacity High Carbon Steel Blade Bypass Hand Pruner",
+   "price": 15.74,
+   "was": 44.98,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-34-in-cut-capacity-high-carbon-steel-blade-bypass-hand-prune-362cfcd0",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%203/4%20in.%20Cut%20Capacity%20High%20Carbon%20Steel%20Blade%20Bypass%20Hand%20Pruner"
   },
   {
    "store_id": "1014",
@@ -248,10 +300,179 @@
    "pct_off": 65,
    "qty": 24,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:41:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake-59854ed7",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
+  },
+  {
+   "store_id": "1014",
+   "title": "Husky 3 in. Round Shaft Standard Scratch Awl Screwdriver",
+   "price": 4.49,
+   "was": 8.97,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-3-in-round-shaft-standard-scratch-awl-screwdriver-12225d75",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%203%20in.%20Round%20Shaft%20Standard%20Scratch%20Awl%20Screwdriver"
+  },
+  {
+   "store_id": "1014",
+   "title": "Husky 4 in. Round Shaft Standard Tack Puller Screwdriver",
+   "price": 5.49,
+   "was": 10.97,
+   "pct_off": 50,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-4-in-round-shaft-standard-tack-puller-screwdriver-70a05b6f",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%204%20in.%20Round%20Shaft%20Standard%20Tack%20Puller%20Screwdriver"
+  },
+  {
+   "store_id": "1014",
+   "title": "Husky Screwdriver Set (22-Piece)",
+   "price": 22.48,
+   "was": 44.97,
+   "pct_off": 50,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-screwdriver-set-22-piece-fe073075",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20Screwdriver%20Set%20%2822-Piece%29"
+  },
+  {
+   "store_id": "1086",
+   "title": "Home Decorators Collection Greycliff 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
+   "price": 9.95,
+   "was": 58.97,
+   "pct_off": 83,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
+  },
+  {
+   "store_id": "1086",
+   "title": "Home Decorators Collection 250 Lumen Low Voltage Brass Hardwired Integrated LED 2700K Warm White Outdoor Landscape Flood Light",
+   "price": 11.24,
+   "was": 59.97,
+   "pct_off": 81,
+   "qty": 9,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-250-lumen-low-voltage-brass-hardwired-integ-9a48dc8f",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20250%20Lumen%20Low%20Voltage%20Brass%20Hardwired%20Integrated%20LED%20"
+  },
+  {
+   "store_id": "1086",
+   "title": "Home Decorators Collection 60 Lumen Low Voltage Brass Integrated LED 2700K Warm White Waterproof Outdoor Landscape Path Light",
+   "price": 15.18,
+   "was": 69.97,
+   "pct_off": 78,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-60-lumen-low-voltage-brass-integrated-led-2-ca05cd0c",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2060%20Lumen%20Low%20Voltage%20Brass%20Integrated%20LED%202700K%20Warm%20"
+  },
+  {
+   "store_id": "1086",
+   "title": "HOOVER 128oz. Pet Carpet Cleaner Solution for Carpet,Upholstery and Car Interior,Eliminate Pet Stains and Odors,Scented Formula",
+   "price": 8.0,
+   "was": 31.98,
+   "pct_off": 75,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/hoover-128oz-pet-carpet-cleaner-solution-for-carpetupholstery-and-car-ceebb299",
+   "hd_search_url": "https://www.homedepot.com/s/HOOVER%20128oz.%20Pet%20Carpet%20Cleaner%20Solution%20for%20Carpet%2CUpholstery%20and%20Car%20Interior"
+  },
+  {
+   "store_id": "1086",
+   "title": "Home Decorators Collection Charlotte 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
+   "price": 14.93,
+   "was": 58.97,
+   "pct_off": 75,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-charlotte-20-lumen-black-led-weather-resist&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Charlotte%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
+  },
+  {
+   "store_id": "1086",
+   "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
+   "price": 44.75,
+   "was": 135.38,
+   "pct_off": 67,
+   "qty": 9,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
+   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "1086",
+   "title": "Milwaukee 20 in. .325 in. Pitch, .050 in. Gauge Saw Chain (1 Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
+  },
+  {
+   "store_id": "1086",
+   "title": "Husky 3 in. Round Shaft Standard Scratch Awl Screwdriver",
+   "price": 4.49,
+   "was": 8.97,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-3-in-round-shaft-standard-scratch-awl-screwdriver-12225d75",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%203%20in.%20Round%20Shaft%20Standard%20Scratch%20Awl%20Screwdriver"
+  },
+  {
+   "store_id": "1086",
+   "title": "Husky 4 in. Round Shaft Standard Tack Puller Screwdriver",
+   "price": 5.49,
+   "was": 10.97,
+   "pct_off": 50,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-4-in-round-shaft-standard-tack-puller-screwdriver-70a05b6f",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%204%20in.%20Round%20Shaft%20Standard%20Tack%20Puller%20Screwdriver"
+  },
+  {
+   "store_id": "1086",
+   "title": "Husky Ratcheting Screwdriver Set (30-Piece)",
+   "price": 11.98,
+   "was": 23.97,
+   "pct_off": 50,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
    "store_id": "664",
@@ -263,7 +484,7 @@
    "penny": false,
    "checked_at": "2026-12-18T21:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -380,7 +601,7 @@
    "penny": false,
    "checked_at": "2026-12-18T21:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-30-piece&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -393,7 +614,7 @@
    "penny": false,
    "checked_at": "2026-12-18T21:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -406,7 +627,7 @@
    "penny": false,
    "checked_at": "2026-12-18T21:40:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-10-piece&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
   },
   {
@@ -443,7 +664,7 @@
    "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:37:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
@@ -454,12 +675,38 @@
    "price": 44.75,
    "was": 135.38,
    "pct_off": 67,
-   "qty": 7,
+   "qty": 6,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:37:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "1088",
+   "title": "Milwaukee 20 in. .325 in. Pitch, .050 in. Gauge Saw Chain (1 Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:37:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
+  },
+  {
+   "store_id": "1088",
+   "title": "Husky - 54 in. Long Wood Handle 19-Tine Adjustable Thatch Rake",
+   "price": 20.99,
+   "was": 59.98,
+   "pct_off": 65,
+   "qty": 26,
+   "penny": false,
+   "checked_at": "2026-12-19T04:37:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake-59854ed7",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
   },
   {
    "store_id": "1088",
@@ -469,10 +716,49 @@
    "pct_off": 64,
    "qty": 30,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:37:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-turf-builder-grass-seed-3-lbs-quick-fix-mix-fast-growing-turf-f-955ba437",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20-%20Turf%20Builder%20Grass%20Seed%203%20lbs.%20Quick%20Fix%20Mix%2C%20Fast%20Growing%20Turf%20for%20a%20T"
+  },
+  {
+   "store_id": "1088",
+   "title": "Husky 3 in. Round Shaft Standard Scratch Awl Screwdriver",
+   "price": 4.49,
+   "was": 8.97,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:37:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-3-in-round-shaft-standard-scratch-awl-screwdriver-12225d75",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%203%20in.%20Round%20Shaft%20Standard%20Scratch%20Awl%20Screwdriver"
+  },
+  {
+   "store_id": "1088",
+   "title": "Husky 4 in. Round Shaft Standard Tack Puller Screwdriver",
+   "price": 5.49,
+   "was": 10.97,
+   "pct_off": 50,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-19T04:37:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-4-in-round-shaft-standard-tack-puller-screwdriver-70a05b6f",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%204%20in.%20Round%20Shaft%20Standard%20Tack%20Puller%20Screwdriver"
+  },
+  {
+   "store_id": "1088",
+   "title": "Husky 19-in-1 Multi-Bit Screwdriver",
+   "price": 7.49,
+   "was": 14.97,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:37:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-19-in-1-multi-bit-screwdriver-c714b6f6",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
   },
   {
    "store_id": "1088",
@@ -482,7 +768,7 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-18T22:14:00+00:00",
+   "checked_at": "2026-12-19T04:37:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa-8b566323",
    "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
@@ -497,7 +783,7 @@
    "penny": false,
    "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -562,7 +848,7 @@
    "penny": false,
    "checked_at": "2026-12-18T22:08:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-30-piece&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -13879,7 +14165,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 16
+   "rows": 33
   },
   {
    "name": "Spotted Clovis",
@@ -13891,7 +14177,7 @@
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 4
+   "rows": 9
   },
   {
    "name": "Spotted Selma",
@@ -13908,24 +14194,24 @@
  ],
  "store_checks": {
   "663": {
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "rows": 7
-  },
-  "1086": {
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "rows": 5
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "rows": 13
   },
   "1014": {
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "rows": 4
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "rows": 10
+  },
+  "1086": {
+   "checked_at": "2026-12-19T04:41:00+00:00",
+   "rows": 10
   },
   "664": {
    "checked_at": "2026-12-18T21:40:00+00:00",
    "rows": 14
   },
   "1088": {
-   "checked_at": "2026-12-18T22:14:00+00:00",
-   "rows": 4
+   "checked_at": "2026-12-19T04:37:00+00:00",
+   "rows": 9
   },
   "8529": {
    "checked_at": "2026-12-18T22:08:00+00:00",

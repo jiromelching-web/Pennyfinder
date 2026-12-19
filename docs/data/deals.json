@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T07:05:47.799797+00:00",
+ "generated_at": "2026-12-19T09:50:17.786343+00:00",
  "stores": [
   {
    "id": "663",
@@ -480,11 +480,11 @@
    "price": 2.2,
    "was": 9.97,
    "pct_off": 78,
-   "qty": 72,
+   "qty": 60,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -495,7 +495,7 @@
    "pct_off": 75,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hoover-128oz-pet-carpet-cleaner-solution-for-carpetupholstery-and-car-ceebb299",
    "hd_search_url": "https://www.homedepot.com/s/HOOVER%20128oz.%20Pet%20Carpet%20Cleaner%20Solution%20for%20Carpet%2CUpholstery%20and%20Car%20Interior"
@@ -508,7 +508,7 @@
    "pct_off": 71,
    "qty": 50,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -521,7 +521,7 @@
    "pct_off": 67,
    "qty": 23,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
@@ -534,7 +534,7 @@
    "pct_off": 51,
    "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/pennington-30-lbs-smart-patch-sun-and-shade-west-grass-seed-with-mulch-c5c34b10",
    "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
@@ -547,10 +547,23 @@
    "pct_off": 50,
    "qty": 10,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-8-x-1-58-in-phillips-drive-truss-head-lath-sharp-point-screw&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-5/8%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-B"
+  },
+  {
+   "store_id": "664",
+   "title": "Husky 19-in-1 Multi-Bit Screwdriver",
+   "price": 7.49,
+   "was": 14.97,
+   "pct_off": 50,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T04:04:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-19-in-1-multi-bit-screwdriver-c714b6f6",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
   },
   {
    "store_id": "664",
@@ -560,9 +573,9 @@
    "pct_off": 50,
    "qty": 9,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-torx-screwdriver-set-5-piece&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-torx-screwdriver-set-5-piece-58a3499b",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Torx%20Screwdriver%20Set%20%285-Piece%29"
   },
   {
@@ -573,7 +586,7 @@
    "pct_off": 50,
    "qty": 16,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/everbilt-14-x-1-in-self-drilling-screw-with-neoprene-washer-1-lb-box-6-2445d5bc",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2314%20x%201%20in.%20Self-Drilling%20Screw%20with%20Neoprene%20Washer%201%20lb.-Box%20%2862-Piec"
@@ -586,7 +599,7 @@
    "pct_off": 50,
    "qty": 3,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-65d9514e",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
@@ -599,9 +612,9 @@
    "pct_off": 50,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-30-piece&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
@@ -612,9 +625,9 @@
    "pct_off": 45,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/weber-slate-rust-resistant-griddle-3-burner-propane-gas-28-in-flat-top-ff1670e5",
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
@@ -625,7 +638,7 @@
    "pct_off": 33,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
@@ -638,7 +651,7 @@
    "pct_off": 21,
    "qty": 7,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=hotpoint-40-cuft-top-load-washer-in-white-with-cold-plus-and-water-lev&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Hotpoint%204.0%20cu.ft.%20Top%20Load%20Washer%20in%20White%20with%20Cold%20Plus%20and%20Water%20Level%20Cont"
@@ -651,7 +664,7 @@
    "pct_off": 20,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-18T21:40:00+00:00",
+   "checked_at": "2026-12-19T04:04:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-8-x-1-in-phillips-drive-truss-head-lath-sharp-point-screw-1-l&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box%20%28"
@@ -781,9 +794,9 @@
    "pct_off": 83,
    "qty": 36,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-use-to-876f2da3",
    "hd_search_url": "https://www.homedepot.com/s/Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to%20Plant%20"
   },
   {
@@ -794,7 +807,7 @@
    "pct_off": 78,
    "qty": 15,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b95b8f03",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
@@ -807,7 +820,7 @@
    "pct_off": 75,
    "qty": 19,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/ridgid-14-in-all-cut-segmented-rim-diamond-saw-blade-472f3fef",
    "hd_search_url": "https://www.homedepot.com/s/RIDGID%20-%2014%20in.%20All-Cut%20Segmented%20Rim%20Diamond%20Saw%20Blade"
@@ -820,10 +833,62 @@
    "pct_off": 67,
    "qty": 4,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-1ea2c421",
    "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
+  },
+  {
+   "store_id": "8529",
+   "title": "John Deere - 42 in. Mulch Cover",
+   "price": 12.59,
+   "was": 35.98,
+   "pct_off": 65,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/john-deere-42-in-mulch-cover-916b0138",
+   "hd_search_url": "https://www.homedepot.com/s/John%20Deere%20-%2042%20in.%20Mulch%20Cover"
+  },
+  {
+   "store_id": "8529",
+   "title": "Milwaukee 20 in. .325 in. Pitch, .050 in. Gauge Saw Chain (1 Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-325-in-pitch-050-in-gauge-saw-chain-1-pack-08501cb7",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20Saw%20Chain%20%281%20Pack%29"
+  },
+  {
+   "store_id": "8529",
+   "title": "Milwaukee 3/4 in. Cut Capacity High Carbon Steel Blade Bypass Hand Pruner",
+   "price": 15.74,
+   "was": 44.98,
+   "pct_off": 65,
+   "qty": 10,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-34-in-cut-capacity-high-carbon-steel-blade-bypass-hand-prune-362cfcd0",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%203/4%20in.%20Cut%20Capacity%20High%20Carbon%20Steel%20Blade%20Bypass%20Hand%20Pruner"
+  },
+  {
+   "store_id": "8529",
+   "title": "John Deere - 30-Second Oil Change System: Filter with Oil",
+   "price": 19.59,
+   "was": 55.98,
+   "pct_off": 65,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/john-deere-30-second-oil-change-system-filter-with-oil-b211f748",
+   "hd_search_url": "https://www.homedepot.com/s/John%20Deere%20-%2030-Second%20Oil%20Change%20System%3A%20Filter%20with%20Oil"
   },
   {
    "store_id": "8529",
@@ -833,10 +898,62 @@
    "pct_off": 65,
    "qty": 18,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-54-in-long-wood-handle-19-tine-adjustable-thatch-rake-59854ed7",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20-%2054%20in.%20Long%20Wood%20Handle%2019-Tine%20Adjustable%20Thatch%20Rake"
+  },
+  {
+   "store_id": "8529",
+   "title": "John Deere - 48 in. Mower Blades (3-Pack)",
+   "price": 23.09,
+   "was": 65.97,
+   "pct_off": 65,
+   "qty": 5,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/john-deere-48-in-mower-blades-3-pack-b6ccc888",
+   "hd_search_url": "https://www.homedepot.com/s/John%20Deere%20-%2048%20in.%20Mower%20Blades%20%283-Pack%29"
+  },
+  {
+   "store_id": "8529",
+   "title": "Husky 9 cu. ft. Garden Yard Cart with 17 in. Wheels, Heaping Capacity 10.75 cu. ft.",
+   "price": 69.65,
+   "was": 199.0,
+   "pct_off": 65,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-9-cu-ft-garden-yard-cart-with-17-in-wheels-heaping-capacity-1075-975d0eea",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%209%20cu.%20ft.%20Garden%20Yard%20Cart%20with%2017%20in.%20Wheels%2C%20Heaping%20Capacity%2010.75%20cu.%20"
+  },
+  {
+   "store_id": "8529",
+   "title": "Home Decorators Collection 60 Lumen Low Voltage Brass Integrated LED 2700K Warm White Waterproof Outdoor Landscape Path Light",
+   "price": 33.73,
+   "was": 69.97,
+   "pct_off": 52,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-60-lumen-low-voltage-brass-integrated-led-2-ca05cd0c",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2060%20Lumen%20Low%20Voltage%20Brass%20Integrated%20LED%202700K%20Warm%20"
+  },
+  {
+   "store_id": "8529",
+   "title": "Husky 19-in-1 Multi-Bit Screwdriver",
+   "price": 7.49,
+   "was": 14.97,
+   "pct_off": 50,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-19-in-1-multi-bit-screwdriver-c714b6f6",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
   },
   {
    "store_id": "8529",
@@ -846,10 +963,23 @@
    "pct_off": 50,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-30-piece&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-30-piece-2df4c28c",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
+  },
+  {
+   "store_id": "8529",
+   "title": "Husky Screwdriver Set (22-Piece)",
+   "price": 22.48,
+   "was": 44.97,
+   "pct_off": 50,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/husky-screwdriver-set-22-piece-fe073075",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20Screwdriver%20Set%20%2822-Piece%29"
   },
   {
    "store_id": "8529",
@@ -859,7 +989,7 @@
    "pct_off": 50,
    "qty": 1,
    "penny": false,
-   "checked_at": "2026-12-18T22:08:00+00:00",
+   "checked_at": "2026-12-19T04:28:00+00:00",
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/nexgrill-daytona-2-burner-propane-gas-grill-21-in-flat-top-griddle-wit-03acf333",
    "hd_search_url": "https://www.homedepot.com/s/Nexgrill%20Daytona%202-Burner%20Propane%20Gas%20Grill%2021%20in.%20Flat%20Top%20Griddle%20with%20Foldabl"
@@ -14171,7 +14301,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 14
+   "rows": 15
   },
   {
    "name": "Spotted Madera",
@@ -14183,7 +14313,7 @@
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
    "ok": true,
-   "rows": 7
+   "rows": 16
   },
   {
    "name": "Penny Recon",
@@ -14206,16 +14336,16 @@
    "rows": 10
   },
   "664": {
-   "checked_at": "2026-12-18T21:40:00+00:00",
-   "rows": 14
+   "checked_at": "2026-12-19T04:04:00+00:00",
+   "rows": 15
   },
   "1088": {
    "checked_at": "2026-12-19T04:37:00+00:00",
    "rows": 9
   },
   "8529": {
-   "checked_at": "2026-12-18T22:08:00+00:00",
-   "rows": 7
+   "checked_at": "2026-12-19T04:28:00+00:00",
+   "rows": 16
   }
  }
 }

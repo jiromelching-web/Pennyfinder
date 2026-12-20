@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T03:54:58.364435+00:00",
+ "generated_at": "2026-12-20T07:10:22.476997+00:00",
  "stores": [
   {
    "id": "663",
@@ -707,6 +707,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/hoover-128oz-pet-carpet-cleaner-solution-for-carpetupholstery-and-car-ceebb299",
    "hd_search_url": "https://www.homedepot.com/s/HOOVER%20128oz.%20Pet%20Carpet%20Cleaner%20Solution%20for%20Carpet%2CUpholstery%20and%20Car%20Interior"
+  },
+  {
+   "store_id": "664",
+   "title": "Philips 40-Watt Equivalent BA11 Smart Wi-Fi Vintage Edison LED Light Bulb",
+   "price": 3.93,
+   "was": 14.27,
+   "pct_off": 72,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T16:36:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-e1b2168d",
+   "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb"
   },
   {
    "store_id": "664",
@@ -14860,7 +14873,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 21
+   "rows": 22
   },
   {
    "name": "Spotted Madera",
@@ -14896,7 +14909,7 @@
   },
   "664": {
    "checked_at": "2026-12-19T16:36:00+00:00",
-   "rows": 21
+   "rows": 22
   },
   "1088": {
    "checked_at": "2026-12-19T17:15:00+00:00",

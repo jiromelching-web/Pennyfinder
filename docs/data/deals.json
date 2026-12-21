@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T13:20:30.121405+00:00",
+ "generated_at": "2026-12-21T15:59:42.209888+00:00",
  "stores": [
   {
    "id": "663",
@@ -45,19 +45,6 @@
   }
  ],
  "clearance": [
-  {
-   "store_id": "663",
-   "title": "Philips 40-Watt Equivalent BA11 Smart Wi-Fi Vintage Edison LED Light Bulb Tunable White 2700 (K) E26 WiZ w/ Bluetooth (1-Pack)",
-   "price": 3.93,
-   "was": 14.27,
-   "pct_off": 72,
-   "qty": 7,
-   "penny": false,
-   "checked_at": "2026-12-19T16:58:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-c8ff0a1a",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb%20Tunabl"
-  },
   {
    "store_id": "663",
    "title": "Home Decorators Collection 60 Lumen Low Voltage Brass Integrated LED 2700K Warm White Waterproof Outdoor Landscape Path Light",
@@ -133,7 +120,7 @@
    "penny": false,
    "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai-37957ab9",
    "hd_search_url": "https://www.homedepot.com/s/BrassCraft%201/2%20in.%20FIP%20Inlet%20x%201/2%20in.%20Compression%20Outlet%20Multi-Turn%20Straight%20Va"
   },
   {
@@ -148,6 +135,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-br30-medium-e26-base-non-dim-indoor-and-greenhous-857d8ebc",
    "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20BR30%20Medium%20E26%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spe"
+  },
+  {
+   "store_id": "663",
+   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T16:58:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "663",
@@ -190,19 +190,6 @@
   },
   {
    "store_id": "663",
-   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
-   "price": 9.1,
-   "was": 24.47,
-   "pct_off": 63,
-   "qty": 14,
-   "penny": false,
-   "checked_at": "2026-12-19T16:58:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b254651b",
-   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "663",
    "title": "Stanley 1/4 in. x 4 in. Slotted Screwdriver",
    "price": 0.73,
    "was": 1.47,
@@ -237,7 +224,7 @@
    "penny": false,
    "checked_at": "2026-12-19T16:58:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-1bc617b8",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
   },
   {
@@ -252,19 +239,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-30-piece&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
-  },
-  {
-   "store_id": "663",
-   "title": "Dyna-Glo 12 in. Portable Propane Gas Outdoor Pizza Oven in Black with Case, Pizza Peel and Pizza Cutter",
-   "price": 89.5,
-   "was": 179.0,
-   "pct_off": 50,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-19T16:58:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=dyna-glo-12-in-portable-propane-gas-outdoor-pizza-oven-in-black-with-c&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Dyna-Glo%2012%20in.%20Portable%20Propane%20Gas%20Outdoor%20Pizza%20Oven%20in%20Black%20with%20Case%2C%20Pizz"
   },
   {
    "store_id": "1086",
@@ -304,19 +278,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/flips/home-decorators-collection-60-lumen-low-voltage-brass-integrated-led-2-ca05cd0c",
    "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2060%20Lumen%20Low%20Voltage%20Brass%20Integrated%20LED%202700K%20Warm%20"
-  },
-  {
-   "store_id": "1086",
-   "title": "HOOVER 128oz. Pet Carpet Cleaner Solution for Carpet,Upholstery and Car Interior,Eliminate Pet Stains and Odors,Scented Formula",
-   "price": 8.0,
-   "was": 31.98,
-   "pct_off": 75,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-19T17:08:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/hoover-128oz-pet-carpet-cleaner-solution-for-carpetupholstery-and-car-ceebb299",
-   "hd_search_url": "https://www.homedepot.com/s/HOOVER%20128oz.%20Pet%20Carpet%20Cleaner%20Solution%20for%20Carpet%2CUpholstery%20and%20Car%20Interior"
   },
   {
    "store_id": "1086",
@@ -367,7 +328,7 @@
    "penny": false,
    "checked_at": "2026-12-19T17:08:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai-37957ab9",
    "hd_search_url": "https://www.homedepot.com/s/BrassCraft%201/2%20in.%20FIP%20Inlet%20x%201/2%20in.%20Compression%20Outlet%20Multi-Turn%20Straight%20Va"
   },
   {
@@ -382,6 +343,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-br30-medium-e26-base-non-dim-indoor-and-greenhous-857d8ebc",
    "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20BR30%20Medium%20E26%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spe"
+  },
+  {
+   "store_id": "1086",
+   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T17:08:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "1086",
@@ -406,7 +380,7 @@
    "penny": false,
    "checked_at": "2026-12-19T17:08:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/frigidaire-19-in-09-cu-ft-countertop-microwave-with-900-w-in-black-a26614b3",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=frigidaire-19-in-09-cu-ft-countertop-microwave-with-900-w-in-black&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Frigidaire%2019%20in.%200.9%20cu.%20ft.%20Countertop%20Microwave%20with%20900%20W%20in%20Black"
   },
   {
@@ -450,19 +424,6 @@
   },
   {
    "store_id": "1014",
-   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
-   "price": 3.38,
-   "was": 24.47,
-   "pct_off": 86,
-   "qty": 62,
-   "penny": false,
-   "checked_at": "2026-12-19T17:18:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b254651b",
-   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "1014",
    "title": "Home Decorators Collection 50 Lumen Low Voltage Hardwired Brass Integrated LED 2700K Warm White Outdoor Deck Light",
    "price": 6.74,
    "was": 29.97,
@@ -489,19 +450,6 @@
   },
   {
    "store_id": "1014",
-   "title": "Philips 40-Watt Equivalent BA11 Smart Wi-Fi Vintage Edison LED Light Bulb Tunable White 2700 (K) E26 WiZ w/ Bluetooth (1-Pack)",
-   "price": 3.93,
-   "was": 14.27,
-   "pct_off": 72,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-12-19T17:18:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/philips-40-watt-equivalent-ba11-smart-wi-fi-vintage-edison-led-light-b-c8ff0a1a",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%2040-Watt%20Equivalent%20BA11%20Smart%20Wi-Fi%20Vintage%20Edison%20LED%20Light%20Bulb%20Tunabl"
-  },
-  {
-   "store_id": "1014",
    "title": "Philips 75-Watt Equivalent PAR30S Smart Wi-Fi LED Color Changing Light Bulb Powered by WiZ with Bluetooth (1-Pack)",
    "price": 8.98,
    "was": 30.97,
@@ -512,6 +460,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/philips-75-watt-equivalent-par30s-smart-wi-fi-led-color-changing-light-5330e0aa",
    "hd_search_url": "https://www.homedepot.com/s/Philips%2075-Watt%20Equivalent%20PAR30S%20Smart%20Wi-Fi%20LED%20Color%20Changing%20Light%20Bulb%20Powe"
+  },
+  {
+   "store_id": "1014",
+   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 3,
+   "penny": false,
+   "checked_at": "2026-12-19T17:18:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "1014",
@@ -549,7 +510,7 @@
    "penny": false,
    "checked_at": "2026-12-19T17:18:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/frigidaire-19-in-09-cu-ft-countertop-microwave-with-900-w-in-black-a26614b3",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=frigidaire-19-in-09-cu-ft-countertop-microwave-with-900-w-in-black&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Frigidaire%2019%20in.%200.9%20cu.%20ft.%20Countertop%20Microwave%20with%20900%20W%20in%20Black"
   },
   {
@@ -788,19 +749,6 @@
   },
   {
    "store_id": "1088",
-   "title": "Home Decorators Collection Greycliff 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
-   "price": 9.95,
-   "was": 58.97,
-   "pct_off": 83,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-19T17:15:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
-  },
-  {
-   "store_id": "1088",
    "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
    "price": 44.75,
    "was": 135.38,
@@ -837,6 +785,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-br30-medium-e26-base-non-dim-indoor-and-greenhous-857d8ebc",
    "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20BR30%20Medium%20E26%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spe"
+  },
+  {
+   "store_id": "1088",
+   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "1088",
@@ -943,19 +904,6 @@
    "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
   },
   {
-   "store_id": "1088",
-   "title": "DEWALT FLEXVOLT 60V MAX 7.5 in. Cordless Battery Powered Attachment Capable Edger Kit w/ (1) FLEXVOLT 9 Ah Battery and Charger",
-   "price": 169.5,
-   "was": 339.0,
-   "pct_off": 50,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-19T17:15:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
-  },
-  {
    "store_id": "8529",
    "title": "Scotts Turf Builder Lawn Soil 1.5 cu. ft. For Lawn Repair or Overseeding, Use to Plant New Grass or Top Dress Soil",
    "price": 1.66,
@@ -978,7 +926,7 @@
    "penny": false,
    "checked_at": "2026-12-19T16:54:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b254651b",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=scotts-ez-patch-lawn-repair-for-st-augustine-lawns&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
   },
   {
@@ -1058,6 +1006,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=john-deere-42-in-mulch-cover&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/John%20Deere%2042%20in.%20Mulch%20Cover"
+  },
+  {
+   "store_id": "8529",
+   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T16:54:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "8529",
@@ -14529,7 +14490,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 42
+   "rows": 39
   },
   {
    "name": "Spotted Clovis",
@@ -14541,13 +14502,13 @@
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 13
+   "rows": 12
   },
   {
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
    "ok": true,
-   "rows": 21
+   "rows": 22
   },
   {
    "name": "Penny Recon",
@@ -14559,7 +14520,7 @@
  "store_checks": {
   "663": {
    "checked_at": "2026-12-19T16:58:00+00:00",
-   "rows": 17
+   "rows": 15
   },
   "1086": {
    "checked_at": "2026-12-19T17:08:00+00:00",
@@ -14567,7 +14528,7 @@
   },
   "1014": {
    "checked_at": "2026-12-19T17:18:00+00:00",
-   "rows": 11
+   "rows": 10
   },
   "664": {
    "checked_at": "2026-12-19T16:36:00+00:00",
@@ -14575,11 +14536,11 @@
   },
   "1088": {
    "checked_at": "2026-12-19T17:15:00+00:00",
-   "rows": 13
+   "rows": 12
   },
   "8529": {
    "checked_at": "2026-12-19T16:54:00+00:00",
-   "rows": 21
+   "rows": 22
   }
  }
 }

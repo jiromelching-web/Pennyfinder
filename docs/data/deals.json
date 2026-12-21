@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:14:18.007691+00:00",
+ "generated_at": "2026-12-21T13:20:30.121405+00:00",
  "stores": [
   {
    "id": "663",
@@ -333,19 +333,6 @@
   },
   {
    "store_id": "1086",
-   "title": "Philips Amber and Full Color G25 25W Equivalent Dimmable Smart Wi-Fi WiZ Connected Vintage Edison LED Light Bulb 2100K (1-Pack)",
-   "price": 8.42,
-   "was": 29.98,
-   "pct_off": 72,
-   "qty": 2,
-   "penny": false,
-   "checked_at": "2026-12-19T17:08:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=philips-amber-and-full-color-g25-25w-equivalent-dimmable-smart-wi-fi-w&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Philips%20Amber%20and%20Full%20Color%20G25%2025W%20Equivalent%20Dimmable%20Smart%20Wi-Fi%20WiZ%20Connect"
-  },
-  {
-   "store_id": "1086",
    "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
    "price": 44.75,
    "was": 135.38,
@@ -395,19 +382,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/feit-electric-9-watt-br30-medium-e26-base-non-dim-indoor-and-greenhous-857d8ebc",
    "hd_search_url": "https://www.homedepot.com/s/Feit%20Electric%209-Watt%20BR30%20Medium%20E26%20Base%20Non-Dim%20Indoor%20and%20Greenhouse%20Full%20Spe"
-  },
-  {
-   "store_id": "1086",
-   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
-   "price": 9.1,
-   "was": 24.47,
-   "pct_off": 63,
-   "qty": 12,
-   "penny": false,
-   "checked_at": "2026-12-19T17:08:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b254651b",
-   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
   },
   {
    "store_id": "1086",
@@ -658,32 +632,6 @@
   },
   {
    "store_id": "664",
-   "title": "Home Decorators Collection 35 Lumen Low Voltage Brass Integrated LED 2700K Warm White Waterproof Outdoor Landscape Path Light",
-   "price": 21.5,
-   "was": 84.97,
-   "pct_off": 75,
-   "qty": 7,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-35-lumen-low-voltage-brass-integrated-led-2&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2035%20Lumen%20Low%20Voltage%20Brass%20Integrated%20LED%202700K%20Warm%20"
-  },
-  {
-   "store_id": "664",
-   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
-   "price": 7.03,
-   "was": 24.47,
-   "pct_off": 71,
-   "qty": 50,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b254651b",
-   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
-  },
-  {
-   "store_id": "664",
    "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
    "price": 44.75,
    "was": 135.38,
@@ -718,7 +666,7 @@
    "penny": false,
    "checked_at": "2026-12-19T16:36:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/clearance/brasscraft-12-in-fip-inlet-x-12-in-compression-outlet-multi-turn-strai-37957ab9",
    "hd_search_url": "https://www.homedepot.com/s/BrassCraft%201/2%20in.%20FIP%20Inlet%20x%201/2%20in.%20Compression%20Outlet%20Multi-Turn%20Straight%20Va"
   },
   {
@@ -736,16 +684,16 @@
   },
   {
    "store_id": "664",
-   "title": "Pennington 30 lbs. Smart Patch Sun and Shade West Grass Seed with Mulch, Fertilizer",
-   "price": 36.18,
-   "was": 73.97,
-   "pct_off": 51,
-   "qty": 5,
+   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
+   "price": 13.99,
+   "was": 39.97,
+   "pct_off": 65,
+   "qty": 3,
    "penny": false,
    "checked_at": "2026-12-19T16:36:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/pennington-30-lbs-smart-patch-sun-and-shade-west-grass-seed-with-mulch-c5c34b10",
-   "hd_search_url": "https://www.homedepot.com/s/Pennington%2030%20lbs.%20Smart%20Patch%20Sun%20and%20Shade%20West%20Grass%20Seed%20with%20Mulch%2C%20Fertili"
+   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
+   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "664",
@@ -759,19 +707,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-12-x-2-in-phillips-flat-head-self-drilling-screw-1-lb-box-57&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%202%20in.%20Phillips%20Flat-Head%20Self-Drilling%20Screw%201%20lb.-Box%20%2857-Piece%29"
-  },
-  {
-   "store_id": "664",
-   "title": "Everbilt #8 x 1-5/8 in. Phillips Drive Truss Head Lath Sharp Point Screw 1 lb.-Box (125-Piece)",
-   "price": 6.85,
-   "was": 13.7,
-   "pct_off": 50,
-   "qty": 10,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-8-x-1-58-in-phillips-drive-truss-head-lath-sharp-point-screw&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201-5/8%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-B"
   },
   {
    "store_id": "664",
@@ -814,19 +749,6 @@
   },
   {
    "store_id": "664",
-   "title": "Everbilt #14 x 1 in. Self-Drilling Screw with Neoprene Washer 1 lb.-Box (62-Piece)",
-   "price": 8.79,
-   "was": 17.57,
-   "pct_off": 50,
-   "qty": 16,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/flips/everbilt-14-x-1-in-self-drilling-screw-with-neoprene-washer-1-lb-box-6-2445d5bc",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2314%20x%201%20in.%20Self-Drilling%20Screw%20with%20Neoprene%20Washer%201%20lb.-Box%20%2862-Piec"
-  },
-  {
-   "store_id": "664",
    "title": "Everbilt #12 x 1 in. Flange Hex Head Hex Drive Self-Drilling Screw with Neoprene Washer 1 lb.-Box (80-Piece)",
    "price": 8.79,
    "was": 17.57,
@@ -835,7 +757,7 @@
    "penny": false,
    "checked_at": "2026-12-19T16:36:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with-1bc617b8",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-12-x-1-in-flange-hex-head-hex-drive-self-drilling-screw-with&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%2312%20x%201%20in.%20Flange%20Hex%20Head%20Hex%20Drive%20Self-Drilling%20Screw%20with%20Neoprene"
   },
   {
@@ -865,43 +787,30 @@
    "hd_search_url": "https://www.homedepot.com/s/Weber%20Slate%20Rust-Resistant%20Griddle%203-Burner%20Propane%20Gas%2028%20in.%20Flat%20Top%20Grill%20in"
   },
   {
-   "store_id": "664",
-   "title": "Husky Ratcheting Screwdriver Set (10-Piece)",
-   "price": 11.98,
-   "was": 17.99,
-   "pct_off": 33,
+   "store_id": "1088",
+   "title": "Home Decorators Collection Greycliff 20 Lumen Black LED Weather Resistant Outdoor Solar Path Light with Glass Lens (4-Pack)",
+   "price": 9.95,
+   "was": 58.97,
+   "pct_off": 83,
    "qty": 2,
    "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/husky-ratcheting-screwdriver-set-10-piece-130d73f6",
-   "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2810-Piece%29"
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-greycliff-20-lumen-black-led-weather-resist&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%20Greycliff%2020%20Lumen%20Black%20LED%20Weather%20Resistant%20Outdoo"
   },
   {
-   "store_id": "664",
-   "title": "Hotpoint 4.0 cu.ft. Top Load Washer in White with Cold Plus and Water Level Control",
-   "price": 499.0,
-   "was": 629.0,
-   "pct_off": 21,
-   "qty": 7,
+   "store_id": "1088",
+   "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
+   "price": 44.75,
+   "was": 135.38,
+   "pct_off": 67,
+   "qty": 5,
    "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
+   "checked_at": "2026-12-19T17:15:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=hotpoint-40-cuft-top-load-washer-in-white-with-cold-plus-and-water-lev&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Hotpoint%204.0%20cu.ft.%20Top%20Load%20Washer%20in%20White%20with%20Cold%20Plus%20and%20Water%20Level%20Cont"
-  },
-  {
-   "store_id": "664",
-   "title": "Everbilt #8 x 1 in. Phillips Drive Truss Head Lath Sharp Point Screw 1 lb.-Box (180-Piece)",
-   "price": 10.96,
-   "was": 13.7,
-   "pct_off": 20,
-   "qty": 1,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-8-x-1-in-phillips-drive-truss-head-lath-sharp-point-screw-1-l&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Everbilt%20%238%20x%201%20in.%20Phillips%20Drive%20Truss%20Head%20Lath%20Sharp%20Point%20Screw%201%20lb.-Box%20%28"
+   "source_url": "https://www.spottedflips.com/clearance/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-c53b0469",
+   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
   },
   {
    "store_id": "1088",
@@ -983,6 +892,19 @@
   },
   {
    "store_id": "1088",
+   "title": "Scotts Turf Builder Grass Seed 3 lbs. Quick Fix Mix, Fast Growing Turf for a Temporary Lawn",
+   "price": 5.71,
+   "was": 15.98,
+   "pct_off": 64,
+   "qty": 30,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/scotts-turf-builder-grass-seed-3-lbs-quick-fix-mix-fast-growing-turf-f-30bcb704",
+   "hd_search_url": "https://www.homedepot.com/s/Scotts%20Turf%20Builder%20Grass%20Seed%203%20lbs.%20Quick%20Fix%20Mix%2C%20Fast%20Growing%20Turf%20for%20a%20Tem"
+  },
+  {
+   "store_id": "1088",
    "title": "Husky 3 in. Round Shaft Standard Scratch Awl Screwdriver",
    "price": 4.49,
    "was": 8.97,
@@ -1019,6 +941,71 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-19-in-1-multi-bit-screwdriver&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
+  },
+  {
+   "store_id": "1088",
+   "title": "DEWALT FLEXVOLT 60V MAX 7.5 in. Cordless Battery Powered Attachment Capable Edger Kit w/ (1) FLEXVOLT 9 Ah Battery and Charger",
+   "price": 169.5,
+   "was": 339.0,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T17:15:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=dewalt-flexvolt-60v-max-75-in-cordless-battery-powered-attachment-capa&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/DEWALT%20FLEXVOLT%2060V%20MAX%207.5%20in.%20Cordless%20Battery%20Powered%20Attachment%20Capable%20Edge"
+  },
+  {
+   "store_id": "8529",
+   "title": "Scotts Turf Builder Lawn Soil 1.5 cu. ft. For Lawn Repair or Overseeding, Use to Plant New Grass or Top Dress Soil",
+   "price": 1.66,
+   "was": 9.97,
+   "pct_off": 83,
+   "qty": 36,
+   "penny": false,
+   "checked_at": "2026-12-19T16:54:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/scotts-turf-builder-lawn-soil-15-cu-ft-for-lawn-repair-or-overseeding-da122e8d",
+   "hd_search_url": "https://www.homedepot.com/s/Scotts%20Turf%20Builder%20Lawn%20Soil%201.5%20cu.%20ft.%20For%20Lawn%20Repair%20or%20Overseeding%2C%20Use%20to"
+  },
+  {
+   "store_id": "8529",
+   "title": "Scotts EZ Patch Lawn Repair for St. Augustine Lawns",
+   "price": 5.46,
+   "was": 24.47,
+   "pct_off": 78,
+   "qty": 15,
+   "penny": false,
+   "checked_at": "2026-12-19T16:54:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/scotts-ez-patch-lawn-repair-for-st-augustine-lawns-b254651b",
+   "hd_search_url": "https://www.homedepot.com/s/Scotts%20EZ%20Patch%20Lawn%20Repair%20for%20St.%20Augustine%20Lawns"
+  },
+  {
+   "store_id": "8529",
+   "title": "RIDGID 14 in. All-Cut Segmented Rim Diamond Saw Blade",
+   "price": 39.75,
+   "was": 159.0,
+   "pct_off": 75,
+   "qty": 19,
+   "penny": false,
+   "checked_at": "2026-12-19T16:54:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=ridgid-14-in-all-cut-segmented-rim-diamond-saw-blade&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/RIDGID%2014%20in.%20All-Cut%20Segmented%20Rim%20Diamond%20Saw%20Blade"
+  },
+  {
+   "store_id": "8529",
+   "title": "MOEN Doherty Single Handle Pull-Down Sprayer Kitchen Faucet with Power Clean and Reflex in Spot Resist Stainless",
+   "price": 44.75,
+   "was": 135.38,
+   "pct_off": 67,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T16:54:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/clearance/moen-doherty-single-handle-pull-down-sprayer-kitchen-faucet-with-power-c53b0469",
+   "hd_search_url": "https://www.homedepot.com/s/MOEN%20Doherty%20Single%20Handle%20Pull-Down%20Sprayer%20Kitchen%20Faucet%20with%20Power%20Clean%20and"
   },
   {
    "store_id": "8529",
@@ -1214,6 +1201,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-19-in-1-multi-bit-screwdriver&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Husky%2019-in-1%20Multi-Bit%20Screwdriver"
+  },
+  {
+   "store_id": "8529",
+   "title": "Husky Ratcheting Screwdriver Set (30-Piece)",
+   "price": 11.98,
+   "was": 23.97,
+   "pct_off": 50,
+   "qty": 2,
+   "penny": false,
+   "checked_at": "2026-12-19T16:54:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=husky-ratcheting-screwdriver-set-30-piece&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/Husky%20Ratcheting%20Screwdriver%20Set%20%2830-Piece%29"
   },
   {
    "store_id": "8529",
@@ -3597,7 +3597,7 @@
    "ca_reports": 1,
    "states": 10,
    "likelihood": "medium",
-   "tier": "active",
+   "tier": "fading",
    "hd_url": "https://www.homedepot.com/p/336106074",
    "source_url": "https://www.pennyrecon.com/item/1014175343/",
    "image": "https://images.thdstatic.com/productImages/5ceb4e00-0132-4958-8813-e48f5f633224/svn/monaco-oak-lifeproof-vinyl-plank-flooring-652295314948-64_1000.jpg",
@@ -3870,7 +3870,7 @@
    "ca_reports": 0,
    "states": 6,
    "likelihood": "low",
-   "tier": "active",
+   "tier": "fading",
    "hd_url": "https://www.homedepot.com/p/300497366",
    "source_url": "https://www.pennyrecon.com/item/1002165889/",
    "image": "https://images.thdstatic.com/productImages/32976433-2858-4ce8-b455-cd82058b1ba7/svn/weber-specialty-grilling-utensils-7649-64_1000.jpg",
@@ -3996,7 +3996,7 @@
    "ca_reports": 0,
    "states": 5,
    "likelihood": "low",
-   "tier": "active",
+   "tier": "fading",
    "hd_url": "https://www.homedepot.com/p/319141312",
    "source_url": "https://www.pennyrecon.com/item/1007077866/",
    "image": "https://images.thdstatic.com/productImages/5d2131c7-0c02-4209-931d-48aa92a46c79/svn/black-hampton-bay-floor-lamps-24122-000-64_1000.jpg",
@@ -4038,7 +4038,7 @@
    "ca_reports": 3,
    "states": 4,
    "likelihood": "low",
-   "tier": "active",
+   "tier": "fading",
    "hd_url": "https://www.homedepot.com/p/Milwaukee-PACKOUT-22-in-Modular-4-Drawer-Tool-Box-with-Metal-Reinforced-Corners-and-50-lbs-Capacity-48-22-8444/326480385",
    "source_url": "https://www.pennyrecon.com/item/1010073922/",
    "image": "https://images.thdstatic.com/productImages/6bd5bd71-f8b4-427c-a48e-2e391475d676/svn/red-milwaukee-modular-tool-storage-systems-48-22-8444-64_1000.jpg",
@@ -4353,7 +4353,7 @@
    "ca_reports": 1,
    "states": 3,
    "likelihood": "low",
-   "tier": "active",
+   "tier": "fading",
    "hd_url": "https://www.homedepot.com/p/Lifeproof-Shire-Mount-Maple-22-MIL-x-8-7-in-W-x-59-in-L-Click-Lock-Waterproof-Luxury-Vinyl-Plank-Flooring-25-sq-ft-case-I167313LX/327716004",
    "source_url": "https://www.pennyrecon.com/item/1010435370/",
    "image": "https://images.thdstatic.com/productImages/5f35fa03-6752-4572-951b-30f691b5de18/svn/shire-mount-maple-lifeproof-vinyl-plank-flooring-i167313lx-64_1000.jpg",
@@ -5319,7 +5319,7 @@
    "ca_reports": 0,
    "states": 1,
    "likelihood": "low",
-   "tier": "active",
+   "tier": "fading",
    "hd_url": "https://www.homedepot.com/p/337860689",
    "source_url": "https://www.pennyrecon.com/item/1014630066/",
    "image": "https://images.thdstatic.com/productImages/5d2dc2d8-44c6-474a-b53c-31c14a97ad0a/svn/genuine-factory-parts-lawn-mower-blades-490-100-f084-64_1000.jpg",
@@ -7839,7 +7839,7 @@
    "ca_reports": 0,
    "states": 2,
    "likelihood": "low",
-   "tier": "fading",
+   "tier": "stale",
    "hd_url": "https://www.homedepot.com/p/WeatherTech-24-in-x-39-in-Grey-Indoor-Mat-IDM1G/305421211",
    "source_url": "https://www.pennyrecon.com/item/1003222344/",
    "image": "https://images.thdstatic.com/productImages/56569f12-89f1-4000-ad4b-22768451410e/svn/gray-atm-weathertech-door-mats-idm1g-64_400.jpg",
@@ -7860,7 +7860,7 @@
    "ca_reports": 0,
    "states": 2,
    "likelihood": "low",
-   "tier": "fading",
+   "tier": "stale",
    "hd_url": "https://www.homedepot.com/p/313354420",
    "source_url": "https://www.pennyrecon.com/item/1005447639/",
    "image": "https://images.thdstatic.com/productImages/7932b4cb-f67f-4774-aeb6-690f59712b8b/svn/handprint-project-panels-414716-64_1000.jpg",
@@ -7881,7 +7881,7 @@
    "ca_reports": 0,
    "states": 2,
    "likelihood": "low",
-   "tier": "fading",
+   "tier": "stale",
    "hd_url": "https://www.homedepot.com/p/Ceilume-Stratford-White-Feather-Light-2-ft-x-2-ft-Lay-in-Ceiling-Panel-Case-of-10-HD-STRATF-22WTO/205389663",
    "source_url": "https://www.pennyrecon.com/item/1003327593/",
    "image": "https://images.thdstatic.com/productImages/247027f0-d9e5-4eef-851e-e97c049e4843/svn/white-ceilume-drop-ceiling-tiles-hd-stratf-22wto-64_100.jpg",
@@ -7902,7 +7902,7 @@
    "ca_reports": 0,
    "states": 1,
    "likelihood": "low",
-   "tier": "fading",
+   "tier": "stale",
    "hd_url": "https://www.homedepot.com/p/332047983",
    "source_url": "https://www.pennyrecon.com/item/1012488992/",
    "image": "https://images.thdstatic.com/productImages/ee2ff9f4-47c4-4178-bc26-8962c5e1e3db/svn/kwikset-passage-door-knobs-720ayk-mdt-514-cp-64_600.jpg",
@@ -14529,25 +14529,25 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 44
+   "rows": 42
   },
   {
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 22
+   "rows": 15
   },
   {
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
    "ok": true,
-   "rows": 9
+   "rows": 13
   },
   {
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
    "ok": true,
-   "rows": 16
+   "rows": 21
   },
   {
    "name": "Penny Recon",
@@ -14563,7 +14563,7 @@
   },
   "1086": {
    "checked_at": "2026-12-19T17:08:00+00:00",
-   "rows": 16
+   "rows": 14
   },
   "1014": {
    "checked_at": "2026-12-19T17:18:00+00:00",
@@ -14571,15 +14571,15 @@
   },
   "664": {
    "checked_at": "2026-12-19T16:36:00+00:00",
-   "rows": 22
+   "rows": 15
   },
   "1088": {
    "checked_at": "2026-12-19T17:15:00+00:00",
-   "rows": 9
+   "rows": 13
   },
   "8529": {
    "checked_at": "2026-12-19T16:54:00+00:00",
-   "rows": 16
+   "rows": 21
   }
  }
 }

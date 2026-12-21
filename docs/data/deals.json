@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T15:59:42.209888+00:00",
+ "generated_at": "2026-12-21T19:03:17.241772+00:00",
  "stores": [
   {
    "id": "663",
@@ -655,6 +655,19 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
+  },
+  {
+   "store_id": "664",
+   "title": "MUSTEE Utilatub Combo 24 in. x 18 in. Polypropylene Floor Mounted Laundry Tub in White",
+   "price": 55.65,
+   "was": 159.0,
+   "pct_off": 65,
+   "qty": 4,
+   "penny": false,
+   "checked_at": "2026-12-19T16:36:00+00:00",
+   "source": "Spotted",
+   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=mustee-utilatub-combo-24-in-x-18-in-polypropylene-floor-mounted-laundr&retailer=homedepot",
+   "hd_search_url": "https://www.homedepot.com/s/MUSTEE%20Utilatub%20Combo%2024%20in.%20x%2018%20in.%20Polypropylene%20Floor%20Mounted%20Laundry%20Tub%20in"
   },
   {
    "store_id": "664",
@@ -14496,7 +14509,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 15
+   "rows": 16
   },
   {
    "name": "Spotted Madera",
@@ -14532,7 +14545,7 @@
   },
   "664": {
    "checked_at": "2026-12-19T16:36:00+00:00",
-   "rows": 15
+   "rows": 16
   },
   "1088": {
    "checked_at": "2026-12-19T17:15:00+00:00",

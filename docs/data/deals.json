@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T04:02:03.169065+00:00",
+ "generated_at": "2026-12-22T07:26:54.499159+00:00",
  "stores": [
   {
    "id": "663",
@@ -632,19 +632,6 @@
   },
   {
    "store_id": "664",
-   "title": "Home Decorators Collection 50 Lumen Low Voltage Hardwired Brass Integrated LED 2700K Warm White Outdoor Deck Light",
-   "price": 6.74,
-   "was": 29.97,
-   "pct_off": 78,
-   "qty": 12,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-50-lumen-low-voltage-hardwired-brass-integr&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2050%20Lumen%20Low%20Voltage%20Hardwired%20Brass%20Integrated%20LED%202"
-  },
-  {
-   "store_id": "664",
    "title": "HOOVER 128oz. Pet Carpet Cleaner Solution for Carpet,Upholstery and Car Interior,Eliminate Pet Stains and Odors,Scented Formula",
    "price": 8.0,
    "was": 31.98,
@@ -707,19 +694,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=everbilt-14-in-comp-x-14-in-comp-x-15-ft-copper-ice-maker-installation&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Everbilt%201/4%20in.%20COMP%20x%201/4%20in.%20COMP%20x%2015%20ft.%20Copper%20Ice%20Maker%20Installation%20Kit"
-  },
-  {
-   "store_id": "664",
-   "title": "Milwaukee 20 in. Chainsaw Chain with .325 in. Pitch, .050 in. Gauge (1-Pack)",
-   "price": 13.99,
-   "was": 39.97,
-   "pct_off": 65,
-   "qty": 3,
-   "penny": false,
-   "checked_at": "2026-12-19T16:36:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/clearance/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
-   "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
    "store_id": "664",
@@ -14704,7 +14678,7 @@
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
    "ok": true,
-   "rows": 16
+   "rows": 14
   },
   {
    "name": "Spotted Madera",
@@ -14740,7 +14714,7 @@
   },
   "664": {
    "checked_at": "2026-12-19T16:36:00+00:00",
-   "rows": 16
+   "rows": 14
   },
   "1088": {
    "checked_at": "2026-12-19T17:15:00+00:00",

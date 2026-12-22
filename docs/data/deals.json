@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:26:54.499159+00:00",
+ "generated_at": "2026-12-22T10:00:23.425108+00:00",
  "stores": [
   {
    "id": "663",
@@ -486,19 +486,6 @@
    "source": "Spotted",
    "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=vigoro-antonella-71-in-w-x-09-in-h-white-plastic-plant-saucer&retailer=homedepot",
    "hd_search_url": "https://www.homedepot.com/s/Vigoro%20Antonella%207.1%20in.%20W%20x%200.9%20in.%20H%20White%20Plastic%20Plant%20Saucer"
-  },
-  {
-   "store_id": "1014",
-   "title": "Home Decorators Collection 50 Lumen Low Voltage Hardwired Brass Integrated LED 2700K Warm White Outdoor Deck Light",
-   "price": 6.74,
-   "was": 29.97,
-   "pct_off": 78,
-   "qty": 4,
-   "penny": false,
-   "checked_at": "2026-12-19T17:18:00+00:00",
-   "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=home-decorators-collection-50-lumen-low-voltage-hardwired-brass-integr&retailer=homedepot",
-   "hd_search_url": "https://www.homedepot.com/s/Home%20Decorators%20Collection%2050%20Lumen%20Low%20Voltage%20Hardwired%20Brass%20Integrated%20LED%202"
   },
   {
    "store_id": "1014",
@@ -14672,7 +14659,7 @@
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
    "ok": true,
-   "rows": 44
+   "rows": 43
   },
   {
    "name": "Spotted Clovis",
@@ -14710,7 +14697,7 @@
   },
   "1014": {
    "checked_at": "2026-12-19T17:18:00+00:00",
-   "rows": 11
+   "rows": 10
   },
   "664": {
    "checked_at": "2026-12-19T16:36:00+00:00",

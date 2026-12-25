@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T01:22:53.628126+00:00",
+ "generated_at": "2026-12-25T10:40:46.842643+00:00",
  "stores": [
   {
    "id": "663",
@@ -13344,26 +13344,26 @@
   {
    "name": "Spotted Fresno",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/fresno",
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "rows": 0
   },
   {
    "name": "Spotted Clovis",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/clovis",
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "rows": 0
   },
   {
    "name": "Spotted Madera",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/madera",
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "rows": 0
   },
   {
    "name": "Spotted Selma",
    "url": "https://www.spottedflips.com/clearance/home-depot/ca/selma",
-   "ok": false,
-   "error": "HTTP Error 500: Internal Server Error"
+   "ok": true,
+   "rows": 0
   },
   {
    "name": "Penny Recon",

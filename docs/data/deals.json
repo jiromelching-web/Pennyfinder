@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:32:38.461009+00:00",
+ "generated_at": "2026-12-31T17:16:11.915234+00:00",
  "stores": [
   {
    "id": "663",
@@ -536,7 +536,7 @@
    "penny": false,
    "checked_at": "2026-12-29T21:48:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/flips/milwaukee-20-in-chainsaw-chain-with-325-in-pitch-050-in-gauge-1-pack-dcc6e0e6",
    "hd_search_url": "https://www.homedepot.com/s/Milwaukee%2020%20in.%20Chainsaw%20Chain%20with%20.325%20in.%20Pitch%2C%20.050%20in.%20Gauge%20%281-Pack%29"
   },
   {
@@ -575,7 +575,7 @@
    "penny": false,
    "checked_at": "2026-12-29T21:48:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=glacier-bay-31-in-w-x-22-in-d-cultured-marble-white-round-single-sink&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/flips/glacier-bay-31-in-w-x-22-in-d-cultured-marble-white-round-single-sink-8d249c74",
    "hd_search_url": "https://www.homedepot.com/s/Glacier%20Bay%2031%20in.%20W%20x%2022%20in.%20D%20Cultured%20Marble%20White%20Round%20Single%20Sink%20Vanity%20T"
   },
   {
@@ -640,7 +640,7 @@
    "penny": false,
    "checked_at": "2026-12-29T21:48:00+00:00",
    "source": "Spotted",
-   "source_url": "https://www.spottedflips.com/go?utm_source=clearance_item&item=williams-direct-vent-gravity-wall-heater-14000-btuh-65-afue-natural-ga&retailer=homedepot",
+   "source_url": "https://www.spottedflips.com/flips/williams-direct-vent-gravity-wall-heater-14000-btuh-65-afue-natural-ga-aa7d1e67",
    "hd_search_url": "https://www.homedepot.com/s/Williams%20Direct-Vent%20Gravity%20Wall%20Heater%2014%2C000%20BTUH%2C%2065%25%20AFUE%2C%20Natural%20Gas%20Furn"
   },
   {
@@ -6275,7 +6275,7 @@
    "ca_reports": 0,
    "states": 1,
    "likelihood": "low",
-   "tier": "fading",
+   "tier": "stale",
    "hd_url": "https://www.homedepot.com/p/Chamberlain-myQ-Smart-Wireless-Garage-Door-Video-Keypad-MYQ-K40TXXW/324484358",
    "source_url": "https://www.pennyrecon.com/item/1009381540/",
    "image": "https://images.thdstatic.com/productImages/fd6b0371-7962-4b7f-ad7e-06d6a104c4dd/svn/chamberlain-garage-door-opener-keypads-myq-k40txxw-64_400.jpg",
